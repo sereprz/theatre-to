@@ -19,14 +19,12 @@ import re
 from datetime import date, timedelta
 
 from ..config import Source
+from ..dates import TIME, Unparsed, month as _month, parse_times
 from ..http import get_json, get_text
 from ..schema import Show, Venue
 from . import Context
 
 PRESENTER = "Citadel + Compagnie"
-MONTHS = {m: i for i, m in enumerate(
-    ["jan", "feb", "mar", "apr", "may", "jun", "jul", "aug", "sep", "oct", "nov", "dec"], 1)}
-TIME = r"\d{1,2}(?::\d{2})?\s*[ap]\.?m\.?"
 DATE_LINE = re.compile(
     rf"^(?P<m1>[a-z]{{3,9}})\.? (?P<d1>\d{{1,2}})"
     rf"(?:\s*[-–]\s*(?:(?P<m2>[a-z]{{3,9}})\.? )?(?P<d2>\d{{1,2}}))?"
@@ -36,10 +34,6 @@ DATE_LINE = re.compile(
 )
 
 
-class Unparsed(ValueError):
-    pass
-
-
 def _text(fragment: str) -> str:
     return re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", "", fragment))).strip()
 
@@ -47,21 +41,6 @@ def _text(fragment: str) -> str:
 def _lines(fragment: str) -> list[str]:
     parts = re.split(r"<br\s*/?>|</?p\b[^>]*>", fragment)
     return [t for t in (_text(p) for p in parts) if t]
-
-
-def _month(name: str) -> int:
-    try:
-        return MONTHS[name[:3].lower()]
-    except KeyError:
-        raise Unparsed(f"unknown month {name!r}") from None
-
-
-def _time(text: str) -> str:
-    m = re.match(r"(\d{1,2})(?::(\d{2}))?\s*([ap])", text, re.I)
-    hour, minute, half = int(m.group(1)), int(m.group(2) or 0), m.group(3).lower()
-    if not 1 <= hour <= 12:
-        raise Unparsed(f"bad time {text!r}")
-    return f"{hour % 12 + (12 if half == 'p' else 0):02d}:{minute:02d}"
 
 
 def parse_date_line(line: str) -> tuple[list[date], list[str]]:
@@ -77,7 +56,7 @@ def parse_date_line(line: str) -> tuple[list[date], list[str]]:
     if end < start or (end - start).days > 60:
         raise Unparsed(f"implausible range {line!r}")
     days = [start + timedelta(n) for n in range((end - start).days + 1)]
-    times = [_time(t) for t in re.findall(TIME, m["times"], re.I)] if m["times"] else []
+    times = parse_times(m["times"]) if m["times"] else []
     return days, times
 
 

@@ -56,6 +56,15 @@ sources:
         address: 125 Bathurst St, Toronto, ON M5V 2R2, Canada
       crawl_delay: 10                   # robots.txt asks for 10 s between requests
 
+  - id: theatrecentre
+    type: venue
+    adapter: theatrecentre
+    params:
+      url: https://theatrecentre.org/whats-on/
+      venue:
+        name: The Theatre Centre
+        address: 1115 Queen St W, Toronto, ON M6J 1J1, Canada
+
   - id: rockbottom
     type: company
     adapter: llm

@@ -30,6 +30,8 @@ def get(name: str) -> Adapter:
         from .events_calendar import fetch
     elif name == "red61":
         from .red61 import fetch
+    elif name == "theatrecentre":
+        from .theatrecentre import fetch
     elif name == "llm":
         from .llm import fetch
     else:
