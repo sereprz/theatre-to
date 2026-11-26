@@ -22,6 +22,7 @@ class Config:
     timezone: str
     llm: dict
     sources: list[Source]
+    snapshot_retention_days: int = 10
 
 
 def load(path: Path = ROOT / "sources.yaml") -> Config:
@@ -39,4 +40,5 @@ def load(path: Path = ROOT / "sources.yaml") -> Config:
     ids = [s.id for s in sources]
     if len(ids) != len(set(ids)):
         raise ValueError(f"duplicate source ids in {path}")
-    return Config(timezone=raw["timezone"], llm=raw.get("llm", {}), sources=sources)
+    return Config(timezone=raw["timezone"], llm=raw.get("llm", {}), sources=sources,
+                  snapshot_retention_days=raw.get("snapshot_retention_days", 10))

@@ -3,7 +3,7 @@
 import json
 import re
 import traceback
-from datetime import date, datetime, timezone
+from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 from zoneinfo import ZoneInfo
 
@@ -26,6 +26,23 @@ def _previous_snapshot(source_id: str, before: date) -> dict | None:
         if d < before.isoformat():
             return json.loads(_snapshot_path(source_id, date.fromisoformat(d)).read_text())
     return None
+
+
+def prune_snapshots(today: date, keep_days: int, root: Path = SNAPSHOTS) -> list[Path]:
+    """Delete snapshots older than keep_days, except each source's latest one, so a source that has
+    been failing for a long time still has rows to fall back on. Returns the deleted files."""
+    files = sorted(root.glob("*/*.json"))
+    latest = {}
+    for f in files:  # sorted by date folder, so the last one seen per source is its latest
+        latest[f.stem] = f
+    cutoff = (today - timedelta(days=keep_days)).isoformat()
+    deleted = [f for f in files if f.parent.name < cutoff and latest[f.stem] != f]
+    for f in deleted:
+        f.unlink()
+    for d in {f.parent for f in deleted}:
+        if not any(d.iterdir()):
+            d.rmdir()
+    return deleted
 
 
 def _upcoming(rows: list[Show], today: date) -> list[Show]:
@@ -104,6 +121,9 @@ def run(config: Config, only: list[str] | None = None, verbose: bool = False) ->
         all_rows += rows
 
     rows = merge.merge(all_rows, {s.id: s.type for s in config.sources})
+    pruned = prune_snapshots(today, config.snapshot_retention_days)
+    if pruned:
+        print(f"pruned {len(pruned)} snapshot(s) older than {config.snapshot_retention_days} days")
     merge.write_csv(rows, OUTPUT)
     print(f"\n{len(rows)} performances -> {OUTPUT.relative_to(ROOT)}")
     return 1 if failed else 0

@@ -15,7 +15,8 @@ uv run pytest
 2. The adapter returns `Show` rows (`listings/schema.py`). The pipeline drops rows matching the
    source's `exclude_titles` and anything already past.
 3. The rows are saved to `snapshots/<date>/<source>.json` and compared with that source's last
-   snapshot. A sharp drop in count, performances that disappeared, or LLM rows with no evidence
+   snapshot. Snapshots older than `snapshot_retention_days` (10) are deleted at the end of each
+   run, except each source's latest one. A sharp drop in count, performances that disappeared, or LLM rows with no evidence
    print a `WARN`.
 4. If a source fails, its last snapshot (upcoming rows only) is used instead, and the run exits 1.
 5. All rows are merged: the same performance (date + time + venue + title, normalized) reported by
