@@ -65,3 +65,12 @@ sources:
         - https://www.rockbottommovement.com/the-work
         - https://www.rockbottommovement.com/pages-sitemap.xml
       notes: sources/rockbottom.md
+
+  - id: theatredirect
+    type: company
+    adapter: llm                        # schedules are prose; tickets are on Zeffy, which blocks automated access
+    params:
+      start_urls:
+        - https://theatredirect.ca/
+        - https://theatredirect.ca/season/
+      notes: sources/theatredirect.md
