@@ -24,6 +24,8 @@ Adapter = Callable[[Source, Context], tuple[list[Show], dict]]
 def get(name: str) -> Adapter:
     if name == "squarespace":
         from .squarespace import fetch
+    elif name == "citadel":
+        from .citadel import fetch
     elif name == "llm":
         from .llm import fetch
     else:

@@ -31,6 +31,12 @@ sources:
       - '^Jesse$'                       # bare room booking
       - '^WTF$'                         # bare room booking
 
+  - id: citadel
+    type: presenter                     # runs The Citadel, but also presents at other venues
+    adapter: citadel
+    params:
+      url: https://www.citadelcie.com
+
   - id: rockbottom
     type: company
     adapter: llm

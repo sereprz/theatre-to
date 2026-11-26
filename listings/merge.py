@@ -16,6 +16,7 @@ SOURCE_TYPE_ORDER = {"venue": 0, "presenter": 1, "company": 2}
 
 
 def _norm(text: str) -> str:
+    text = re.sub(r"['\u2018\u2019]", "", text)  # Dalmatian's / Dalmatian’s -> dalmatians
     text = unicodedata.normalize("NFKD", text).encode("ascii", "ignore").decode().lower()
     text = re.sub(r"[^a-z0-9 ]+", " ", text)
     text = re.sub(r"^the ", "", re.sub(r"\s+", " ", text).strip())

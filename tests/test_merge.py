@@ -26,3 +26,9 @@ def test_same_performance_from_two_sources_collapses_and_venue_wins():
 def test_different_venues_stay_separate():
     rows = merge([show("a", "Big Show"), show("b", "Big Show", venue="Other Hall")], {"a": "venue", "b": "venue"})
     assert len(rows) == 2
+
+
+def test_straight_and_curly_apostrophes_match():
+    rows = merge([show("a", "Sex Dalmatian’s Hot Holiday"), show("b", "Sex Dalmatian's Hot Holiday")],
+                 {"a": "presenter", "b": "company"})
+    assert len(rows) == 1

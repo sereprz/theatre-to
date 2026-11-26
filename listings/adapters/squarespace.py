@@ -6,31 +6,23 @@ Params:
   exclude_tags   drop events carrying any of these Squarespace tags
 """
 
-import json
-import urllib.request
 from datetime import datetime
 from urllib.parse import urlsplit
 from zoneinfo import ZoneInfo
 
 from ..config import Source
+from ..http import get_json
 from ..schema import Show, Venue
 from . import Context
 
 MAX_PAGES = 20
-USER_AGENT = "Mozilla/5.0 (theatre-listings)"
-
-
-def _get_json(url: str) -> dict:
-    req = urllib.request.Request(url, headers={"User-Agent": USER_AGENT})
-    with urllib.request.urlopen(req, timeout=30) as resp:
-        return json.load(resp)
 
 
 def _with_format(url: str) -> str:
     return url + ("&" if "?" in url else "?") + "format=json"
 
 
-def fetch_upcoming(url: str, get_json=_get_json) -> list[dict]:
+def fetch_upcoming(url: str, get_json=get_json) -> list[dict]:
     """All items in the collection's `upcoming` list, across pages.
 
     Squarespace returns the whole upcoming set on the first page and pages through past events after

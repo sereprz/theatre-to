@@ -58,7 +58,7 @@ def run_source(source: Source, ctx: adapters.Context) -> tuple[list[Show], list[
     excludes = [re.compile(p) for p in source.exclude_titles]
     rows = [r for r in rows if not any(p.search(r.title) for p in excludes)]
     rows = sorted(_upcoming(rows, ctx.today), key=lambda r: (r.date, r.start_time or "", r.title))
-    warnings = _check(source, rows, ctx.today)
+    warnings = meta.pop("warnings", []) + _check(source, rows, ctx.today)
 
     path = _snapshot_path(source.id, ctx.today)
     path.parent.mkdir(parents=True, exist_ok=True)

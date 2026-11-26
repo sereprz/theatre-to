@@ -29,6 +29,7 @@ Add an adapter only when a real source needs it.
 | adapter | for | used by |
 |---|---|---|
 | `squarespace` | Squarespace events collections via `?format=json` | sweetaction |
+| `citadel` | citadelcie.com: WP REST API for the season's events, then each event page's dates block | citadel |
 | `llm` | anything else: Claude with web search/fetch and structured output, guided by a notes file in `sources/` | rockbottom |
 
 The `llm` adapter needs Anthropic API credentials (`ANTHROPIC_API_KEY`, or a profile from
@@ -46,8 +47,12 @@ The `llm` adapter needs Anthropic API credentials (`ANTHROPIC_API_KEY`, or a pro
 
 ## Known limits
 
-- Dedupe needs titles to match after normalizing. "Sex Dalmatian's Hot Holiday Spectacular" and
-  "Hot Holiday Spectacular" would not merge.
-- `snapshots/2026-11-19/rockbottom.json` was seeded by hand from a verified manual extraction,
-  not an API run. It is replaced on the first successful `llm` run.
+- Dedupe needs titles to match after normalizing (case, punctuation and apostrophes are ignored).
+  "Sex Dalmatian's Hot Holiday Spectacular" and "Hot Holiday Spectacular" would not merge.
+- A scraper that finds a date range without times (a festival whose programme isn't out yet) lists
+  nothing for it and prints a `WARN`. It's picked up on a later run once times are published.
+- `snapshots/` is local run history and isn't in git. A fresh clone starts with no snapshots, so
+  the first run has nothing to compare against or fall back on.
+- Locally, `snapshots/2026-11-19/rockbottom.json` was seeded by hand from a verified manual
+  extraction, not an API run. It is replaced on the first successful `llm` run.
 - `archive/` holds the one-off JSON files and prompts this project started from.
