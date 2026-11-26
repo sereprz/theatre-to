@@ -29,6 +29,7 @@ Add an adapter only when a real source needs it.
 | adapter | for | used by |
 |---|---|---|
 | `squarespace` | Squarespace events collections via `?format=json` | sweetaction |
+| `events_calendar` | WordPress sites with The Events Calendar plugin, via its REST API | factory |
 | `red61` | Red61 box offices: each event page's `data-performances` JSON | coalmine |
 | `citadel` | citadelcie.com: WP REST API for the season's events, then each event page's dates block | citadel |
 | `llm` | anything else: Claude with web search/fetch and structured output, guided by a notes file in `sources/` | rockbottom |

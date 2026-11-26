@@ -46,6 +46,16 @@ sources:
         name: The Coal Mine Theatre
         address: 2076 Danforth Ave, Toronto, ON, Canada
 
+  - id: factory
+    type: venue
+    adapter: events_calendar
+    params:
+      url: https://www.factorytheatre.ca
+      default_venue:
+        name: Factory Theatre
+        address: 125 Bathurst St, Toronto, ON M5V 2R2, Canada
+      crawl_delay: 10                   # robots.txt asks for 10 s between requests
+
   - id: rockbottom
     type: company
     adapter: llm
