@@ -1,0 +1,80 @@
+{
+  "source": "https://www.rockbottommovement.com/",
+  "scraped_at": "2026-11-19T16:25:03Z",
+  "timezone": "America/Toronto",
+  "scope": "upcoming only (date >= 2026-11-19)",
+  "notes": "Rock Bottom Movement is a touring company, not a venue — it has no events feed. Its /upcoming page is stale (still lists Be The Bird, August 2025) and its /hotholiday page still lists the December 2025 premiere at Ada Slaight Hall. The only genuinely upcoming run is the December 2026 remount, reachable only via the homepage news banner's outbound ticket link to the presenter, Citadel + Compagnie. Dates, times, venue and prices below are confirmed against citadelcie.com and the Tickit box office. end_time omitted: no running time is published for this run (the 2025 premiere page said 90 minutes including one intermission).",
+  "count": 5,
+  "shows": [
+    {
+      "title": "Sex Dalmatian's Hot Holiday Spectacular",
+      "date": "2026-12-16",
+      "day_of_week": "Wednesday",
+      "start_time": "20:00",
+      "venue": {
+        "name": "Winchester Street Theatre",
+        "address": "80 Winchester St, Toronto, ON, Canada"
+      },
+      "featured": true,
+      "presenter": "Citadel + Compagnie, in association with Rock Bottom Movement",
+      "url": "https://www.rockbottommovement.com/hotholiday",
+      "ticket_url": "https://citadelcie.tickit.ca/events/35323"
+    },
+    {
+      "title": "Sex Dalmatian's Hot Holiday Spectacular",
+      "date": "2026-12-17",
+      "day_of_week": "Thursday",
+      "start_time": "20:00",
+      "venue": {
+        "name": "Winchester Street Theatre",
+        "address": "80 Winchester St, Toronto, ON, Canada"
+      },
+      "featured": true,
+      "presenter": "Citadel + Compagnie, in association with Rock Bottom Movement",
+      "url": "https://www.rockbottommovement.com/hotholiday",
+      "ticket_url": "https://citadelcie.tickit.ca/events/35323"
+    },
+    {
+      "title": "Sex Dalmatian's Hot Holiday Spectacular",
+      "date": "2026-12-18",
+      "day_of_week": "Friday",
+      "start_time": "20:00",
+      "venue": {
+        "name": "Winchester Street Theatre",
+        "address": "80 Winchester St, Toronto, ON, Canada"
+      },
+      "featured": true,
+      "presenter": "Citadel + Compagnie, in association with Rock Bottom Movement",
+      "url": "https://www.rockbottommovement.com/hotholiday",
+      "ticket_url": "https://citadelcie.tickit.ca/events/35323"
+    },
+    {
+      "title": "Sex Dalmatian's Hot Holiday Spectacular",
+      "date": "2026-12-19",
+      "day_of_week": "Saturday",
+      "start_time": "20:00",
+      "venue": {
+        "name": "Winchester Street Theatre",
+        "address": "80 Winchester St, Toronto, ON, Canada"
+      },
+      "featured": true,
+      "presenter": "Citadel + Compagnie, in association with Rock Bottom Movement",
+      "url": "https://www.rockbottommovement.com/hotholiday",
+      "ticket_url": "https://citadelcie.tickit.ca/events/35323"
+    },
+    {
+      "title": "Sex Dalmatian's Hot Holiday Spectacular",
+      "date": "2026-12-20",
+      "day_of_week": "Sunday",
+      "start_time": "15:00",
+      "venue": {
+        "name": "Winchester Street Theatre",
+        "address": "80 Winchester St, Toronto, ON, Canada"
+      },
+      "featured": true,
+      "presenter": "Citadel + Compagnie, in association with Rock Bottom Movement",
+      "url": "https://www.rockbottommovement.com/hotholiday",
+      "ticket_url": "https://citadelcie.tickit.ca/events/35323"
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+# theatre listings
+
+Collects upcoming shows from venue and company websites into one spreadsheet, `out/shows.csv`,
+with one row per performance.
+
+```
+uv run python -m listings              # run every source
+uv run python -m listings rockbottom   # re-run one source; the others come from their latest snapshot
+uv run pytest
+```
+
+## How it works
+
+1. Each source in `sources.yaml` names an **adapter**, the code that reads that kind of site.
+2. The adapter returns `Show` rows (`listings/schema.py`). The pipeline drops rows matching the
+   source's `exclude_titles` and anything already past.
+3. The rows are saved to `snapshots/<date>/<source>.json` and compared with that source's last
+   snapshot. A sharp drop in count, performances that disappeared, or LLM rows with no evidence
+   print a `WARN`.
+4. If a source fails, its last snapshot (upcoming rows only) is used instead, and the run exits 1.
+5. All rows are merged: the same performance (date + time + venue + title, normalized) reported by
+   two sources becomes one row. The venue's row wins, and gaps are filled from the others.
+
+## Adapters
+
+Scrapers first. Use the LLM only where a site has no structured data or needs judgement to read.
+Add an adapter only when a real source needs it.
+
+| adapter | for | used by |
+|---|---|---|
+| `squarespace` | Squarespace events collections via `?format=json` | sweetaction |
+| `llm` | anything else: Claude with web search/fetch and structured output, guided by a notes file in `sources/` | rockbottom |
+
+The `llm` adapter needs Anthropic API credentials (`ANTHROPIC_API_KEY`, or a profile from
+`ant auth login`). Model and effort are set under `llm:` in `sources.yaml`. The shared rules are in
+`prompts/llm_system.md`, and each source's quirks go in its own `sources/<id>.md`.
+
+## Adding a source
+
+1. Find out what the site runs on. View source and look for Squarespace, Wix, WordPress or a
+   ticketing embed, and for `application/ld+json` event markup.
+2. If an existing adapter fits, add a `sources.yaml` entry and run that source.
+3. If not, start with `adapter: llm` and a notes file. Write a scraper once the source proves
+   worth it: costly to run, results that drift between runs, or a feed worth reading exactly.
+4. Run it twice and check the snapshot by hand before trusting it.
+
+## Known limits
+
+- Dedupe needs titles to match after normalizing. "Sex Dalmatian's Hot Holiday Spectacular" and
+  "Hot Holiday Spectacular" would not merge.
+- `snapshots/2026-11-19/rockbottom.json` was seeded by hand from a verified manual extraction,
+  not an API run. It is replaced on the first successful `llm` run.
+- `archive/` holds the one-off JSON files and prompts this project started from.

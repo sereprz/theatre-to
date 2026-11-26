@@ -1,0 +1,478 @@
+{
+  "source": "https://www.sweetaction.ca/",
+  "scraped_at": "2026-11-19T16:20:51Z",
+  "timezone": "America/Toronto",
+  "scope": "upcoming shows only (date >= 2026-11-19)",
+  "notes": "Public performances from the /events collection. Excluded: venue rentals (titles 'Rental (...)' / 'Show (...)'), events tagged 'workshop' (clown drop-ins), recurring class/rehearsal sessions (Dramaway, Brunch, Page to Stage: The Work, Meisner) and bare booking blocks (Jesse, WTF). Showcases that cap a class (Page to Stage Showcase, Meisner Class Showcase, Bad Dog Academy Showcase/Grad) are kept. 'featured' marks the shows Sweet Action promotes on its homepage; unfeatured entries carry no description on the site.",
+  "count": 36,
+  "shows": [
+    {
+      "title": "All of Us Are Naughty",
+      "date": "2026-11-21",
+      "day_of_week": "Saturday",
+      "start_time": "19:30",
+      "end_time": "21:00",
+      "venue": {
+        "name": "Sweet Action Theatre",
+        "address": "Artscape Youngplace, 180 Shaw St, Unit 106, Toronto, ON M6J 2W5, Canada"
+      },
+      "featured": true,
+      "url": "https://www.sweetaction.ca/events/2026/11/21/all-of-us-are-naughty"
+    },
+    {
+      "title": "Bad Dog Academy Showcase",
+      "date": "2026-11-25",
+      "day_of_week": "Wednesday",
+      "start_time": "19:00",
+      "end_time": "20:15",
+      "venue": {
+        "name": "Sweet Action Theatre",
+        "address": "Artscape Youngplace, 180 Shaw St, Unit 106, Toronto, ON M6J 2W5, Canada"
+      },
+      "featured": false,
+      "url": "https://www.sweetaction.ca/events/2026/11/25/bad-dog-academy-showcase"
+    },
+    {
+      "title": "Bad Dog Presents Atomic Dog: Standup and Storytelling",
+      "date": "2026-11-25",
+      "day_of_week": "Wednesday",
+      "start_time": "20:30",
+      "end_time": "22:00",
+      "venue": {
+        "name": "Sweet Action Theatre",
+        "address": "Artscape Youngplace, 180 Shaw St, Unit 106, Toronto, ON M6J 2W5, Canada"
+      },
+      "featured": false,
+      "url": "https://www.sweetaction.ca/events/2026/11/25/bad-dog-presents-atomic-dog-standup-and-storytelling"
+    },
+    {
+      "title": "Brunch O'Clock",
+      "date": "2026-11-27",
+      "day_of_week": "Friday",
+      "start_time": "19:30",
+      "end_time": "20:30",
+      "venue": {
+        "name": "Sweet Action Theatre",
+        "address": "Artscape Youngplace, 180 Shaw St, Unit 106, Toronto, ON M6J 2W5, Canada"
+      },
+      "featured": true,
+      "url": "https://www.sweetaction.ca/events/2026/11/27/brunch-oclock"
+    },
+    {
+      "title": "Joshua's Witnesses",
+      "date": "2026-11-28",
+      "day_of_week": "Saturday",
+      "start_time": "19:30",
+      "end_time": "20:30",
+      "venue": {
+        "name": "Sweet Action Theatre",
+        "address": "Artscape Youngplace, 180 Shaw St, Unit 106, Toronto, ON M6J 2W5, Canada"
+      },
+      "featured": true,
+      "url": "https://www.sweetaction.ca/events/2026/11/28/joshuas-witnesses"
+    },
+    {
+      "title": "ICU Open Mic",
+      "date": "2026-11-29",
+      "day_of_week": "Sunday",
+      "start_time": "19:00",
+      "end_time": "21:00",
+      "venue": {
+        "name": "Sweet Action Theatre",
+        "address": "Artscape Youngplace, 180 Shaw St, Unit 106, Toronto, ON M6J 2W5, Canada"
+      },
+      "featured": false,
+      "url": "https://www.sweetaction.ca/events/2026/11/29/icu-open-mic"
+    },
+    {
+      "title": "Bad Dog Academy Showcase",
+      "date": "2026-12-02",
+      "day_of_week": "Wednesday",
+      "start_time": "19:00",
+      "end_time": "20:15",
+      "venue": {
+        "name": "Sweet Action Theatre",
+        "address": "Artscape Youngplace, 180 Shaw St, Unit 106, Toronto, ON M6J 2W5, Canada"
+      },
+      "featured": false,
+      "url": "https://www.sweetaction.ca/events/2026/12/2/bad-dog-academy-showcase"
+    },
+    {
+      "title": "Bad Dog The Bucket Show",
+      "date": "2026-12-02",
+      "day_of_week": "Wednesday",
+      "start_time": "20:30",
+      "end_time": "22:00",
+      "venue": {
+        "name": "Sweet Action Theatre",
+        "address": "Artscape Youngplace, 180 Shaw St, Unit 106, Toronto, ON M6J 2W5, Canada"
+      },
+      "featured": false,
+      "url": "https://www.sweetaction.ca/events/2026/12/2/bad-dog-the-bucket-show"
+    },
+    {
+      "title": "Variety Night",
+      "date": "2026-12-04",
+      "day_of_week": "Friday",
+      "start_time": "19:00",
+      "end_time": "23:00",
+      "venue": {
+        "name": "Sweet Action Theatre",
+        "address": "Artscape Youngplace, 180 Shaw St, Unit 106, Toronto, ON M6J 2W5, Canada"
+      },
+      "featured": false,
+      "url": "https://www.sweetaction.ca/events/2026/12/4/variety-night"
+    },
+    {
+      "title": "Open Stage Night",
+      "date": "2026-12-04",
+      "day_of_week": "Friday",
+      "start_time": "21:00",
+      "end_time": "23:00",
+      "venue": {
+        "name": "Sweet Action Theatre",
+        "address": "Artscape Youngplace, 180 Shaw St, Unit 106, Toronto, ON M6J 2W5, Canada"
+      },
+      "featured": true,
+      "url": "https://www.sweetaction.ca/events/2026/12/4/open-stage-night"
+    },
+    {
+      "title": "Bad Dog Academy Showcase",
+      "date": "2026-12-09",
+      "day_of_week": "Wednesday",
+      "start_time": "19:00",
+      "end_time": "20:15",
+      "venue": {
+        "name": "Sweet Action Theatre",
+        "address": "Artscape Youngplace, 180 Shaw St, Unit 106, Toronto, ON M6J 2W5, Canada"
+      },
+      "featured": false,
+      "url": "https://www.sweetaction.ca/events/2026/12/9/bad-dog-academy-showcase"
+    },
+    {
+      "title": "Meisner Class Showcase",
+      "date": "2026-12-11",
+      "day_of_week": "Friday",
+      "start_time": "18:45",
+      "end_time": "22:00",
+      "venue": {
+        "name": "Sweet Action Theatre",
+        "address": "Artscape Youngplace, 180 Shaw St, Unit 106, Toronto, ON M6J 2W5, Canada"
+      },
+      "featured": false,
+      "url": "https://www.sweetaction.ca/events/2026/12/11/meisner-class-showcase"
+    },
+    {
+      "title": "BDB Comedy",
+      "date": "2026-12-12",
+      "day_of_week": "Saturday",
+      "start_time": "15:00",
+      "end_time": "17:00",
+      "venue": {
+        "name": "Sweet Action Theatre",
+        "address": "Artscape Youngplace, 180 Shaw St, Unit 106, Toronto, ON M6J 2W5, Canada"
+      },
+      "featured": false,
+      "url": "https://www.sweetaction.ca/events/2026/12/12/bdb-comedy"
+    },
+    {
+      "title": "Bad Dog Academy Grad",
+      "date": "2026-12-12",
+      "day_of_week": "Saturday",
+      "start_time": "18:00",
+      "end_time": "23:00",
+      "venue": {
+        "name": "Sweet Action Theatre",
+        "address": "Artscape Youngplace, 180 Shaw St, Unit 106, Toronto, ON M6J 2W5, Canada"
+      },
+      "featured": false,
+      "url": "https://www.sweetaction.ca/events/2026/12/12/bad-dog-academy-grad"
+    },
+    {
+      "title": "Bad Dog Academy Grad",
+      "date": "2026-12-13",
+      "day_of_week": "Sunday",
+      "start_time": "18:00",
+      "end_time": "23:00",
+      "venue": {
+        "name": "Sweet Action Theatre",
+        "address": "Artscape Youngplace, 180 Shaw St, Unit 106, Toronto, ON M6J 2W5, Canada"
+      },
+      "featured": false,
+      "url": "https://www.sweetaction.ca/events/2026/12/13/bad-dog-academy-grad"
+    },
+    {
+      "title": "Page to Stage Showcase",
+      "date": "2026-12-17",
+      "day_of_week": "Thursday",
+      "start_time": "19:00",
+      "end_time": "22:00",
+      "venue": {
+        "name": "Sweet Action Theatre",
+        "address": "Artscape Youngplace, 180 Shaw St, Unit 106, Toronto, ON M6J 2W5, Canada"
+      },
+      "featured": false,
+      "url": "https://www.sweetaction.ca/events/2026/12/17/page-to-stage-showcase"
+    },
+    {
+      "title": "Brunch O'Clock",
+      "date": "2026-12-19",
+      "day_of_week": "Saturday",
+      "start_time": "19:30",
+      "end_time": "20:30",
+      "venue": {
+        "name": "Sweet Action Theatre",
+        "address": "Artscape Youngplace, 180 Shaw St, Unit 106, Toronto, ON M6J 2W5, Canada"
+      },
+      "featured": true,
+      "url": "https://www.sweetaction.ca/events/2026/12/19/brunch-oclock"
+    },
+    {
+      "title": "ICU Open Mic",
+      "date": "2026-12-27",
+      "day_of_week": "Sunday",
+      "start_time": "19:00",
+      "end_time": "21:00",
+      "venue": {
+        "name": "Sweet Action Theatre",
+        "address": "Artscape Youngplace, 180 Shaw St, Unit 106, Toronto, ON M6J 2W5, Canada"
+      },
+      "featured": false,
+      "url": "https://www.sweetaction.ca/events/2026/12/27/icu-open-mic"
+    },
+    {
+      "title": "Open Stage",
+      "date": "2027-01-01",
+      "day_of_week": "Friday",
+      "start_time": "21:00",
+      "end_time": "23:00",
+      "venue": {
+        "name": "Sweet Action Theatre",
+        "address": "Artscape Youngplace, 180 Shaw St, Unit 106, Toronto, ON M6J 2W5, Canada"
+      },
+      "featured": false,
+      "url": "https://www.sweetaction.ca/events/2027/1/1/open-stage"
+    },
+    {
+      "title": "ICU Open Mic",
+      "date": "2027-01-24",
+      "day_of_week": "Sunday",
+      "start_time": "19:00",
+      "end_time": "21:00",
+      "venue": {
+        "name": "Sweet Action Theatre",
+        "address": "Artscape Youngplace, 180 Shaw St, Unit 106, Toronto, ON M6J 2W5, Canada"
+      },
+      "featured": false,
+      "url": "https://www.sweetaction.ca/events/2027/1/24/icu-open-mic"
+    },
+    {
+      "title": "Variety Night",
+      "date": "2027-02-05",
+      "day_of_week": "Friday",
+      "start_time": "19:00",
+      "end_time": "23:00",
+      "venue": {
+        "name": "Sweet Action Theatre",
+        "address": "Artscape Youngplace, 180 Shaw St, Unit 106, Toronto, ON M6J 2W5, Canada"
+      },
+      "featured": false,
+      "url": "https://www.sweetaction.ca/events/2027/2/5/variety-night"
+    },
+    {
+      "title": "Page to Stage Showcase",
+      "date": "2027-02-11",
+      "day_of_week": "Thursday",
+      "start_time": "19:00",
+      "end_time": "21:00",
+      "venue": {
+        "name": "Sweet Action Theatre",
+        "address": "Artscape Youngplace, 180 Shaw St, Unit 106, Toronto, ON M6J 2W5, Canada"
+      },
+      "featured": false,
+      "url": "https://www.sweetaction.ca/events/2027/2/11/page-to-stage-showcase"
+    },
+    {
+      "title": "ICU Open Mic",
+      "date": "2027-02-21",
+      "day_of_week": "Sunday",
+      "start_time": "19:00",
+      "end_time": "21:00",
+      "venue": {
+        "name": "Sweet Action Theatre",
+        "address": "Artscape Youngplace, 180 Shaw St, Unit 106, Toronto, ON M6J 2W5, Canada"
+      },
+      "featured": false,
+      "url": "https://www.sweetaction.ca/events/2027/2/21/icu-open-mic"
+    },
+    {
+      "title": "Variety Night",
+      "date": "2027-03-05",
+      "day_of_week": "Friday",
+      "start_time": "19:00",
+      "end_time": "23:00",
+      "venue": {
+        "name": "Sweet Action Theatre",
+        "address": "Artscape Youngplace, 180 Shaw St, Unit 106, Toronto, ON M6J 2W5, Canada"
+      },
+      "featured": false,
+      "url": "https://www.sweetaction.ca/events/2027/3/5/variety-night"
+    },
+    {
+      "title": "Hope and Joy",
+      "date": "2027-03-13",
+      "day_of_week": "Saturday",
+      "start_time": "12:00",
+      "end_time": "20:30",
+      "venue": {
+        "name": "Sweet Action Theatre",
+        "address": "Artscape Youngplace, 180 Shaw St, Unit 106, Toronto, ON M6J 2W5, Canada"
+      },
+      "featured": false,
+      "url": "https://www.sweetaction.ca/events/2027/3/13/hope-and-joy"
+    },
+    {
+      "title": "Hope and Joy",
+      "date": "2027-03-19",
+      "day_of_week": "Friday",
+      "start_time": "17:00",
+      "end_time": "21:00",
+      "venue": {
+        "name": "Sweet Action Theatre",
+        "address": "Artscape Youngplace, 180 Shaw St, Unit 106, Toronto, ON M6J 2W5, Canada"
+      },
+      "featured": false,
+      "url": "https://www.sweetaction.ca/events/2027/3/19/hope-and-joy"
+    },
+    {
+      "title": "Hope and Joy",
+      "date": "2027-03-20",
+      "day_of_week": "Saturday",
+      "start_time": "12:00",
+      "end_time": "21:00",
+      "venue": {
+        "name": "Sweet Action Theatre",
+        "address": "Artscape Youngplace, 180 Shaw St, Unit 106, Toronto, ON M6J 2W5, Canada"
+      },
+      "featured": false,
+      "url": "https://www.sweetaction.ca/events/2027/3/20/hope-and-joy"
+    },
+    {
+      "title": "Hope and Joy",
+      "date": "2027-03-21",
+      "day_of_week": "Sunday",
+      "start_time": "14:30",
+      "end_time": "18:30",
+      "venue": {
+        "name": "Sweet Action Theatre",
+        "address": "Artscape Youngplace, 180 Shaw St, Unit 106, Toronto, ON M6J 2W5, Canada"
+      },
+      "featured": false,
+      "url": "https://www.sweetaction.ca/events/2027/3/21/hope-and-joy"
+    },
+    {
+      "title": "Variety Night",
+      "date": "2027-04-02",
+      "day_of_week": "Friday",
+      "start_time": "19:00",
+      "end_time": "23:00",
+      "venue": {
+        "name": "Sweet Action Theatre",
+        "address": "Artscape Youngplace, 180 Shaw St, Unit 106, Toronto, ON M6J 2W5, Canada"
+      },
+      "featured": false,
+      "url": "https://www.sweetaction.ca/events/2027/4/2/variety-night"
+    },
+    {
+      "title": "Variety Night",
+      "date": "2027-05-07",
+      "day_of_week": "Friday",
+      "start_time": "19:00",
+      "end_time": "23:00",
+      "venue": {
+        "name": "Sweet Action Theatre",
+        "address": "Artscape Youngplace, 180 Shaw St, Unit 106, Toronto, ON M6J 2W5, Canada"
+      },
+      "featured": false,
+      "url": "https://www.sweetaction.ca/events/2027/5/7/variety-night"
+    },
+    {
+      "title": "Variety Night",
+      "date": "2027-06-04",
+      "day_of_week": "Friday",
+      "start_time": "19:00",
+      "end_time": "23:00",
+      "venue": {
+        "name": "Sweet Action Theatre",
+        "address": "Artscape Youngplace, 180 Shaw St, Unit 106, Toronto, ON M6J 2W5, Canada"
+      },
+      "featured": false,
+      "url": "https://www.sweetaction.ca/events/2027/6/4/variety-night"
+    },
+    {
+      "title": "Variety Night",
+      "date": "2027-08-06",
+      "day_of_week": "Friday",
+      "start_time": "19:00",
+      "end_time": "23:00",
+      "venue": {
+        "name": "Sweet Action Theatre",
+        "address": "Artscape Youngplace, 180 Shaw St, Unit 106, Toronto, ON M6J 2W5, Canada"
+      },
+      "featured": false,
+      "url": "https://www.sweetaction.ca/events/2027/8/6/variety-night"
+    },
+    {
+      "title": "Variety Night",
+      "date": "2027-09-03",
+      "day_of_week": "Friday",
+      "start_time": "19:00",
+      "end_time": "23:00",
+      "venue": {
+        "name": "Sweet Action Theatre",
+        "address": "Artscape Youngplace, 180 Shaw St, Unit 106, Toronto, ON M6J 2W5, Canada"
+      },
+      "featured": false,
+      "url": "https://www.sweetaction.ca/events/2027/9/3/variety-night"
+    },
+    {
+      "title": "Variety Night",
+      "date": "2027-10-01",
+      "day_of_week": "Friday",
+      "start_time": "19:00",
+      "end_time": "23:00",
+      "venue": {
+        "name": "Sweet Action Theatre",
+        "address": "Artscape Youngplace, 180 Shaw St, Unit 106, Toronto, ON M6J 2W5, Canada"
+      },
+      "featured": false,
+      "url": "https://www.sweetaction.ca/events/2027/10/1/variety-night"
+    },
+    {
+      "title": "Variety Night",
+      "date": "2027-11-05",
+      "day_of_week": "Friday",
+      "start_time": "19:00",
+      "end_time": "23:00",
+      "venue": {
+        "name": "Sweet Action Theatre",
+        "address": "Artscape Youngplace, 180 Shaw St, Unit 106, Toronto, ON M6J 2W5, Canada"
+      },
+      "featured": false,
+      "url": "https://www.sweetaction.ca/events/2027/11/5/variety-night"
+    },
+    {
+      "title": "Variety Night",
+      "date": "2027-12-03",
+      "day_of_week": "Friday",
+      "start_time": "19:00",
+      "end_time": "23:00",
+      "venue": {
+        "name": "Sweet Action Theatre",
+        "address": "Artscape Youngplace, 180 Shaw St, Unit 106, Toronto, ON M6J 2W5, Canada"
+      },
+      "featured": false,
+      "url": "https://www.sweetaction.ca/events/2027/12/3/variety-night"
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+# One entry per venue, company or presenter.
+#   type:            venue | company | presenter  (venue rows win when sources overlap)
+#   adapter:         squarespace | llm            (see listings/adapters/)
+#   exclude_titles:  regexes; matching rows are dropped (rentals, classes, rehearsals)
+
+timezone: America/Toronto
+
+llm:
+  model: claude-opus-5-5
+  effort: high
+  max_searches: 5
+  max_fetches: 15
+
+sources:
+  - id: sweetaction
+    type: venue
+    adapter: squarespace
+    params:
+      url: https://www.sweetaction.ca/events
+      default_venue:
+        name: Sweet Action Theatre
+        address: Artscape Youngplace, 180 Shaw St, Unit 106, Toronto, ON M6J 2W5, Canada
+      exclude_tags: [workshop]          # clown drop-ins and other classes
+    exclude_titles:
+      - '^Rental\b'                     # venue rentals
+      - '^Show \('                      # venue rentals
+      - '^Dramaway$'                    # weekly class
+      - '^Brunch$'                      # rehearsals for Brunch O'Clock
+      - '^Page to Stage: The Work$'     # class sessions (the Showcase is kept)
+      - '^Meisner$'                     # class (the Class Showcase is kept)
+      - '^Jesse$'                       # bare room booking
+      - '^WTF$'                         # bare room booking
+
+  - id: rockbottom
+    type: company
+    adapter: llm
+    params:
+      start_urls:
+        - https://www.rockbottommovement.com/
+        - https://www.rockbottommovement.com/the-work
+        - https://www.rockbottommovement.com/pages-sitemap.xml
+      notes: sources/rockbottom.md
