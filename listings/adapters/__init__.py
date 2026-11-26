@@ -26,6 +26,8 @@ def get(name: str) -> Adapter:
         from .squarespace import fetch
     elif name == "citadel":
         from .citadel import fetch
+    elif name == "red61":
+        from .red61 import fetch
     elif name == "llm":
         from .llm import fetch
     else:

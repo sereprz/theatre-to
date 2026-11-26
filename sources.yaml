@@ -37,6 +37,15 @@ sources:
     params:
       url: https://www.citadelcie.com
 
+  - id: coalmine
+    type: venue
+    adapter: red61                      # box office; the Squarespace site has no events feed
+    params:
+      events_url: https://tickets.coalminetheatre.com/events/
+      default_venue:
+        name: The Coal Mine Theatre
+        address: 2076 Danforth Ave, Toronto, ON, Canada
+
   - id: rockbottom
     type: company
     adapter: llm
