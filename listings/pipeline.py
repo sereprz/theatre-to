@@ -62,7 +62,9 @@ def _check(source: Source, rows: list[Show], today: date) -> list[str]:
         prev_rows = _upcoming([Show(**r) for r in prev["shows"]], today)
         if prev_rows and len(rows) < len(prev_rows) * DROP_WARN_RATIO:
             warnings.append(f"{len(rows)} upcoming rows, down from {len(prev_rows)} still-upcoming on {prev['run_date']}")
-        gone = {(r.title, r.date) for r in prev_rows} - {(r.title, r.date) for r in rows}
+        # Titles are compared as the merge compares them, so "Dalmatian's" vs "Dalmatian’s" isn't a change.
+        current = {(merge._norm(r.title), r.date) for r in rows}
+        gone = {(r.title, r.date) for r in prev_rows if (merge._norm(r.title), r.date) not in current}
         if gone and len(gone) <= 10:
             warnings.append("no longer listed: " + "; ".join(f"{t} {d}" for t, d in sorted(gone, key=lambda x: x[1])))
         elif gone:
