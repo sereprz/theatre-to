@@ -2,6 +2,7 @@
 
 import json
 import re
+import shutil
 import traceback
 from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
@@ -15,6 +16,7 @@ from .schema import Show
 SNAPSHOTS = ROOT / "snapshots"
 OUTPUT = ROOT / "out" / "shows.json"
 IMAGES = ROOT / "out" / "images"
+SITE_PAGE = ROOT / "index.html"  # copied next to shows.json, so out/ is the whole static site
 DROP_WARN_RATIO = 0.5  # warn when a source returns under half of last run's upcoming rows
 
 
@@ -136,5 +138,6 @@ def run(config: Config, only: list[str] | None = None, verbose: bool = False) ->
     with_image = sum(1 for r in rows if r["image"])
     print(f"images: {with_image}/{len(rows)} performances have one, {downloaded} downloaded this run")
     merge.write_json(rows, OUTPUT, datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"))
-    print(f"\n{len(rows)} performances -> {OUTPUT.relative_to(ROOT)}")
+    shutil.copyfile(SITE_PAGE, OUTPUT.parent / SITE_PAGE.name)
+    print(f"\n{len(rows)} performances -> {OUTPUT.relative_to(ROOT)}; site in {OUTPUT.parent.relative_to(ROOT)}/")
     return 1 if failed else 0

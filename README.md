@@ -9,6 +9,11 @@ uv run --env-file .env python -m listings rockbottom   # re-run one source; the 
 uv run pytest
 ```
 
+Each run also copies `index.html` into `out/`, so `out/` is the whole static site (`index.html`,
+`shows.json`, `images/`). To preview it: `python3 -m http.server -d out` and open http://localhost:8000.
+Opening `out/index.html` straight from disk shows the page's sample data instead, because browsers
+block `fetch` on `file://` pages.
+
 The LLM sources need an Anthropic API key: `cp .env.example .env` and fill in
 `ANTHROPIC_API_KEY` (`.env` is git-ignored).
 
