@@ -54,6 +54,12 @@ def _venue(item: dict, default: dict) -> Venue:
     return Venue(name=name or default["name"], address=address or default.get("address"))
 
 
+def _image(item: dict) -> str | None:
+    """assetUrl is a bare folder ending in '/' when the event has no image."""
+    url = item.get("assetUrl") or ""
+    return url if url and not url.endswith("/") else None
+
+
 def to_shows(items: list[dict], source: Source, tz: ZoneInfo) -> list[Show]:
     p = source.params
     base = "{0.scheme}://{0.netloc}".format(urlsplit(p["url"]))
@@ -74,6 +80,7 @@ def to_shows(items: list[dict], source: Source, tz: ZoneInfo) -> list[Show]:
                 venue=_venue(item, p["default_venue"]),
                 featured=bool(item.get("starred")),
                 url=base + item["fullUrl"],
+                image_url=_image(item),
             )
         )
     return shows

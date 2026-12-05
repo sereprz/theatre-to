@@ -31,7 +31,7 @@ def _text(fragment: str) -> str:
 
 
 def parse_event_page(page: str) -> dict:
-    """{'title', 'venue', 'address', 'performances': [datetime, ...]}. Raises ValueError."""
+    """{'title', 'venue', 'address', 'image', 'performances': [datetime, ...]}. Raises ValueError."""
     title = re.search(r'<meta property="og:title" content="([^"]*)"', page)
     data = re.search(r"data-performances='([^']*)'", page)
     if not title or not data:
@@ -46,7 +46,9 @@ def parse_event_page(page: str) -> dict:
     if section := re.search(r'class="venu-main".*?<h3>(.*?)</h3>\s*<div class="addres-pin">(.*?)</div>', page, re.S):
         venue = _text(section[1]) or None
         address = ", ".join(t for t in (_text(p) for p in re.findall(r"<p>(.*?)</p>", section[2], re.S)) if t) or None
-    return {"title": _text(title[1]), "venue": venue, "address": address, "performances": starts}
+    image = re.search(r'<meta property="og:image" content="([^"]+)"', page)
+    return {"title": _text(title[1]), "venue": venue, "address": address,
+            "image": html.unescape(image[1]) if image else None, "performances": starts}
 
 
 def fetch(source: Source, ctx: Context) -> tuple[list[Show], dict]:
@@ -69,6 +71,6 @@ def fetch(source: Source, ctx: Context) -> tuple[list[Show], dict]:
         for start in event["performances"]:
             shows.append(Show(
                 source_id=source.id, title=event["title"], date=start.date(), start_time=start.strftime("%H:%M"),
-                venue=venue, url=link, ticket_url=link,
+                venue=venue, url=link, ticket_url=link, image_url=event["image"],
             ))
     return shows, {"events_checked": len(links), "warnings": warnings}

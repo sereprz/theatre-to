@@ -35,6 +35,8 @@ class ExtractedShow(BaseModel):
     producer: str | None
     url: str | None = Field(description="the source's own page for this show")
     ticket_url: str | None
+    image_url: str | None = Field(description="the show's poster or production image: an img src or og:image URL "
+                                              "exactly as it appears on the show's page; null if none")
     evidence_url: str = Field(description="page where this date and time were confirmed")
     evidence_quote: str = Field(description="short verbatim text from evidence_url showing the date")
 
@@ -75,6 +77,7 @@ def _to_show(row: ExtractedShow, source: Source) -> Show:
         producer=row.producer,
         url=row.url,
         ticket_url=row.ticket_url,
+        image_url=row.image_url,
         evidence_url=row.evidence_url,
         evidence_quote=row.evidence_quote,
     )

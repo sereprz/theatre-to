@@ -45,6 +45,7 @@ def test_page_without_performance_dates_is_not_a_performance():
 
 CARD = """<div class="jet-listing-grid__item jet-listing-dynamic-post-1" data-post-id="1">
 <div class="jet-engine-listing-overlay-wrap" data-url="https://tc.example/event/henry/">
+<img src="https://tc.example/wordpress/wp-content/uploads/2026/11/Henry-IV.png" alt="">
 <div>Feb 4, 2027 -</div><div>Feb 14, 2027</div><h2>Henry IV</h2>
 <div>A World Premiere | Presented by Shakespeare BASH&#8217;d</div><div>BMO Incubator</div>
 <a href="http://tc.vbotickets.com/event/henry_iv/215414"><span>Get Tickets</span></a></div></div>"""
@@ -56,3 +57,4 @@ def test_parse_cards():
     assert card["presenter"] == "Shakespeare BASH’d" and card["producer"] is None
     assert card["room"] == "BMO Incubator"
     assert card["ticket_url"] == "https://tc.vbotickets.com/event/henry_iv/215414"
+    assert card["image"] == "https://tc.example/wordpress/wp-content/uploads/2026/11/Henry-IV.png"

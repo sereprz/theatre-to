@@ -1,1 +1,1 @@
-"""Combine upcoming show listings from venue and company websites into one spreadsheet."""
+"""Combine upcoming show listings from venue and company websites into one JSON file."""

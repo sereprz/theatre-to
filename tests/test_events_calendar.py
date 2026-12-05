@@ -49,3 +49,12 @@ def test_follows_pagination_with_crawl_delay():
     slept = []
     events = fetch_events("https://x.example/", date(2026, 11, 26), 10, get_json=pages.__getitem__, sleep=slept.append)
     assert [e["title"] for e in events] == ["Provisions", "B"] and slept == [10]
+
+
+def test_image_from_featured_image_else_description():
+    featured = event(image={"url": "https://x.example/feature.jpg"}, description='<img src="https://x.example/d.png">')
+    described = event(image=False, description='<p><img class="a" src="https://x.example/banner.png?a=1&amp;b=2"></p>')
+    none = event(image=False, description="<p>No pictures</p>")
+    assert [s.image_url for s in to_shows([featured, described, none], SOURCE)] == [
+        "https://x.example/feature.jpg", "https://x.example/banner.png?a=1&b=2", None,
+    ]
