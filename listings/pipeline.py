@@ -1,4 +1,4 @@
-"""Run every source, snapshot its rows, check them against the last run, write the spreadsheet."""
+"""Run every source, snapshot its rows, check them against the last run, write the JSON output."""
 
 import json
 import re
@@ -12,7 +12,7 @@ from .config import ROOT, Config, Source
 from .schema import Show
 
 SNAPSHOTS = ROOT / "snapshots"
-OUTPUT = ROOT / "out" / "shows.csv"
+OUTPUT = ROOT / "out" / "shows.json"
 DROP_WARN_RATIO = 0.5  # warn when a source returns under half of last run's upcoming rows
 
 
@@ -100,7 +100,7 @@ def run(config: Config, only: list[str] | None = None, verbose: bool = False) ->
 
     for source in config.sources:
         if only and source.id not in only:
-            # Not re-run this time: keep its latest snapshot in the spreadsheet.
+            # Not re-run this time: keep its latest snapshot in the output.
             prev = _previous_snapshot(source.id, date.max)
             if prev:
                 all_rows += _upcoming([Show(**r) for r in prev["shows"]], today)
@@ -124,6 +124,6 @@ def run(config: Config, only: list[str] | None = None, verbose: bool = False) ->
     pruned = prune_snapshots(today, config.snapshot_retention_days)
     if pruned:
         print(f"pruned {len(pruned)} snapshot(s) older than {config.snapshot_retention_days} days")
-    merge.write_csv(rows, OUTPUT)
+    merge.write_json(rows, OUTPUT, datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"))
     print(f"\n{len(rows)} performances -> {OUTPUT.relative_to(ROOT)}")
     return 1 if failed else 0

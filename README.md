@@ -1,7 +1,7 @@
 # theatre listings
 
-Collects upcoming shows from venue and company websites into one spreadsheet, `out/shows.csv`,
-with one row per performance.
+Collects upcoming shows from venue and company websites into one JSON file, `out/shows.json`,
+with one entry per performance, for the static website to read.
 
 ```
 uv run python -m listings              # run every source

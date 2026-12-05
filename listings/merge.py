@@ -1,16 +1,15 @@
-"""Combine rows from every source, collapse duplicates, write the spreadsheet."""
+"""Combine rows from every source, collapse duplicates, write the JSON for the website."""
 
-import csv
-from datetime import date
+import json
 import re
 import unicodedata
 from pathlib import Path
 
 from .schema import Show
 
-COLUMNS = [
-    "date", "day_of_week", "start_time", "end_time", "title", "venue", "venue_address",
-    "presenter", "producer", "featured", "url", "ticket_url", "sources", "evidence_url",
+FIELDS = [
+    "date", "start_time", "end_time", "title", "venue", "presenter", "producer", "featured",
+    "url", "ticket_url", "sources", "evidence_url",
 ]
 SOURCE_TYPE_ORDER = {"venue": 0, "presenter": 1, "company": 2}
 
@@ -48,17 +47,9 @@ def merge(shows: list[Show], source_types: dict[str, str]) -> list[dict]:
     return sorted(merged.values(), key=lambda r: (r["date"], r["start_time"] or "", r["venue"]["name"], r["title"]))
 
 
-def write_csv(rows: list[dict], path: Path) -> None:
+def write_json(rows: list[dict], path: Path, generated_at: str) -> None:
+    """Write the merged performances for the website: one object per performance, venue nested."""
+    shows = [{c: r.get(c) for c in FIELDS} for r in rows]
     path.parent.mkdir(parents=True, exist_ok=True)
-    with path.open("w", newline="") as f:
-        writer = csv.DictWriter(f, fieldnames=COLUMNS)
-        writer.writeheader()
-        for r in rows:
-            writer.writerow({
-                **{c: r.get(c) for c in COLUMNS},
-                "day_of_week": date.fromisoformat(r["date"]).strftime("%A"),
-                "venue": r["venue"]["name"],
-                "venue_address": r["venue"].get("address"),
-                "featured": "yes" if r["featured"] else "",
-                "sources": ", ".join(r["sources"]),
-            })
+    path.write_text(json.dumps({"generated_at": generated_at, "count": len(shows), "shows": shows},
+                               indent=2, ensure_ascii=False) + "\n")
