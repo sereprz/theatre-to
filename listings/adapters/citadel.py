@@ -75,7 +75,9 @@ def _credit(lines: list[str]) -> str:
 
 
 def parse_event_page(page: str) -> dict:
-    """{'date_lines', 'venue', 'address', 'presenter', 'ticket_url'} from an event page."""
+    """{'date_lines', 'venue', 'address', 'presenter', 'ticket_url', 'image'} from an event page."""
+    image = re.search(r'<meta property="og:image" content="([^"]+)"', page)
+    image = html.unescape(image[1]) if image else None
     if m := re.search(r'class="[^"]*event-single__dates[^"]*">(.*?)</span>', page, re.S):
         date_lines = _lines(m[1])
         info = re.search(r'class="[^"]*event-single__livestream-info[^"]*">(.*?)</div>', page, re.S)
@@ -87,7 +89,8 @@ def parse_event_page(page: str) -> dict:
             None,
         )
         if not heading:
-            return {"date_lines": [], "venue": None, "address": None, "presenter": PRESENTER, "ticket_url": None}
+            return {"date_lines": [], "venue": None, "address": None, "presenter": PRESENTER, "ticket_url": None,
+                    "image": image}
         date_lines = [_text(heading[1])]
         para = re.search(r"<p\b[^>]*>(.*?)</p>", body[heading.end():], re.S)
         info_lines = _lines(para[1]) if para else []
@@ -100,6 +103,7 @@ def parse_event_page(page: str) -> dict:
         "address": info_lines[1] if len(info_lines) > 1 else None,
         "presenter": _credit(info_lines[2:]),
         "ticket_url": ticket[1] if ticket else None,
+        "image": image,
     }
 
 
@@ -153,6 +157,7 @@ def fetch(source: Source, ctx: Context) -> tuple[list[Show], dict]:
                         source_id=source.id, title=title, date=day, start_time=start,
                         venue=Venue(name=info["venue"] or PRESENTER, address=info["address"]),
                         presenter=info["presenter"], url=event["link"], ticket_url=info["ticket_url"],
+                        image_url=info["image"],
                     ))
         if not info["date_lines"]:
             warnings.append(f"{title}: no dates found on {event['link']}")

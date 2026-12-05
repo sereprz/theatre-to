@@ -68,11 +68,13 @@ def parse_cards(page: str) -> list[dict]:
         if not url or len(lines) < 5:
             continue
         ticket = re.search(r'<a[^>]+href="([^"]+)"[^>]*>(?:\s*<[^>]+>)*\s*Get Tickets', chunk)
+        image = re.search(r'(?:src="|data-src="|url\()[\'"]?([^"\')\s]+/uploads/[^"\')\s]+)', chunk)
         presenter, producer = _credits(lines[3])
         cards.append({
             "url": url[1], "start": _card_date(lines[0]), "end": _card_date(lines[1]), "title": lines[2],
             "presenter": presenter, "producer": producer, "room": lines[4],
             "ticket_url": ticket[1].replace("http://", "https://", 1) if ticket else None,
+            "image": html.unescape(image[1]) if image else None,
         })
     return cards
 
@@ -129,6 +131,6 @@ def fetch(source: Source, ctx: Context) -> tuple[list[Show], dict]:
                 shows.append(Show(
                     source_id=source.id, title=card["title"], date=day, start_time=start_time, venue=venue,
                     presenter=card["presenter"], producer=card["producer"], url=card["url"],
-                    ticket_url=card["ticket_url"],
+                    ticket_url=card["ticket_url"], image_url=card["image"],
                 ))
     return shows, {"cards": len(cards), "not_performances": skipped, "warnings": warnings}

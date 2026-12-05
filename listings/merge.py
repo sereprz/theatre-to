@@ -9,7 +9,7 @@ from .schema import Show
 
 FIELDS = [
     "date", "start_time", "end_time", "title", "venue", "presenter", "producer", "featured",
-    "url", "ticket_url", "sources", "evidence_url",
+    "url", "ticket_url", "image", "image_url", "sources", "evidence_url",
 ]
 SOURCE_TYPE_ORDER = {"venue": 0, "presenter": 1, "company": 2}
 

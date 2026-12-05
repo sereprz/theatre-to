@@ -10,6 +10,7 @@ Params:
   crawl_delay    seconds between requests, from the site's robots.txt (default 0)
 """
 
+import re
 import time
 from datetime import datetime
 from html import unescape
@@ -29,6 +30,14 @@ def _venue(event: dict, default: dict) -> Venue:
         return Venue(**default)
     address = ", ".join(x for x in (v.get("address"), v.get("city"), v.get("province") or v.get("state")) if x)
     return Venue(name=v["venue"], address=address or None)
+
+
+def _image(event: dict) -> str | None:
+    """The featured image, else the first image in the description (Factory puts its banner there)."""
+    if isinstance(event.get("image"), dict) and event["image"].get("url"):
+        return event["image"]["url"]
+    m = re.search(r'<img\b[^>]*\bsrc="([^"]+)"', event.get("description") or "")
+    return unescape(m[1]) if m else None
 
 
 def to_shows(events: list[dict], source: Source) -> list[Show]:
@@ -51,6 +60,7 @@ def to_shows(events: list[dict], source: Source) -> list[Show]:
             venue=_venue(e, p["default_venue"]),
             featured=bool(e.get("featured")),
             url=e.get("website") or e["url"],
+            image_url=_image(e),
         ))
     return shows
 

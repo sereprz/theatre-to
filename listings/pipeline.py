@@ -5,14 +5,16 @@ import re
 import traceback
 from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
+from urllib.parse import urlsplit
 from zoneinfo import ZoneInfo
 
-from . import adapters, merge
+from . import adapters, images, merge
 from .config import ROOT, Config, Source
 from .schema import Show
 
 SNAPSHOTS = ROOT / "snapshots"
 OUTPUT = ROOT / "out" / "shows.json"
+IMAGES = ROOT / "out" / "images"
 DROP_WARN_RATIO = 0.5  # warn when a source returns under half of last run's upcoming rows
 
 
@@ -124,6 +126,13 @@ def run(config: Config, only: list[str] | None = None, verbose: bool = False) ->
     pruned = prune_snapshots(today, config.snapshot_retention_days)
     if pruned:
         print(f"pruned {len(pruned)} snapshot(s) older than {config.snapshot_retention_days} days")
+    delays = {urlsplit(s.params["url"]).netloc: s.params["crawl_delay"]
+              for s in config.sources if s.params.get("crawl_delay") and s.params.get("url")}
+    downloaded, image_warnings = images.attach(rows, IMAGES, delays)
+    for w in image_warnings:
+        print(f"{'':<16} WARN {w}")
+    with_image = sum(1 for r in rows if r["image"])
+    print(f"images: {with_image}/{len(rows)} performances have one, {downloaded} downloaded this run")
     merge.write_json(rows, OUTPUT, datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"))
     print(f"\n{len(rows)} performances -> {OUTPUT.relative_to(ROOT)}")
     return 1 if failed else 0

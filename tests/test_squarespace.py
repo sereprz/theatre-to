@@ -56,3 +56,9 @@ def test_follows_pagination_until_no_upcoming():
         },
     }
     assert [i["id"] for i in fetch_upcoming("https://example.com/events", get_json=pages.__getitem__)] == ["a"]
+
+
+def test_image_only_when_asset_url_is_a_file():
+    items = [item("a", "A", SAT_1930, SAT_2100, assetUrl="https://cdn.example/content/v1/x/poster.jpg"),
+             item("b", "B", SAT_1930, SAT_2100, assetUrl="https://static1.example/static/x/y/z/1792349415592/")]
+    assert [s.image_url for s in to_shows(items, SOURCE, TZ)] == ["https://cdn.example/content/v1/x/poster.jpg", None]

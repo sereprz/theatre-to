@@ -24,6 +24,7 @@ class Show(BaseModel):
     producer: str | None = None
     url: str | None = None
     ticket_url: str | None = None
+    image_url: str | None = None  # the show's poster or production image, on the source's site
     # Required on LLM-extracted rows: the page a date was confirmed on, and the text that shows it.
     evidence_url: str | None = None
     evidence_quote: str | None = None

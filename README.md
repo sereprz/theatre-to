@@ -21,6 +21,8 @@ uv run pytest
 4. If a source fails, its last snapshot (upcoming rows only) is used instead, and the run exits 1.
 5. All rows are merged: the same performance (date + time + venue + title, normalized) reported by
    two sources becomes one row. The venue's row wins, and gaps are filled from the others.
+6. Each show's image (`image_url`, where the source has one) is downloaded once into `out/images/`
+   and referenced from `shows.json` as `image`. Images no current show uses are deleted.
 
 ## Adapters
 

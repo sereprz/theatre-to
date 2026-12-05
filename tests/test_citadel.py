@@ -24,7 +24,8 @@ def test_unparseable_lines_raise(line):
         parse_date_line(line)
 
 
-STANDARD = """<body><header>nav</header>
+STANDARD = """<head><meta property="og:image" content="https://cie.example/poster-1024x684.jpg" /></head>
+<body><header>nav</header>
 <a href="https://tix.example/1" class="button">Get Tickets</a>
 <span class="single-post-area__date event-single__dates">
   Dec 16-19, 2026 @ 8PM<br />
@@ -49,6 +50,7 @@ def test_standard_layout():
     assert (info["venue"], info["address"]) == ("The Citadel: Ross Centre for Dance", "304 Parliament Street")
     assert info["presenter"] == "Citadel + Compagnie, co-presented with Echo Chamber"
     assert info["ticket_url"] == "https://tix.example/1"
+    assert info["image"] == "https://cie.example/poster-1024x684.jpg"
 
 
 def test_festival_layout():
@@ -56,6 +58,7 @@ def test_festival_layout():
     assert info["date_lines"] == ["Apr 6-17, 2027"]
     assert info["venue"] == "The Citadel: Ross Centre for Dance"
     assert info["presenter"] == "Citadel + Compagnie"
+    assert info["image"] is None
 
 
 def test_current_seasons():
