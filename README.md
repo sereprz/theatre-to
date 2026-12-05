@@ -4,10 +4,13 @@ Collects upcoming shows from venue and company websites into one JSON file, `out
 with one entry per performance, for the static website to read.
 
 ```
-uv run python -m listings              # run every source
-uv run python -m listings rockbottom   # re-run one source; the others come from their latest snapshot
+uv run --env-file .env python -m listings              # run every source
+uv run --env-file .env python -m listings rockbottom   # re-run one source; the others come from their latest snapshot
 uv run pytest
 ```
+
+The LLM sources need an Anthropic API key: `cp .env.example .env` and fill in
+`ANTHROPIC_API_KEY` (`.env` is git-ignored).
 
 ## How it works
 
