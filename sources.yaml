@@ -4,7 +4,6 @@
 #   exclude_titles:  regexes; matching rows are dropped (rentals, classes, rehearsals)
 
 timezone: America/Toronto
-snapshot_retention_days: 10            # each source's latest snapshot is always kept
 
 llm:
   model: claude-opus-5-5

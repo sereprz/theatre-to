@@ -1,0 +1,3623 @@
+{
+  "generated_at": "2026-12-07T01:27:23Z",
+  "count": 172,
+  "shows": [
+    {
+      "date": "2026-12-08",
+      "start_time": "17:00",
+      "end_time": null,
+      "title": "A Raccoon Solstice",
+      "venue": {
+        "name": "West Toronto Railpath",
+        "address": "Starts at Dupont St and Osler St, Toronto"
+      },
+      "presenter": "Theatre Direct",
+      "producer": "Theatre Direct and Common Boots Theatre",
+      "featured": true,
+      "url": "https://theatredirect.ca/season/raccoon-solstice/",
+      "ticket_url": "https://theatredirect.ca/season/raccoon-solstice/#tickets",
+      "image": "images/132d73a167445e94.jpg",
+      "image_url": "https://theatredirect.ca/wp-content/uploads/A-Raccoon-Solstice-Landscape-1920-x-1080_Key-Art-with-Title.jpg",
+      "sources": [
+        "theatredirect"
+      ],
+      "evidence_url": "https://theatredirect.ca/season/raccoon-solstice/#tickets"
+    },
+    {
+      "date": "2026-12-09",
+      "start_time": "17:00",
+      "end_time": null,
+      "title": "A Raccoon Solstice",
+      "venue": {
+        "name": "West Toronto Railpath",
+        "address": "Starts at Dupont St and Osler St, Toronto"
+      },
+      "presenter": "Theatre Direct",
+      "producer": "Theatre Direct and Common Boots Theatre",
+      "featured": true,
+      "url": "https://theatredirect.ca/season/raccoon-solstice/",
+      "ticket_url": "https://theatredirect.ca/season/raccoon-solstice/#tickets",
+      "image": "images/132d73a167445e94.jpg",
+      "image_url": "https://theatredirect.ca/wp-content/uploads/A-Raccoon-Solstice-Landscape-1920-x-1080_Key-Art-with-Title.jpg",
+      "sources": [
+        "theatredirect"
+      ],
+      "evidence_url": "https://theatredirect.ca/season/raccoon-solstice/#tickets"
+    },
+    {
+      "date": "2026-12-09",
+      "start_time": "19:00",
+      "end_time": "20:15",
+      "title": "Bad Dog Academy Showcase",
+      "venue": {
+        "name": "Sweet Action Theatre",
+        "address": "Artscape Youngplace, 180 Shaw St, Unit 106, Toronto, ON M6J 2W5, Canada"
+      },
+      "presenter": null,
+      "producer": null,
+      "featured": false,
+      "url": "https://www.sweetaction.ca/events/2026/12/9/bad-dog-academy-showcase",
+      "ticket_url": null,
+      "image": null,
+      "image_url": null,
+      "sources": [
+        "sweetaction"
+      ],
+      "evidence_url": null
+    },
+    {
+      "date": "2026-12-10",
+      "start_time": "17:00",
+      "end_time": null,
+      "title": "A Raccoon Solstice",
+      "venue": {
+        "name": "West Toronto Railpath",
+        "address": "Starts at Dupont St and Osler St, Toronto"
+      },
+      "presenter": "Theatre Direct",
+      "producer": "Theatre Direct and Common Boots Theatre",
+      "featured": true,
+      "url": "https://theatredirect.ca/season/raccoon-solstice/",
+      "ticket_url": "https://theatredirect.ca/season/raccoon-solstice/#tickets",
+      "image": "images/132d73a167445e94.jpg",
+      "image_url": "https://theatredirect.ca/wp-content/uploads/A-Raccoon-Solstice-Landscape-1920-x-1080_Key-Art-with-Title.jpg",
+      "sources": [
+        "theatredirect"
+      ],
+      "evidence_url": "https://theatredirect.ca/season/raccoon-solstice/#tickets"
+    },
+    {
+      "date": "2026-12-10",
+      "start_time": "19:30",
+      "end_time": "21:00",
+      "title": "Holiday: An Improvised Musical",
+      "venue": {
+        "name": "Factory Theatre",
+        "address": "125 Bathurst St, Toronto, ON M5V 2R2, Canada"
+      },
+      "presenter": null,
+      "producer": null,
+      "featured": false,
+      "url": "https://www.factorytheatre.ca/event/holiday-an-improvised-musical/2026-12-10/",
+      "ticket_url": null,
+      "image": "images/f0f970986f4085a6.png",
+      "image_url": "https://www.factorytheatre.ca/wp-content/uploads/2026/11/holiday-banner-final-2048x768-1-1200x450.png",
+      "sources": [
+        "factory"
+      ],
+      "evidence_url": null
+    },
+    {
+      "date": "2026-12-11",
+      "start_time": "17:00",
+      "end_time": null,
+      "title": "A Raccoon Solstice",
+      "venue": {
+        "name": "West Toronto Railpath",
+        "address": "Starts at Dupont St and Osler St, Toronto"
+      },
+      "presenter": "Theatre Direct",
+      "producer": "Theatre Direct and Common Boots Theatre",
+      "featured": true,
+      "url": "https://theatredirect.ca/season/raccoon-solstice/",
+      "ticket_url": "https://theatredirect.ca/season/raccoon-solstice/#tickets",
+      "image": "images/132d73a167445e94.jpg",
+      "image_url": "https://theatredirect.ca/wp-content/uploads/A-Raccoon-Solstice-Landscape-1920-x-1080_Key-Art-with-Title.jpg",
+      "sources": [
+        "theatredirect"
+      ],
+      "evidence_url": "https://theatredirect.ca/season/raccoon-solstice/#tickets"
+    },
+    {
+      "date": "2026-12-11",
+      "start_time": "18:45",
+      "end_time": "22:00",
+      "title": "Meisner Class Showcase",
+      "venue": {
+        "name": "Sweet Action Theatre",
+        "address": "Artscape Youngplace, 180 Shaw St, Unit 106, Toronto, ON M6J 2W5, Canada"
+      },
+      "presenter": null,
+      "producer": null,
+      "featured": false,
+      "url": "https://www.sweetaction.ca/events/2026/12/11/meisner-class-showcase",
+      "ticket_url": null,
+      "image": null,
+      "image_url": null,
+      "sources": [
+        "sweetaction"
+      ],
+      "evidence_url": null
+    },
+    {
+      "date": "2026-12-11",
+      "start_time": "19:30",
+      "end_time": "21:00",
+      "title": "Holiday: An Improvised Musical",
+      "venue": {
+        "name": "Factory Theatre",
+        "address": "125 Bathurst St, Toronto, ON M5V 2R2, Canada"
+      },
+      "presenter": null,
+      "producer": null,
+      "featured": false,
+      "url": "https://www.factorytheatre.ca/event/holiday-an-improvised-musical/2026-12-11/",
+      "ticket_url": null,
+      "image": "images/f0f970986f4085a6.png",
+      "image_url": "https://www.factorytheatre.ca/wp-content/uploads/2026/11/holiday-banner-final-2048x768-1-1200x450.png",
+      "sources": [
+        "factory"
+      ],
+      "evidence_url": null
+    },
+    {
+      "date": "2026-12-12",
+      "start_time": "15:00",
+      "end_time": "17:00",
+      "title": "BDB Comedy",
+      "venue": {
+        "name": "Sweet Action Theatre",
+        "address": "Artscape Youngplace, 180 Shaw St, Unit 106, Toronto, ON M6J 2W5, Canada"
+      },
+      "presenter": null,
+      "producer": null,
+      "featured": false,
+      "url": "https://www.sweetaction.ca/events/2026/12/12/bdb-comedy",
+      "ticket_url": null,
+      "image": null,
+      "image_url": null,
+      "sources": [
+        "sweetaction"
+      ],
+      "evidence_url": null
+    },
+    {
+      "date": "2026-12-12",
+      "start_time": "17:00",
+      "end_time": null,
+      "title": "A Raccoon Solstice",
+      "venue": {
+        "name": "West Toronto Railpath",
+        "address": "Starts at Dupont St and Osler St, Toronto"
+      },
+      "presenter": "Theatre Direct",
+      "producer": "Theatre Direct and Common Boots Theatre",
+      "featured": true,
+      "url": "https://theatredirect.ca/season/raccoon-solstice/",
+      "ticket_url": "https://theatredirect.ca/season/raccoon-solstice/#tickets",
+      "image": "images/132d73a167445e94.jpg",
+      "image_url": "https://theatredirect.ca/wp-content/uploads/A-Raccoon-Solstice-Landscape-1920-x-1080_Key-Art-with-Title.jpg",
+      "sources": [
+        "theatredirect"
+      ],
+      "evidence_url": "https://theatredirect.ca/season/raccoon-solstice/#tickets"
+    },
+    {
+      "date": "2026-12-12",
+      "start_time": "18:00",
+      "end_time": "23:00",
+      "title": "Bad Dog Academy Grad",
+      "venue": {
+        "name": "Sweet Action Theatre",
+        "address": "Artscape Youngplace, 180 Shaw St, Unit 106, Toronto, ON M6J 2W5, Canada"
+      },
+      "presenter": null,
+      "producer": null,
+      "featured": false,
+      "url": "https://www.sweetaction.ca/events/2026/12/12/bad-dog-academy-grad",
+      "ticket_url": null,
+      "image": null,
+      "image_url": null,
+      "sources": [
+        "sweetaction"
+      ],
+      "evidence_url": null
+    },
+    {
+      "date": "2026-12-12",
+      "start_time": "19:30",
+      "end_time": "21:00",
+      "title": "Holiday: An Improvised Musical",
+      "venue": {
+        "name": "Factory Theatre",
+        "address": "125 Bathurst St, Toronto, ON M5V 2R2, Canada"
+      },
+      "presenter": null,
+      "producer": null,
+      "featured": false,
+      "url": "https://www.factorytheatre.ca/event/holiday-an-improvised-musical/2026-12-12/",
+      "ticket_url": null,
+      "image": "images/f0f970986f4085a6.png",
+      "image_url": "https://www.factorytheatre.ca/wp-content/uploads/2026/11/holiday-banner-final-2048x768-1-1200x450.png",
+      "sources": [
+        "factory"
+      ],
+      "evidence_url": null
+    },
+    {
+      "date": "2026-12-12",
+      "start_time": "21:00",
+      "end_time": null,
+      "title": "Larry’s Christmas Cabaret 2026",
+      "venue": {
+        "name": "The Citadel: Ross Centre for Dance",
+        "address": "304 Parliament Street"
+      },
+      "presenter": "Citadel + Compagnie",
+      "producer": null,
+      "featured": false,
+      "url": "https://www.citadelcie.com/event/larrys-christmas-cabaret-2026/",
+      "ticket_url": "https://citadelcie.tickit.ca/events/35322",
+      "image": "images/b04ac33e92ba4640.jpg",
+      "image_url": "https://www.citadelcie.com/wp-content/uploads/2026/05/Larryschristmas.2023.KendraEpik.5-scaled.jpg",
+      "sources": [
+        "citadel"
+      ],
+      "evidence_url": null
+    },
+    {
+      "date": "2026-12-13",
+      "start_time": "14:00",
+      "end_time": "15:30",
+      "title": "Holiday: An Improvised Musical",
+      "venue": {
+        "name": "Factory Theatre",
+        "address": "125 Bathurst St, Toronto, ON M5V 2R2, Canada"
+      },
+      "presenter": null,
+      "producer": null,
+      "featured": false,
+      "url": "https://www.factorytheatre.ca/event/holiday-an-improvised-musical/2026-12-13/",
+      "ticket_url": null,
+      "image": "images/f0f970986f4085a6.png",
+      "image_url": "https://www.factorytheatre.ca/wp-content/uploads/2026/11/holiday-banner-final-2048x768-1-1200x450.png",
+      "sources": [
+        "factory"
+      ],
+      "evidence_url": null
+    },
+    {
+      "date": "2026-12-13",
+      "start_time": "17:00",
+      "end_time": null,
+      "title": "A Raccoon Solstice",
+      "venue": {
+        "name": "West Toronto Railpath",
+        "address": "Starts at Dupont St and Osler St, Toronto"
+      },
+      "presenter": "Theatre Direct",
+      "producer": "Theatre Direct and Common Boots Theatre",
+      "featured": true,
+      "url": "https://theatredirect.ca/season/raccoon-solstice/",
+      "ticket_url": "https://theatredirect.ca/season/raccoon-solstice/#tickets",
+      "image": "images/132d73a167445e94.jpg",
+      "image_url": "https://theatredirect.ca/wp-content/uploads/A-Raccoon-Solstice-Landscape-1920-x-1080_Key-Art-with-Title.jpg",
+      "sources": [
+        "theatredirect"
+      ],
+      "evidence_url": "https://theatredirect.ca/season/raccoon-solstice/#tickets"
+    },
+    {
+      "date": "2026-12-13",
+      "start_time": "18:00",
+      "end_time": "23:00",
+      "title": "Bad Dog Academy Grad",
+      "venue": {
+        "name": "Sweet Action Theatre",
+        "address": "Artscape Youngplace, 180 Shaw St, Unit 106, Toronto, ON M6J 2W5, Canada"
+      },
+      "presenter": null,
+      "producer": null,
+      "featured": false,
+      "url": "https://www.sweetaction.ca/events/2026/12/13/bad-dog-academy-grad",
+      "ticket_url": null,
+      "image": null,
+      "image_url": null,
+      "sources": [
+        "sweetaction"
+      ],
+      "evidence_url": null
+    },
+    {
+      "date": "2026-12-15",
+      "start_time": "17:00",
+      "end_time": null,
+      "title": "A Raccoon Solstice",
+      "venue": {
+        "name": "West Toronto Railpath",
+        "address": "Starts at Dupont St and Osler St, Toronto"
+      },
+      "presenter": "Theatre Direct",
+      "producer": "Theatre Direct and Common Boots Theatre",
+      "featured": true,
+      "url": "https://theatredirect.ca/season/raccoon-solstice/",
+      "ticket_url": "https://theatredirect.ca/season/raccoon-solstice/#tickets",
+      "image": "images/132d73a167445e94.jpg",
+      "image_url": "https://theatredirect.ca/wp-content/uploads/A-Raccoon-Solstice-Landscape-1920-x-1080_Key-Art-with-Title.jpg",
+      "sources": [
+        "theatredirect"
+      ],
+      "evidence_url": "https://theatredirect.ca/season/raccoon-solstice/#tickets"
+    },
+    {
+      "date": "2026-12-15",
+      "start_time": "19:30",
+      "end_time": "21:00",
+      "title": "Holiday: An Improvised Musical",
+      "venue": {
+        "name": "Factory Theatre",
+        "address": "125 Bathurst St, Toronto, ON M5V 2R2, Canada"
+      },
+      "presenter": null,
+      "producer": null,
+      "featured": false,
+      "url": "https://www.factorytheatre.ca/event/holiday-an-improvised-musical/2026-12-15/",
+      "ticket_url": null,
+      "image": "images/f0f970986f4085a6.png",
+      "image_url": "https://www.factorytheatre.ca/wp-content/uploads/2026/11/holiday-banner-final-2048x768-1-1200x450.png",
+      "sources": [
+        "factory"
+      ],
+      "evidence_url": null
+    },
+    {
+      "date": "2026-12-16",
+      "start_time": "17:00",
+      "end_time": null,
+      "title": "A Raccoon Solstice",
+      "venue": {
+        "name": "West Toronto Railpath",
+        "address": "Starts at Dupont St and Osler St, Toronto"
+      },
+      "presenter": "Theatre Direct",
+      "producer": "Theatre Direct and Common Boots Theatre",
+      "featured": true,
+      "url": "https://theatredirect.ca/season/raccoon-solstice/",
+      "ticket_url": "https://theatredirect.ca/season/raccoon-solstice/#tickets",
+      "image": "images/132d73a167445e94.jpg",
+      "image_url": "https://theatredirect.ca/wp-content/uploads/A-Raccoon-Solstice-Landscape-1920-x-1080_Key-Art-with-Title.jpg",
+      "sources": [
+        "theatredirect"
+      ],
+      "evidence_url": "https://theatredirect.ca/season/raccoon-solstice/#tickets"
+    },
+    {
+      "date": "2026-12-16",
+      "start_time": "19:30",
+      "end_time": "21:00",
+      "title": "Holiday: An Improvised Musical",
+      "venue": {
+        "name": "Factory Theatre",
+        "address": "125 Bathurst St, Toronto, ON M5V 2R2, Canada"
+      },
+      "presenter": null,
+      "producer": null,
+      "featured": false,
+      "url": "https://www.factorytheatre.ca/event/holiday-an-improvised-musical/2026-12-16/",
+      "ticket_url": null,
+      "image": "images/f0f970986f4085a6.png",
+      "image_url": "https://www.factorytheatre.ca/wp-content/uploads/2026/11/holiday-banner-final-2048x768-1-1200x450.png",
+      "sources": [
+        "factory"
+      ],
+      "evidence_url": null
+    },
+    {
+      "date": "2026-12-16",
+      "start_time": "20:00",
+      "end_time": "21:20",
+      "title": "Sex Dalmatian’s Hot Holiday Spectacular",
+      "venue": {
+        "name": "Winchester Street Theatre",
+        "address": "80 Winchester Street"
+      },
+      "presenter": "Citadel + Compagnie",
+      "producer": "Rock Bottom Movement",
+      "featured": true,
+      "url": "https://www.citadelcie.com/event/sex-dalmatians-hot-holiday-spectacular-2/",
+      "ticket_url": "https://citadelcie.tickit.ca/events/35323",
+      "image": "images/2ed9245e02615ab1.jpg",
+      "image_url": "https://www.citadelcie.com/wp-content/uploads/2025/06/HotHoliday_PhotosByDrewBerry-4-scaled.jpg",
+      "sources": [
+        "citadel",
+        "rockbottom"
+      ],
+      "evidence_url": "https://citadelcie.tickit.ca/events/35323"
+    },
+    {
+      "date": "2026-12-17",
+      "start_time": "17:00",
+      "end_time": null,
+      "title": "A Raccoon Solstice",
+      "venue": {
+        "name": "West Toronto Railpath",
+        "address": "Starts at Dupont St and Osler St, Toronto"
+      },
+      "presenter": "Theatre Direct",
+      "producer": "Theatre Direct and Common Boots Theatre",
+      "featured": true,
+      "url": "https://theatredirect.ca/season/raccoon-solstice/",
+      "ticket_url": "https://theatredirect.ca/season/raccoon-solstice/#tickets",
+      "image": "images/132d73a167445e94.jpg",
+      "image_url": "https://theatredirect.ca/wp-content/uploads/A-Raccoon-Solstice-Landscape-1920-x-1080_Key-Art-with-Title.jpg",
+      "sources": [
+        "theatredirect"
+      ],
+      "evidence_url": "https://theatredirect.ca/season/raccoon-solstice/#tickets"
+    },
+    {
+      "date": "2026-12-17",
+      "start_time": "19:00",
+      "end_time": "22:00",
+      "title": "Page to Stage Showcase",
+      "venue": {
+        "name": "Sweet Action Theatre",
+        "address": "Artscape Youngplace, 180 Shaw St, Unit 106, Toronto, ON M6J 2W5, Canada"
+      },
+      "presenter": null,
+      "producer": null,
+      "featured": false,
+      "url": "https://www.sweetaction.ca/events/2026/12/17/page-to-stage-showcase",
+      "ticket_url": null,
+      "image": null,
+      "image_url": null,
+      "sources": [
+        "sweetaction"
+      ],
+      "evidence_url": null
+    },
+    {
+      "date": "2026-12-17",
+      "start_time": "19:30",
+      "end_time": "21:00",
+      "title": "Holiday: An Improvised Musical",
+      "venue": {
+        "name": "Factory Theatre",
+        "address": "125 Bathurst St, Toronto, ON M5V 2R2, Canada"
+      },
+      "presenter": null,
+      "producer": null,
+      "featured": false,
+      "url": "https://www.factorytheatre.ca/event/holiday-an-improvised-musical/2026-12-17/",
+      "ticket_url": null,
+      "image": "images/f0f970986f4085a6.png",
+      "image_url": "https://www.factorytheatre.ca/wp-content/uploads/2026/11/holiday-banner-final-2048x768-1-1200x450.png",
+      "sources": [
+        "factory"
+      ],
+      "evidence_url": null
+    },
+    {
+      "date": "2026-12-17",
+      "start_time": "20:00",
+      "end_time": "21:20",
+      "title": "Sex Dalmatian’s Hot Holiday Spectacular",
+      "venue": {
+        "name": "Winchester Street Theatre",
+        "address": "80 Winchester Street"
+      },
+      "presenter": "Citadel + Compagnie",
+      "producer": "Rock Bottom Movement",
+      "featured": true,
+      "url": "https://www.citadelcie.com/event/sex-dalmatians-hot-holiday-spectacular-2/",
+      "ticket_url": "https://citadelcie.tickit.ca/events/35323",
+      "image": "images/2ed9245e02615ab1.jpg",
+      "image_url": "https://www.citadelcie.com/wp-content/uploads/2025/06/HotHoliday_PhotosByDrewBerry-4-scaled.jpg",
+      "sources": [
+        "citadel",
+        "rockbottom"
+      ],
+      "evidence_url": "https://citadelcie.tickit.ca/events/35323"
+    },
+    {
+      "date": "2026-12-18",
+      "start_time": "17:00",
+      "end_time": null,
+      "title": "A Raccoon Solstice",
+      "venue": {
+        "name": "West Toronto Railpath",
+        "address": "Starts at Dupont St and Osler St, Toronto"
+      },
+      "presenter": "Theatre Direct",
+      "producer": "Theatre Direct and Common Boots Theatre",
+      "featured": true,
+      "url": "https://theatredirect.ca/season/raccoon-solstice/",
+      "ticket_url": "https://theatredirect.ca/season/raccoon-solstice/#tickets",
+      "image": "images/132d73a167445e94.jpg",
+      "image_url": "https://theatredirect.ca/wp-content/uploads/A-Raccoon-Solstice-Landscape-1920-x-1080_Key-Art-with-Title.jpg",
+      "sources": [
+        "theatredirect"
+      ],
+      "evidence_url": "https://theatredirect.ca/season/raccoon-solstice/#tickets"
+    },
+    {
+      "date": "2026-12-18",
+      "start_time": "19:30",
+      "end_time": "21:00",
+      "title": "Holiday: An Improvised Musical",
+      "venue": {
+        "name": "Factory Theatre",
+        "address": "125 Bathurst St, Toronto, ON M5V 2R2, Canada"
+      },
+      "presenter": null,
+      "producer": null,
+      "featured": false,
+      "url": "https://www.factorytheatre.ca/event/holiday-an-improvised-musical/2026-12-18/",
+      "ticket_url": null,
+      "image": "images/f0f970986f4085a6.png",
+      "image_url": "https://www.factorytheatre.ca/wp-content/uploads/2026/11/holiday-banner-final-2048x768-1-1200x450.png",
+      "sources": [
+        "factory"
+      ],
+      "evidence_url": null
+    },
+    {
+      "date": "2026-12-18",
+      "start_time": "19:30",
+      "end_time": "21:00",
+      "title": "All of us are naughty",
+      "venue": {
+        "name": "Sweet Action Theatre",
+        "address": "Artscape Youngplace, 180 Shaw St, Unit 106, Toronto, ON M6J 2W5, Canada"
+      },
+      "presenter": null,
+      "producer": null,
+      "featured": false,
+      "url": "https://www.sweetaction.ca/events/2026/12/18/all-of-us-are-naughty",
+      "ticket_url": null,
+      "image": null,
+      "image_url": null,
+      "sources": [
+        "sweetaction"
+      ],
+      "evidence_url": null
+    },
+    {
+      "date": "2026-12-18",
+      "start_time": "20:00",
+      "end_time": "21:20",
+      "title": "Sex Dalmatian’s Hot Holiday Spectacular",
+      "venue": {
+        "name": "Winchester Street Theatre",
+        "address": "80 Winchester Street"
+      },
+      "presenter": "Citadel + Compagnie",
+      "producer": "Rock Bottom Movement",
+      "featured": true,
+      "url": "https://www.citadelcie.com/event/sex-dalmatians-hot-holiday-spectacular-2/",
+      "ticket_url": "https://citadelcie.tickit.ca/events/35323",
+      "image": "images/2ed9245e02615ab1.jpg",
+      "image_url": "https://www.citadelcie.com/wp-content/uploads/2025/06/HotHoliday_PhotosByDrewBerry-4-scaled.jpg",
+      "sources": [
+        "citadel",
+        "rockbottom"
+      ],
+      "evidence_url": "https://citadelcie.tickit.ca/events/35323"
+    },
+    {
+      "date": "2026-12-19",
+      "start_time": "17:00",
+      "end_time": null,
+      "title": "A Raccoon Solstice",
+      "venue": {
+        "name": "West Toronto Railpath",
+        "address": "Starts at Dupont St and Osler St, Toronto"
+      },
+      "presenter": "Theatre Direct",
+      "producer": "Theatre Direct and Common Boots Theatre",
+      "featured": true,
+      "url": "https://theatredirect.ca/season/raccoon-solstice/",
+      "ticket_url": "https://theatredirect.ca/season/raccoon-solstice/#tickets",
+      "image": "images/132d73a167445e94.jpg",
+      "image_url": "https://theatredirect.ca/wp-content/uploads/A-Raccoon-Solstice-Landscape-1920-x-1080_Key-Art-with-Title.jpg",
+      "sources": [
+        "theatredirect"
+      ],
+      "evidence_url": "https://theatredirect.ca/season/raccoon-solstice/#tickets"
+    },
+    {
+      "date": "2026-12-19",
+      "start_time": "19:30",
+      "end_time": "21:00",
+      "title": "Holiday: An Improvised Musical",
+      "venue": {
+        "name": "Factory Theatre",
+        "address": "125 Bathurst St, Toronto, ON M5V 2R2, Canada"
+      },
+      "presenter": null,
+      "producer": null,
+      "featured": false,
+      "url": "https://www.factorytheatre.ca/event/holiday-an-improvised-musical/2026-12-19/",
+      "ticket_url": null,
+      "image": "images/f0f970986f4085a6.png",
+      "image_url": "https://www.factorytheatre.ca/wp-content/uploads/2026/11/holiday-banner-final-2048x768-1-1200x450.png",
+      "sources": [
+        "factory"
+      ],
+      "evidence_url": null
+    },
+    {
+      "date": "2026-12-19",
+      "start_time": "19:30",
+      "end_time": "20:30",
+      "title": "Brunch O'Clock",
+      "venue": {
+        "name": "Sweet Action Theatre",
+        "address": "Artscape Youngplace, 180 Shaw St, Unit 106, Toronto, ON M6J 2W5, Canada"
+      },
+      "presenter": null,
+      "producer": null,
+      "featured": true,
+      "url": "https://www.sweetaction.ca/events/2026/12/19/brunch-oclock",
+      "ticket_url": null,
+      "image": "images/5758548846fa92e1.jpg",
+      "image_url": "https://images.squarespace-cdn.com/content/v1/5afba9fd12b13fc4cf38605f/1792038095246-UBY6MQNQ4JZOVNZKOSXU/brunch+o%27clock.jpg",
+      "sources": [
+        "sweetaction"
+      ],
+      "evidence_url": null
+    },
+    {
+      "date": "2026-12-19",
+      "start_time": "20:00",
+      "end_time": "21:20",
+      "title": "Sex Dalmatian’s Hot Holiday Spectacular",
+      "venue": {
+        "name": "Winchester Street Theatre",
+        "address": "80 Winchester Street"
+      },
+      "presenter": "Citadel + Compagnie",
+      "producer": "Rock Bottom Movement",
+      "featured": true,
+      "url": "https://www.citadelcie.com/event/sex-dalmatians-hot-holiday-spectacular-2/",
+      "ticket_url": "https://citadelcie.tickit.ca/events/35323",
+      "image": "images/2ed9245e02615ab1.jpg",
+      "image_url": "https://www.citadelcie.com/wp-content/uploads/2025/06/HotHoliday_PhotosByDrewBerry-4-scaled.jpg",
+      "sources": [
+        "citadel",
+        "rockbottom"
+      ],
+      "evidence_url": "https://citadelcie.tickit.ca/events/35323"
+    },
+    {
+      "date": "2026-12-19",
+      "start_time": "21:00",
+      "end_time": "23:00",
+      "title": "Hold",
+      "venue": {
+        "name": "Sweet Action Theatre",
+        "address": "Artscape Youngplace, 180 Shaw St, Unit 106, Toronto, ON M6J 2W5, Canada"
+      },
+      "presenter": null,
+      "producer": null,
+      "featured": false,
+      "url": "https://www.sweetaction.ca/events/2026/12/19/hold",
+      "ticket_url": null,
+      "image": null,
+      "image_url": null,
+      "sources": [
+        "sweetaction"
+      ],
+      "evidence_url": null
+    },
+    {
+      "date": "2026-12-20",
+      "start_time": "14:00",
+      "end_time": "15:30",
+      "title": "Holiday: An Improvised Musical",
+      "venue": {
+        "name": "Factory Theatre",
+        "address": "125 Bathurst St, Toronto, ON M5V 2R2, Canada"
+      },
+      "presenter": null,
+      "producer": null,
+      "featured": false,
+      "url": "https://www.factorytheatre.ca/event/holiday-an-improvised-musical/2026-12-20/",
+      "ticket_url": null,
+      "image": "images/f0f970986f4085a6.png",
+      "image_url": "https://www.factorytheatre.ca/wp-content/uploads/2026/11/holiday-banner-final-2048x768-1-1200x450.png",
+      "sources": [
+        "factory"
+      ],
+      "evidence_url": null
+    },
+    {
+      "date": "2026-12-20",
+      "start_time": "15:00",
+      "end_time": "16:20",
+      "title": "Sex Dalmatian’s Hot Holiday Spectacular",
+      "venue": {
+        "name": "Winchester Street Theatre",
+        "address": "80 Winchester Street"
+      },
+      "presenter": "Citadel + Compagnie",
+      "producer": "Rock Bottom Movement",
+      "featured": true,
+      "url": "https://www.citadelcie.com/event/sex-dalmatians-hot-holiday-spectacular-2/",
+      "ticket_url": "https://citadelcie.tickit.ca/events/35323",
+      "image": "images/2ed9245e02615ab1.jpg",
+      "image_url": "https://www.citadelcie.com/wp-content/uploads/2025/06/HotHoliday_PhotosByDrewBerry-4-scaled.jpg",
+      "sources": [
+        "citadel",
+        "rockbottom"
+      ],
+      "evidence_url": "https://citadelcie.tickit.ca/events/35323"
+    },
+    {
+      "date": "2026-12-20",
+      "start_time": "17:00",
+      "end_time": null,
+      "title": "A Raccoon Solstice",
+      "venue": {
+        "name": "West Toronto Railpath",
+        "address": "Starts at Dupont St and Osler St, Toronto"
+      },
+      "presenter": "Theatre Direct",
+      "producer": "Theatre Direct and Common Boots Theatre",
+      "featured": true,
+      "url": "https://theatredirect.ca/season/raccoon-solstice/",
+      "ticket_url": "https://theatredirect.ca/season/raccoon-solstice/#tickets",
+      "image": "images/132d73a167445e94.jpg",
+      "image_url": "https://theatredirect.ca/wp-content/uploads/A-Raccoon-Solstice-Landscape-1920-x-1080_Key-Art-with-Title.jpg",
+      "sources": [
+        "theatredirect"
+      ],
+      "evidence_url": "https://theatredirect.ca/season/raccoon-solstice/#tickets"
+    },
+    {
+      "date": "2026-12-27",
+      "start_time": "19:00",
+      "end_time": "21:00",
+      "title": "ICU Open Mic",
+      "venue": {
+        "name": "Sweet Action Theatre",
+        "address": "Artscape Youngplace, 180 Shaw St, Unit 106, Toronto, ON M6J 2W5, Canada"
+      },
+      "presenter": null,
+      "producer": null,
+      "featured": false,
+      "url": "https://www.sweetaction.ca/events/2026/12/27/icu-open-mic",
+      "ticket_url": null,
+      "image": null,
+      "image_url": null,
+      "sources": [
+        "sweetaction"
+      ],
+      "evidence_url": null
+    },
+    {
+      "date": "2027-01-01",
+      "start_time": "21:00",
+      "end_time": "23:00",
+      "title": "Open Stage",
+      "venue": {
+        "name": "Sweet Action Theatre",
+        "address": "Artscape Youngplace, 180 Shaw St, Unit 106, Toronto, ON M6J 2W5, Canada"
+      },
+      "presenter": null,
+      "producer": null,
+      "featured": false,
+      "url": "https://www.sweetaction.ca/events/2027/1/1/open-stage",
+      "ticket_url": null,
+      "image": null,
+      "image_url": null,
+      "sources": [
+        "sweetaction"
+      ],
+      "evidence_url": null
+    },
+    {
+      "date": "2027-01-24",
+      "start_time": "19:00",
+      "end_time": "21:00",
+      "title": "ICU Open Mic",
+      "venue": {
+        "name": "Sweet Action Theatre",
+        "address": "Artscape Youngplace, 180 Shaw St, Unit 106, Toronto, ON M6J 2W5, Canada"
+      },
+      "presenter": null,
+      "producer": null,
+      "featured": false,
+      "url": "https://www.sweetaction.ca/events/2027/1/24/icu-open-mic",
+      "ticket_url": null,
+      "image": null,
+      "image_url": null,
+      "sources": [
+        "sweetaction"
+      ],
+      "evidence_url": null
+    },
+    {
+      "date": "2027-01-29",
+      "start_time": "20:00",
+      "end_time": null,
+      "title": "IN MOTION",
+      "venue": {
+        "name": "The Citadel: Ross Centre for Dance",
+        "address": "304 Parliament Street"
+      },
+      "presenter": "Joy of Music",
+      "producer": null,
+      "featured": false,
+      "url": "https://www.citadelcie.com/event/in-motion/",
+      "ticket_url": "https://citadelcie.tickit.ca/events/35324",
+      "image": "images/6b10939cb076c90d.jpg",
+      "image_url": "https://www.citadelcie.com/wp-content/uploads/2026/05/DSC_7558-1-scaled.jpg",
+      "sources": [
+        "citadel"
+      ],
+      "evidence_url": null
+    },
+    {
+      "date": "2027-01-30",
+      "start_time": "20:00",
+      "end_time": null,
+      "title": "IN MOTION",
+      "venue": {
+        "name": "The Citadel: Ross Centre for Dance",
+        "address": "304 Parliament Street"
+      },
+      "presenter": "Joy of Music",
+      "producer": null,
+      "featured": false,
+      "url": "https://www.citadelcie.com/event/in-motion/",
+      "ticket_url": "https://citadelcie.tickit.ca/events/35324",
+      "image": "images/6b10939cb076c90d.jpg",
+      "image_url": "https://www.citadelcie.com/wp-content/uploads/2026/05/DSC_7558-1-scaled.jpg",
+      "sources": [
+        "citadel"
+      ],
+      "evidence_url": null
+    },
+    {
+      "date": "2027-01-31",
+      "start_time": "14:00",
+      "end_time": null,
+      "title": "IN MOTION",
+      "venue": {
+        "name": "The Citadel: Ross Centre for Dance",
+        "address": "304 Parliament Street"
+      },
+      "presenter": "Joy of Music",
+      "producer": null,
+      "featured": false,
+      "url": "https://www.citadelcie.com/event/in-motion/",
+      "ticket_url": "https://citadelcie.tickit.ca/events/35324",
+      "image": "images/6b10939cb076c90d.jpg",
+      "image_url": "https://www.citadelcie.com/wp-content/uploads/2026/05/DSC_7558-1-scaled.jpg",
+      "sources": [
+        "citadel"
+      ],
+      "evidence_url": null
+    },
+    {
+      "date": "2027-02-04",
+      "start_time": "19:00",
+      "end_time": null,
+      "title": "Henry IV",
+      "venue": {
+        "name": "The Theatre Centre",
+        "address": "1115 Queen St W, Toronto, ON M6J 1J1, Canada"
+      },
+      "presenter": "Shakespeare BASH'd",
+      "producer": null,
+      "featured": false,
+      "url": "https://theatrecentre.org/event/shakespeare-bashd-henry-iv/",
+      "ticket_url": "https://theatrecentre.vbotickets.com/event/henry_iv/215414",
+      "image": "images/e28720060a95dfab.png",
+      "image_url": "https://theatrecentre.org/wordpress/wp-content/uploads/2026/11/Henry-IV-2000-x-1000-px-Julia-Nish-Lapidus.png",
+      "sources": [
+        "theatrecentre"
+      ],
+      "evidence_url": null
+    },
+    {
+      "date": "2027-02-05",
+      "start_time": "19:00",
+      "end_time": "23:00",
+      "title": "Variety Night",
+      "venue": {
+        "name": "Sweet Action Theatre",
+        "address": "Artscape Youngplace, 180 Shaw St, Unit 106, Toronto, ON M6J 2W5, Canada"
+      },
+      "presenter": null,
+      "producer": null,
+      "featured": false,
+      "url": "https://www.sweetaction.ca/events/2027/2/5/variety-night",
+      "ticket_url": null,
+      "image": null,
+      "image_url": null,
+      "sources": [
+        "sweetaction"
+      ],
+      "evidence_url": null
+    },
+    {
+      "date": "2027-02-05",
+      "start_time": "19:00",
+      "end_time": null,
+      "title": "Henry IV",
+      "venue": {
+        "name": "The Theatre Centre",
+        "address": "1115 Queen St W, Toronto, ON M6J 1J1, Canada"
+      },
+      "presenter": "Shakespeare BASH'd",
+      "producer": null,
+      "featured": false,
+      "url": "https://theatrecentre.org/event/shakespeare-bashd-henry-iv/",
+      "ticket_url": "https://theatrecentre.vbotickets.com/event/henry_iv/215414",
+      "image": "images/e28720060a95dfab.png",
+      "image_url": "https://theatrecentre.org/wordpress/wp-content/uploads/2026/11/Henry-IV-2000-x-1000-px-Julia-Nish-Lapidus.png",
+      "sources": [
+        "theatrecentre"
+      ],
+      "evidence_url": null
+    },
+    {
+      "date": "2027-02-06",
+      "start_time": "13:00",
+      "end_time": "14:30",
+      "title": "Charlie and the Chocolate Factory",
+      "venue": {
+        "name": "Factory Theatre",
+        "address": "125 Bathurst Street, Toronto"
+      },
+      "presenter": null,
+      "producer": null,
+      "featured": false,
+      "url": "https://www.factorytheatre.ca/event/charlie-and-the-chocolate-factory/2027-02-06/1/",
+      "ticket_url": null,
+      "image": "images/b6f66f85daa07177.png",
+      "image_url": "https://www.factorytheatre.ca/wp-content/uploads/2026/12/Correct-Size_Ticket-Banner.png",
+      "sources": [
+        "factory"
+      ],
+      "evidence_url": null
+    },
+    {
+      "date": "2027-02-06",
+      "start_time": "17:00",
+      "end_time": "19:30",
+      "title": "Charlie and the Chocolate Factory",
+      "venue": {
+        "name": "Factory Theatre",
+        "address": "125 Bathurst Street, Toronto"
+      },
+      "presenter": null,
+      "producer": null,
+      "featured": false,
+      "url": "https://www.factorytheatre.ca/event/charlie-and-the-chocolate-factory/2027-02-06/2/",
+      "ticket_url": null,
+      "image": "images/b6f66f85daa07177.png",
+      "image_url": "https://www.factorytheatre.ca/wp-content/uploads/2026/12/Correct-Size_Ticket-Banner.png",
+      "sources": [
+        "factory"
+      ],
+      "evidence_url": null
+    },
+    {
+      "date": "2027-02-06",
+      "start_time": "19:00",
+      "end_time": null,
+      "title": "Henry IV",
+      "venue": {
+        "name": "The Theatre Centre",
+        "address": "1115 Queen St W, Toronto, ON M6J 1J1, Canada"
+      },
+      "presenter": "Shakespeare BASH'd",
+      "producer": null,
+      "featured": false,
+      "url": "https://theatrecentre.org/event/shakespeare-bashd-henry-iv/",
+      "ticket_url": "https://theatrecentre.vbotickets.com/event/henry_iv/215414",
+      "image": "images/e28720060a95dfab.png",
+      "image_url": "https://theatrecentre.org/wordpress/wp-content/uploads/2026/11/Henry-IV-2000-x-1000-px-Julia-Nish-Lapidus.png",
+      "sources": [
+        "theatrecentre"
+      ],
+      "evidence_url": null
+    },
+    {
+      "date": "2027-02-07",
+      "start_time": "13:00",
+      "end_time": null,
+      "title": "Henry IV",
+      "venue": {
+        "name": "The Theatre Centre",
+        "address": "1115 Queen St W, Toronto, ON M6J 1J1, Canada"
+      },
+      "presenter": "Shakespeare BASH'd",
+      "producer": null,
+      "featured": false,
+      "url": "https://theatrecentre.org/event/shakespeare-bashd-henry-iv/",
+      "ticket_url": "https://theatrecentre.vbotickets.com/event/henry_iv/215414",
+      "image": "images/e28720060a95dfab.png",
+      "image_url": "https://theatrecentre.org/wordpress/wp-content/uploads/2026/11/Henry-IV-2000-x-1000-px-Julia-Nish-Lapidus.png",
+      "sources": [
+        "theatrecentre"
+      ],
+      "evidence_url": null
+    },
+    {
+      "date": "2027-02-07",
+      "start_time": "19:30",
+      "end_time": null,
+      "title": "The Day It All Went South",
+      "venue": {
+        "name": "The Coal Mine Theatre",
+        "address": "2076 Danforth Ave, Toronto, ON, Canada"
+      },
+      "presenter": null,
+      "producer": null,
+      "featured": false,
+      "url": "https://tickets.coalminetheatre.com/event/330:24",
+      "ticket_url": "https://tickets.coalminetheatre.com/event/330:24",
+      "image": "images/7255771ef4c9123d.jpg",
+      "image_url": "https://tickets.coalminetheatre.com/wp-content/uploads/sites/16/2026/06/TDIAWS-1080x1080-copy.jpg",
+      "sources": [
+        "coalmine"
+      ],
+      "evidence_url": null
+    },
+    {
+      "date": "2027-02-09",
+      "start_time": "19:00",
+      "end_time": null,
+      "title": "Henry IV",
+      "venue": {
+        "name": "The Theatre Centre",
+        "address": "1115 Queen St W, Toronto, ON M6J 1J1, Canada"
+      },
+      "presenter": "Shakespeare BASH'd",
+      "producer": null,
+      "featured": false,
+      "url": "https://theatrecentre.org/event/shakespeare-bashd-henry-iv/",
+      "ticket_url": "https://theatrecentre.vbotickets.com/event/henry_iv/215414",
+      "image": "images/e28720060a95dfab.png",
+      "image_url": "https://theatrecentre.org/wordpress/wp-content/uploads/2026/11/Henry-IV-2000-x-1000-px-Julia-Nish-Lapidus.png",
+      "sources": [
+        "theatrecentre"
+      ],
+      "evidence_url": null
+    },
+    {
+      "date": "2027-02-09",
+      "start_time": "19:30",
+      "end_time": null,
+      "title": "The Day It All Went South",
+      "venue": {
+        "name": "The Coal Mine Theatre",
+        "address": "2076 Danforth Ave, Toronto, ON, Canada"
+      },
+      "presenter": null,
+      "producer": null,
+      "featured": false,
+      "url": "https://tickets.coalminetheatre.com/event/330:24",
+      "ticket_url": "https://tickets.coalminetheatre.com/event/330:24",
+      "image": "images/7255771ef4c9123d.jpg",
+      "image_url": "https://tickets.coalminetheatre.com/wp-content/uploads/sites/16/2026/06/TDIAWS-1080x1080-copy.jpg",
+      "sources": [
+        "coalmine"
+      ],
+      "evidence_url": null
+    },
+    {
+      "date": "2027-02-10",
+      "start_time": "19:00",
+      "end_time": null,
+      "title": "Henry IV",
+      "venue": {
+        "name": "The Theatre Centre",
+        "address": "1115 Queen St W, Toronto, ON M6J 1J1, Canada"
+      },
+      "presenter": "Shakespeare BASH'd",
+      "producer": null,
+      "featured": false,
+      "url": "https://theatrecentre.org/event/shakespeare-bashd-henry-iv/",
+      "ticket_url": "https://theatrecentre.vbotickets.com/event/henry_iv/215414",
+      "image": "images/e28720060a95dfab.png",
+      "image_url": "https://theatrecentre.org/wordpress/wp-content/uploads/2026/11/Henry-IV-2000-x-1000-px-Julia-Nish-Lapidus.png",
+      "sources": [
+        "theatrecentre"
+      ],
+      "evidence_url": null
+    },
+    {
+      "date": "2027-02-10",
+      "start_time": "19:30",
+      "end_time": null,
+      "title": "The Day It All Went South",
+      "venue": {
+        "name": "The Coal Mine Theatre",
+        "address": "2076 Danforth Ave, Toronto, ON, Canada"
+      },
+      "presenter": null,
+      "producer": null,
+      "featured": false,
+      "url": "https://tickets.coalminetheatre.com/event/330:24",
+      "ticket_url": "https://tickets.coalminetheatre.com/event/330:24",
+      "image": "images/7255771ef4c9123d.jpg",
+      "image_url": "https://tickets.coalminetheatre.com/wp-content/uploads/sites/16/2026/06/TDIAWS-1080x1080-copy.jpg",
+      "sources": [
+        "coalmine"
+      ],
+      "evidence_url": null
+    },
+    {
+      "date": "2027-02-11",
+      "start_time": "19:00",
+      "end_time": "21:00",
+      "title": "Page to Stage Showcase",
+      "venue": {
+        "name": "Sweet Action Theatre",
+        "address": "Artscape Youngplace, 180 Shaw St, Unit 106, Toronto, ON M6J 2W5, Canada"
+      },
+      "presenter": null,
+      "producer": null,
+      "featured": false,
+      "url": "https://www.sweetaction.ca/events/2027/2/11/page-to-stage-showcase",
+      "ticket_url": null,
+      "image": null,
+      "image_url": null,
+      "sources": [
+        "sweetaction"
+      ],
+      "evidence_url": null
+    },
+    {
+      "date": "2027-02-11",
+      "start_time": "19:00",
+      "end_time": null,
+      "title": "Henry IV",
+      "venue": {
+        "name": "The Theatre Centre",
+        "address": "1115 Queen St W, Toronto, ON M6J 1J1, Canada"
+      },
+      "presenter": "Shakespeare BASH'd",
+      "producer": null,
+      "featured": false,
+      "url": "https://theatrecentre.org/event/shakespeare-bashd-henry-iv/",
+      "ticket_url": "https://theatrecentre.vbotickets.com/event/henry_iv/215414",
+      "image": "images/e28720060a95dfab.png",
+      "image_url": "https://theatrecentre.org/wordpress/wp-content/uploads/2026/11/Henry-IV-2000-x-1000-px-Julia-Nish-Lapidus.png",
+      "sources": [
+        "theatrecentre"
+      ],
+      "evidence_url": null
+    },
+    {
+      "date": "2027-02-11",
+      "start_time": "19:30",
+      "end_time": null,
+      "title": "The Day It All Went South",
+      "venue": {
+        "name": "The Coal Mine Theatre",
+        "address": "2076 Danforth Ave, Toronto, ON, Canada"
+      },
+      "presenter": null,
+      "producer": null,
+      "featured": false,
+      "url": "https://tickets.coalminetheatre.com/event/330:24",
+      "ticket_url": "https://tickets.coalminetheatre.com/event/330:24",
+      "image": "images/7255771ef4c9123d.jpg",
+      "image_url": "https://tickets.coalminetheatre.com/wp-content/uploads/sites/16/2026/06/TDIAWS-1080x1080-copy.jpg",
+      "sources": [
+        "coalmine"
+      ],
+      "evidence_url": null
+    },
+    {
+      "date": "2027-02-12",
+      "start_time": "19:00",
+      "end_time": null,
+      "title": "Henry IV",
+      "venue": {
+        "name": "The Theatre Centre",
+        "address": "1115 Queen St W, Toronto, ON M6J 1J1, Canada"
+      },
+      "presenter": "Shakespeare BASH'd",
+      "producer": null,
+      "featured": false,
+      "url": "https://theatrecentre.org/event/shakespeare-bashd-henry-iv/",
+      "ticket_url": "https://theatrecentre.vbotickets.com/event/henry_iv/215414",
+      "image": "images/e28720060a95dfab.png",
+      "image_url": "https://theatrecentre.org/wordpress/wp-content/uploads/2026/11/Henry-IV-2000-x-1000-px-Julia-Nish-Lapidus.png",
+      "sources": [
+        "theatrecentre"
+      ],
+      "evidence_url": null
+    },
+    {
+      "date": "2027-02-12",
+      "start_time": "19:30",
+      "end_time": null,
+      "title": "The Day It All Went South",
+      "venue": {
+        "name": "The Coal Mine Theatre",
+        "address": "2076 Danforth Ave, Toronto, ON, Canada"
+      },
+      "presenter": null,
+      "producer": null,
+      "featured": false,
+      "url": "https://tickets.coalminetheatre.com/event/330:24",
+      "ticket_url": "https://tickets.coalminetheatre.com/event/330:24",
+      "image": "images/7255771ef4c9123d.jpg",
+      "image_url": "https://tickets.coalminetheatre.com/wp-content/uploads/sites/16/2026/06/TDIAWS-1080x1080-copy.jpg",
+      "sources": [
+        "coalmine"
+      ],
+      "evidence_url": null
+    },
+    {
+      "date": "2027-02-13",
+      "start_time": "19:00",
+      "end_time": null,
+      "title": "Henry IV",
+      "venue": {
+        "name": "The Theatre Centre",
+        "address": "1115 Queen St W, Toronto, ON M6J 1J1, Canada"
+      },
+      "presenter": "Shakespeare BASH'd",
+      "producer": null,
+      "featured": false,
+      "url": "https://theatrecentre.org/event/shakespeare-bashd-henry-iv/",
+      "ticket_url": "https://theatrecentre.vbotickets.com/event/henry_iv/215414",
+      "image": "images/e28720060a95dfab.png",
+      "image_url": "https://theatrecentre.org/wordpress/wp-content/uploads/2026/11/Henry-IV-2000-x-1000-px-Julia-Nish-Lapidus.png",
+      "sources": [
+        "theatrecentre"
+      ],
+      "evidence_url": null
+    },
+    {
+      "date": "2027-02-13",
+      "start_time": "19:30",
+      "end_time": null,
+      "title": "The Day It All Went South",
+      "venue": {
+        "name": "The Coal Mine Theatre",
+        "address": "2076 Danforth Ave, Toronto, ON, Canada"
+      },
+      "presenter": null,
+      "producer": null,
+      "featured": false,
+      "url": "https://tickets.coalminetheatre.com/event/330:24",
+      "ticket_url": "https://tickets.coalminetheatre.com/event/330:24",
+      "image": "images/7255771ef4c9123d.jpg",
+      "image_url": "https://tickets.coalminetheatre.com/wp-content/uploads/sites/16/2026/06/TDIAWS-1080x1080-copy.jpg",
+      "sources": [
+        "coalmine"
+      ],
+      "evidence_url": null
+    },
+    {
+      "date": "2027-02-14",
+      "start_time": "13:00",
+      "end_time": null,
+      "title": "Henry IV",
+      "venue": {
+        "name": "The Theatre Centre",
+        "address": "1115 Queen St W, Toronto, ON M6J 1J1, Canada"
+      },
+      "presenter": "Shakespeare BASH'd",
+      "producer": null,
+      "featured": false,
+      "url": "https://theatrecentre.org/event/shakespeare-bashd-henry-iv/",
+      "ticket_url": "https://theatrecentre.vbotickets.com/event/henry_iv/215414",
+      "image": "images/e28720060a95dfab.png",
+      "image_url": "https://theatrecentre.org/wordpress/wp-content/uploads/2026/11/Henry-IV-2000-x-1000-px-Julia-Nish-Lapidus.png",
+      "sources": [
+        "theatrecentre"
+      ],
+      "evidence_url": null
+    },
+    {
+      "date": "2027-02-14",
+      "start_time": "14:00",
+      "end_time": null,
+      "title": "The Day It All Went South",
+      "venue": {
+        "name": "The Coal Mine Theatre",
+        "address": "2076 Danforth Ave, Toronto, ON, Canada"
+      },
+      "presenter": null,
+      "producer": null,
+      "featured": false,
+      "url": "https://tickets.coalminetheatre.com/event/330:24",
+      "ticket_url": "https://tickets.coalminetheatre.com/event/330:24",
+      "image": "images/7255771ef4c9123d.jpg",
+      "image_url": "https://tickets.coalminetheatre.com/wp-content/uploads/sites/16/2026/06/TDIAWS-1080x1080-copy.jpg",
+      "sources": [
+        "coalmine"
+      ],
+      "evidence_url": null
+    },
+    {
+      "date": "2027-02-16",
+      "start_time": "19:30",
+      "end_time": null,
+      "title": "The Day It All Went South",
+      "venue": {
+        "name": "The Coal Mine Theatre",
+        "address": "2076 Danforth Ave, Toronto, ON, Canada"
+      },
+      "presenter": null,
+      "producer": null,
+      "featured": false,
+      "url": "https://tickets.coalminetheatre.com/event/330:24",
+      "ticket_url": "https://tickets.coalminetheatre.com/event/330:24",
+      "image": "images/7255771ef4c9123d.jpg",
+      "image_url": "https://tickets.coalminetheatre.com/wp-content/uploads/sites/16/2026/06/TDIAWS-1080x1080-copy.jpg",
+      "sources": [
+        "coalmine"
+      ],
+      "evidence_url": null
+    },
+    {
+      "date": "2027-02-17",
+      "start_time": "19:30",
+      "end_time": null,
+      "title": "The Day It All Went South",
+      "venue": {
+        "name": "The Coal Mine Theatre",
+        "address": "2076 Danforth Ave, Toronto, ON, Canada"
+      },
+      "presenter": null,
+      "producer": null,
+      "featured": false,
+      "url": "https://tickets.coalminetheatre.com/event/330:24",
+      "ticket_url": "https://tickets.coalminetheatre.com/event/330:24",
+      "image": "images/7255771ef4c9123d.jpg",
+      "image_url": "https://tickets.coalminetheatre.com/wp-content/uploads/sites/16/2026/06/TDIAWS-1080x1080-copy.jpg",
+      "sources": [
+        "coalmine"
+      ],
+      "evidence_url": null
+    },
+    {
+      "date": "2027-02-18",
+      "start_time": "19:30",
+      "end_time": null,
+      "title": "The Day It All Went South",
+      "venue": {
+        "name": "The Coal Mine Theatre",
+        "address": "2076 Danforth Ave, Toronto, ON, Canada"
+      },
+      "presenter": null,
+      "producer": null,
+      "featured": false,
+      "url": "https://tickets.coalminetheatre.com/event/330:24",
+      "ticket_url": "https://tickets.coalminetheatre.com/event/330:24",
+      "image": "images/7255771ef4c9123d.jpg",
+      "image_url": "https://tickets.coalminetheatre.com/wp-content/uploads/sites/16/2026/06/TDIAWS-1080x1080-copy.jpg",
+      "sources": [
+        "coalmine"
+      ],
+      "evidence_url": null
+    },
+    {
+      "date": "2027-02-19",
+      "start_time": "19:30",
+      "end_time": null,
+      "title": "The Day It All Went South",
+      "venue": {
+        "name": "The Coal Mine Theatre",
+        "address": "2076 Danforth Ave, Toronto, ON, Canada"
+      },
+      "presenter": null,
+      "producer": null,
+      "featured": false,
+      "url": "https://tickets.coalminetheatre.com/event/330:24",
+      "ticket_url": "https://tickets.coalminetheatre.com/event/330:24",
+      "image": "images/7255771ef4c9123d.jpg",
+      "image_url": "https://tickets.coalminetheatre.com/wp-content/uploads/sites/16/2026/06/TDIAWS-1080x1080-copy.jpg",
+      "sources": [
+        "coalmine"
+      ],
+      "evidence_url": null
+    },
+    {
+      "date": "2027-02-20",
+      "start_time": "14:00",
+      "end_time": null,
+      "title": "The Day It All Went South",
+      "venue": {
+        "name": "The Coal Mine Theatre",
+        "address": "2076 Danforth Ave, Toronto, ON, Canada"
+      },
+      "presenter": null,
+      "producer": null,
+      "featured": false,
+      "url": "https://tickets.coalminetheatre.com/event/330:24",
+      "ticket_url": "https://tickets.coalminetheatre.com/event/330:24",
+      "image": "images/7255771ef4c9123d.jpg",
+      "image_url": "https://tickets.coalminetheatre.com/wp-content/uploads/sites/16/2026/06/TDIAWS-1080x1080-copy.jpg",
+      "sources": [
+        "coalmine"
+      ],
+      "evidence_url": null
+    },
+    {
+      "date": "2027-02-20",
+      "start_time": "19:30",
+      "end_time": null,
+      "title": "The Day It All Went South",
+      "venue": {
+        "name": "The Coal Mine Theatre",
+        "address": "2076 Danforth Ave, Toronto, ON, Canada"
+      },
+      "presenter": null,
+      "producer": null,
+      "featured": false,
+      "url": "https://tickets.coalminetheatre.com/event/330:24",
+      "ticket_url": "https://tickets.coalminetheatre.com/event/330:24",
+      "image": "images/7255771ef4c9123d.jpg",
+      "image_url": "https://tickets.coalminetheatre.com/wp-content/uploads/sites/16/2026/06/TDIAWS-1080x1080-copy.jpg",
+      "sources": [
+        "coalmine"
+      ],
+      "evidence_url": null
+    },
+    {
+      "date": "2027-02-21",
+      "start_time": "14:00",
+      "end_time": null,
+      "title": "The Day It All Went South",
+      "venue": {
+        "name": "The Coal Mine Theatre",
+        "address": "2076 Danforth Ave, Toronto, ON, Canada"
+      },
+      "presenter": null,
+      "producer": null,
+      "featured": false,
+      "url": "https://tickets.coalminetheatre.com/event/330:24",
+      "ticket_url": "https://tickets.coalminetheatre.com/event/330:24",
+      "image": "images/7255771ef4c9123d.jpg",
+      "image_url": "https://tickets.coalminetheatre.com/wp-content/uploads/sites/16/2026/06/TDIAWS-1080x1080-copy.jpg",
+      "sources": [
+        "coalmine"
+      ],
+      "evidence_url": null
+    },
+    {
+      "date": "2027-02-21",
+      "start_time": "19:00",
+      "end_time": "21:00",
+      "title": "ICU Open Mic",
+      "venue": {
+        "name": "Sweet Action Theatre",
+        "address": "Artscape Youngplace, 180 Shaw St, Unit 106, Toronto, ON M6J 2W5, Canada"
+      },
+      "presenter": null,
+      "producer": null,
+      "featured": false,
+      "url": "https://www.sweetaction.ca/events/2027/2/21/icu-open-mic",
+      "ticket_url": null,
+      "image": null,
+      "image_url": null,
+      "sources": [
+        "sweetaction"
+      ],
+      "evidence_url": null
+    },
+    {
+      "date": "2027-02-23",
+      "start_time": "19:30",
+      "end_time": null,
+      "title": "The Day It All Went South",
+      "venue": {
+        "name": "The Coal Mine Theatre",
+        "address": "2076 Danforth Ave, Toronto, ON, Canada"
+      },
+      "presenter": null,
+      "producer": null,
+      "featured": false,
+      "url": "https://tickets.coalminetheatre.com/event/330:24",
+      "ticket_url": "https://tickets.coalminetheatre.com/event/330:24",
+      "image": "images/7255771ef4c9123d.jpg",
+      "image_url": "https://tickets.coalminetheatre.com/wp-content/uploads/sites/16/2026/06/TDIAWS-1080x1080-copy.jpg",
+      "sources": [
+        "coalmine"
+      ],
+      "evidence_url": null
+    },
+    {
+      "date": "2027-02-24",
+      "start_time": "19:30",
+      "end_time": null,
+      "title": "The Day It All Went South",
+      "venue": {
+        "name": "The Coal Mine Theatre",
+        "address": "2076 Danforth Ave, Toronto, ON, Canada"
+      },
+      "presenter": null,
+      "producer": null,
+      "featured": false,
+      "url": "https://tickets.coalminetheatre.com/event/330:24",
+      "ticket_url": "https://tickets.coalminetheatre.com/event/330:24",
+      "image": "images/7255771ef4c9123d.jpg",
+      "image_url": "https://tickets.coalminetheatre.com/wp-content/uploads/sites/16/2026/06/TDIAWS-1080x1080-copy.jpg",
+      "sources": [
+        "coalmine"
+      ],
+      "evidence_url": null
+    },
+    {
+      "date": "2027-02-24",
+      "start_time": "20:00",
+      "end_time": null,
+      "title": "CONVERSATIONS: HIDDEN STORIES",
+      "venue": {
+        "name": "The Citadel: Ross Centre for Dance",
+        "address": "304 Parliament Street"
+      },
+      "presenter": "Citadel + Compagnie",
+      "producer": null,
+      "featured": false,
+      "url": "https://www.citadelcie.com/event/conversations-hidden-stories/",
+      "ticket_url": "https://citadelcie.tickit.ca/events/35325",
+      "image": "images/44cca7a464fbdf7b.jpg",
+      "image_url": "https://www.citadelcie.com/wp-content/uploads/2026/05/colinboydshafer.conversations-7042-scaled.jpg",
+      "sources": [
+        "citadel"
+      ],
+      "evidence_url": null
+    },
+    {
+      "date": "2027-02-25",
+      "start_time": "19:30",
+      "end_time": null,
+      "title": "The Day It All Went South",
+      "venue": {
+        "name": "The Coal Mine Theatre",
+        "address": "2076 Danforth Ave, Toronto, ON, Canada"
+      },
+      "presenter": null,
+      "producer": null,
+      "featured": false,
+      "url": "https://tickets.coalminetheatre.com/event/330:24",
+      "ticket_url": "https://tickets.coalminetheatre.com/event/330:24",
+      "image": "images/7255771ef4c9123d.jpg",
+      "image_url": "https://tickets.coalminetheatre.com/wp-content/uploads/sites/16/2026/06/TDIAWS-1080x1080-copy.jpg",
+      "sources": [
+        "coalmine"
+      ],
+      "evidence_url": null
+    },
+    {
+      "date": "2027-02-25",
+      "start_time": "20:00",
+      "end_time": null,
+      "title": "CONVERSATIONS: HIDDEN STORIES",
+      "venue": {
+        "name": "The Citadel: Ross Centre for Dance",
+        "address": "304 Parliament Street"
+      },
+      "presenter": "Citadel + Compagnie",
+      "producer": null,
+      "featured": false,
+      "url": "https://www.citadelcie.com/event/conversations-hidden-stories/",
+      "ticket_url": "https://citadelcie.tickit.ca/events/35325",
+      "image": "images/44cca7a464fbdf7b.jpg",
+      "image_url": "https://www.citadelcie.com/wp-content/uploads/2026/05/colinboydshafer.conversations-7042-scaled.jpg",
+      "sources": [
+        "citadel"
+      ],
+      "evidence_url": null
+    },
+    {
+      "date": "2027-02-26",
+      "start_time": "19:30",
+      "end_time": null,
+      "title": "The Day It All Went South",
+      "venue": {
+        "name": "The Coal Mine Theatre",
+        "address": "2076 Danforth Ave, Toronto, ON, Canada"
+      },
+      "presenter": null,
+      "producer": null,
+      "featured": false,
+      "url": "https://tickets.coalminetheatre.com/event/330:24",
+      "ticket_url": "https://tickets.coalminetheatre.com/event/330:24",
+      "image": "images/7255771ef4c9123d.jpg",
+      "image_url": "https://tickets.coalminetheatre.com/wp-content/uploads/sites/16/2026/06/TDIAWS-1080x1080-copy.jpg",
+      "sources": [
+        "coalmine"
+      ],
+      "evidence_url": null
+    },
+    {
+      "date": "2027-02-26",
+      "start_time": "20:00",
+      "end_time": null,
+      "title": "CONVERSATIONS: HIDDEN STORIES",
+      "venue": {
+        "name": "The Citadel: Ross Centre for Dance",
+        "address": "304 Parliament Street"
+      },
+      "presenter": "Citadel + Compagnie",
+      "producer": null,
+      "featured": false,
+      "url": "https://www.citadelcie.com/event/conversations-hidden-stories/",
+      "ticket_url": "https://citadelcie.tickit.ca/events/35325",
+      "image": "images/44cca7a464fbdf7b.jpg",
+      "image_url": "https://www.citadelcie.com/wp-content/uploads/2026/05/colinboydshafer.conversations-7042-scaled.jpg",
+      "sources": [
+        "citadel"
+      ],
+      "evidence_url": null
+    },
+    {
+      "date": "2027-02-27",
+      "start_time": "14:00",
+      "end_time": null,
+      "title": "The Day It All Went South",
+      "venue": {
+        "name": "The Coal Mine Theatre",
+        "address": "2076 Danforth Ave, Toronto, ON, Canada"
+      },
+      "presenter": null,
+      "producer": null,
+      "featured": false,
+      "url": "https://tickets.coalminetheatre.com/event/330:24",
+      "ticket_url": "https://tickets.coalminetheatre.com/event/330:24",
+      "image": "images/7255771ef4c9123d.jpg",
+      "image_url": "https://tickets.coalminetheatre.com/wp-content/uploads/sites/16/2026/06/TDIAWS-1080x1080-copy.jpg",
+      "sources": [
+        "coalmine"
+      ],
+      "evidence_url": null
+    },
+    {
+      "date": "2027-02-27",
+      "start_time": "19:30",
+      "end_time": null,
+      "title": "The Day It All Went South",
+      "venue": {
+        "name": "The Coal Mine Theatre",
+        "address": "2076 Danforth Ave, Toronto, ON, Canada"
+      },
+      "presenter": null,
+      "producer": null,
+      "featured": false,
+      "url": "https://tickets.coalminetheatre.com/event/330:24",
+      "ticket_url": "https://tickets.coalminetheatre.com/event/330:24",
+      "image": "images/7255771ef4c9123d.jpg",
+      "image_url": "https://tickets.coalminetheatre.com/wp-content/uploads/sites/16/2026/06/TDIAWS-1080x1080-copy.jpg",
+      "sources": [
+        "coalmine"
+      ],
+      "evidence_url": null
+    },
+    {
+      "date": "2027-02-27",
+      "start_time": "20:00",
+      "end_time": null,
+      "title": "CONVERSATIONS: HIDDEN STORIES",
+      "venue": {
+        "name": "The Citadel: Ross Centre for Dance",
+        "address": "304 Parliament Street"
+      },
+      "presenter": "Citadel + Compagnie",
+      "producer": null,
+      "featured": false,
+      "url": "https://www.citadelcie.com/event/conversations-hidden-stories/",
+      "ticket_url": "https://citadelcie.tickit.ca/events/35325",
+      "image": "images/44cca7a464fbdf7b.jpg",
+      "image_url": "https://www.citadelcie.com/wp-content/uploads/2026/05/colinboydshafer.conversations-7042-scaled.jpg",
+      "sources": [
+        "citadel"
+      ],
+      "evidence_url": null
+    },
+    {
+      "date": "2027-02-28",
+      "start_time": "14:00",
+      "end_time": null,
+      "title": "The Day It All Went South",
+      "venue": {
+        "name": "The Coal Mine Theatre",
+        "address": "2076 Danforth Ave, Toronto, ON, Canada"
+      },
+      "presenter": null,
+      "producer": null,
+      "featured": false,
+      "url": "https://tickets.coalminetheatre.com/event/330:24",
+      "ticket_url": "https://tickets.coalminetheatre.com/event/330:24",
+      "image": "images/7255771ef4c9123d.jpg",
+      "image_url": "https://tickets.coalminetheatre.com/wp-content/uploads/sites/16/2026/06/TDIAWS-1080x1080-copy.jpg",
+      "sources": [
+        "coalmine"
+      ],
+      "evidence_url": null
+    },
+    {
+      "date": "2027-03-05",
+      "start_time": "19:00",
+      "end_time": "23:00",
+      "title": "Variety Night",
+      "venue": {
+        "name": "Sweet Action Theatre",
+        "address": "Artscape Youngplace, 180 Shaw St, Unit 106, Toronto, ON M6J 2W5, Canada"
+      },
+      "presenter": null,
+      "producer": null,
+      "featured": false,
+      "url": "https://www.sweetaction.ca/events/2027/3/5/variety-night",
+      "ticket_url": null,
+      "image": null,
+      "image_url": null,
+      "sources": [
+        "sweetaction"
+      ],
+      "evidence_url": null
+    },
+    {
+      "date": "2027-03-05",
+      "start_time": "20:00",
+      "end_time": null,
+      "title": "allies and friends (mar)",
+      "venue": {
+        "name": "The Citadel: Ross Centre for Dance",
+        "address": "304 Parliament Street"
+      },
+      "presenter": "wind in the leaves collective (Presenter-in-Residence at Citadel + Compagnie)",
+      "producer": null,
+      "featured": false,
+      "url": "https://www.citadelcie.com/event/allies-and-friends-mar-2/",
+      "ticket_url": "https://citadelcie.tickit.ca/events/35476",
+      "image": "images/93d2e24c5fd74161.jpg",
+      "image_url": "https://www.citadelcie.com/wp-content/uploads/2026/06/IMG_9892-by-Matt-Hertendy-1.jpeg",
+      "sources": [
+        "citadel"
+      ],
+      "evidence_url": null
+    },
+    {
+      "date": "2027-03-06",
+      "start_time": "19:30",
+      "end_time": "21:00",
+      "title": "I Would Prefer Not To",
+      "venue": {
+        "name": "Factory Theatre",
+        "address": "125 Bathurst Street, Toronto"
+      },
+      "presenter": null,
+      "producer": null,
+      "featured": false,
+      "url": "https://www.factorytheatre.ca/event/i-would-prefer-not-to/2027-03-06/",
+      "ticket_url": null,
+      "image": "images/0d3581334cd8b00c.png",
+      "image_url": "https://www.factorytheatre.ca/wp-content/uploads/2026/11/Factory-spring-2027-FINAL-web-banners-02-scaled.png",
+      "sources": [
+        "factory"
+      ],
+      "evidence_url": null
+    },
+    {
+      "date": "2027-03-06",
+      "start_time": "20:00",
+      "end_time": null,
+      "title": "allies and friends (mar)",
+      "venue": {
+        "name": "The Citadel: Ross Centre for Dance",
+        "address": "304 Parliament Street"
+      },
+      "presenter": "wind in the leaves collective (Presenter-in-Residence at Citadel + Compagnie)",
+      "producer": null,
+      "featured": false,
+      "url": "https://www.citadelcie.com/event/allies-and-friends-mar-2/",
+      "ticket_url": "https://citadelcie.tickit.ca/events/35476",
+      "image": "images/93d2e24c5fd74161.jpg",
+      "image_url": "https://www.citadelcie.com/wp-content/uploads/2026/06/IMG_9892-by-Matt-Hertendy-1.jpeg",
+      "sources": [
+        "citadel"
+      ],
+      "evidence_url": null
+    },
+    {
+      "date": "2027-03-08",
+      "start_time": "17:00",
+      "end_time": "20:00",
+      "title": "Paprika Creators Unit",
+      "venue": {
+        "name": "Sweet Action Theatre",
+        "address": "Artscape Youngplace, 180 Shaw St, Unit 106, Toronto, ON M6J 2W5, Canada"
+      },
+      "presenter": null,
+      "producer": null,
+      "featured": false,
+      "url": "https://www.sweetaction.ca/events/2027/3/8/paprika-creators-unit",
+      "ticket_url": null,
+      "image": null,
+      "image_url": null,
+      "sources": [
+        "sweetaction"
+      ],
+      "evidence_url": null
+    },
+    {
+      "date": "2027-03-09",
+      "start_time": "19:30",
+      "end_time": "21:00",
+      "title": "I Would Prefer Not To",
+      "venue": {
+        "name": "Factory Theatre",
+        "address": "125 Bathurst Street, Toronto"
+      },
+      "presenter": null,
+      "producer": null,
+      "featured": false,
+      "url": "https://www.factorytheatre.ca/event/i-would-prefer-not-to/2027-03-09/",
+      "ticket_url": null,
+      "image": "images/0d3581334cd8b00c.png",
+      "image_url": "https://www.factorytheatre.ca/wp-content/uploads/2026/11/Factory-spring-2027-FINAL-web-banners-02-scaled.png",
+      "sources": [
+        "factory"
+      ],
+      "evidence_url": null
+    },
+    {
+      "date": "2027-03-10",
+      "start_time": "19:30",
+      "end_time": "21:00",
+      "title": "I Would Prefer Not To",
+      "venue": {
+        "name": "Factory Theatre",
+        "address": "125 Bathurst Street, Toronto"
+      },
+      "presenter": null,
+      "producer": null,
+      "featured": false,
+      "url": "https://www.factorytheatre.ca/event/i-would-prefer-not-to/2027-03-10/",
+      "ticket_url": null,
+      "image": "images/0d3581334cd8b00c.png",
+      "image_url": "https://www.factorytheatre.ca/wp-content/uploads/2026/11/Factory-spring-2027-FINAL-web-banners-02-scaled.png",
+      "sources": [
+        "factory"
+      ],
+      "evidence_url": null
+    },
+    {
+      "date": "2027-03-11",
+      "start_time": "19:30",
+      "end_time": "21:00",
+      "title": "I Would Prefer Not To",
+      "venue": {
+        "name": "Factory Theatre",
+        "address": "125 Bathurst Street, Toronto"
+      },
+      "presenter": null,
+      "producer": null,
+      "featured": false,
+      "url": "https://www.factorytheatre.ca/event/i-would-prefer-not-to/2027-03-11/",
+      "ticket_url": null,
+      "image": "images/0d3581334cd8b00c.png",
+      "image_url": "https://www.factorytheatre.ca/wp-content/uploads/2026/11/Factory-spring-2027-FINAL-web-banners-02-scaled.png",
+      "sources": [
+        "factory"
+      ],
+      "evidence_url": null
+    },
+    {
+      "date": "2027-03-12",
+      "start_time": "19:30",
+      "end_time": "21:00",
+      "title": "I Would Prefer Not To",
+      "venue": {
+        "name": "Factory Theatre",
+        "address": "125 Bathurst Street, Toronto"
+      },
+      "presenter": null,
+      "producer": null,
+      "featured": false,
+      "url": "https://www.factorytheatre.ca/event/i-would-prefer-not-to/2027-03-12/",
+      "ticket_url": null,
+      "image": "images/0d3581334cd8b00c.png",
+      "image_url": "https://www.factorytheatre.ca/wp-content/uploads/2026/11/Factory-spring-2027-FINAL-web-banners-02-scaled.png",
+      "sources": [
+        "factory"
+      ],
+      "evidence_url": null
+    },
+    {
+      "date": "2027-03-13",
+      "start_time": "12:00",
+      "end_time": "20:30",
+      "title": "Hope and Joy",
+      "venue": {
+        "name": "Sweet Action Theatre",
+        "address": "Artscape Youngplace, 180 Shaw St, Unit 106, Toronto, ON M6J 2W5, Canada"
+      },
+      "presenter": null,
+      "producer": null,
+      "featured": false,
+      "url": "https://www.sweetaction.ca/events/2027/3/13/hope-and-joy",
+      "ticket_url": null,
+      "image": null,
+      "image_url": null,
+      "sources": [
+        "sweetaction"
+      ],
+      "evidence_url": null
+    },
+    {
+      "date": "2027-03-13",
+      "start_time": "19:30",
+      "end_time": "21:00",
+      "title": "I Would Prefer Not To",
+      "venue": {
+        "name": "Factory Theatre",
+        "address": "125 Bathurst Street, Toronto"
+      },
+      "presenter": null,
+      "producer": null,
+      "featured": false,
+      "url": "https://www.factorytheatre.ca/event/i-would-prefer-not-to/2027-03-13/",
+      "ticket_url": null,
+      "image": "images/0d3581334cd8b00c.png",
+      "image_url": "https://www.factorytheatre.ca/wp-content/uploads/2026/11/Factory-spring-2027-FINAL-web-banners-02-scaled.png",
+      "sources": [
+        "factory"
+      ],
+      "evidence_url": null
+    },
+    {
+      "date": "2027-03-15",
+      "start_time": "17:00",
+      "end_time": "20:00",
+      "title": "Paprika Creators Unit",
+      "venue": {
+        "name": "Sweet Action Theatre",
+        "address": "Artscape Youngplace, 180 Shaw St, Unit 106, Toronto, ON M6J 2W5, Canada"
+      },
+      "presenter": null,
+      "producer": null,
+      "featured": false,
+      "url": "https://www.sweetaction.ca/events/2027/3/15/paprika-creators-unit",
+      "ticket_url": null,
+      "image": null,
+      "image_url": null,
+      "sources": [
+        "sweetaction"
+      ],
+      "evidence_url": null
+    },
+    {
+      "date": "2027-03-16",
+      "start_time": "19:30",
+      "end_time": "21:00",
+      "title": "I Would Prefer Not To",
+      "venue": {
+        "name": "Factory Theatre",
+        "address": "125 Bathurst Street, Toronto"
+      },
+      "presenter": null,
+      "producer": null,
+      "featured": false,
+      "url": "https://www.factorytheatre.ca/event/i-would-prefer-not-to/2027-03-16/",
+      "ticket_url": null,
+      "image": "images/0d3581334cd8b00c.png",
+      "image_url": "https://www.factorytheatre.ca/wp-content/uploads/2026/11/Factory-spring-2027-FINAL-web-banners-02-scaled.png",
+      "sources": [
+        "factory"
+      ],
+      "evidence_url": null
+    },
+    {
+      "date": "2027-03-17",
+      "start_time": "19:30",
+      "end_time": "21:00",
+      "title": "I Would Prefer Not To",
+      "venue": {
+        "name": "Factory Theatre",
+        "address": "125 Bathurst Street, Toronto"
+      },
+      "presenter": null,
+      "producer": null,
+      "featured": false,
+      "url": "https://www.factorytheatre.ca/event/i-would-prefer-not-to/2027-03-17/",
+      "ticket_url": null,
+      "image": "images/0d3581334cd8b00c.png",
+      "image_url": "https://www.factorytheatre.ca/wp-content/uploads/2026/11/Factory-spring-2027-FINAL-web-banners-02-scaled.png",
+      "sources": [
+        "factory"
+      ],
+      "evidence_url": null
+    },
+    {
+      "date": "2027-03-18",
+      "start_time": "19:30",
+      "end_time": "21:00",
+      "title": "I Would Prefer Not To",
+      "venue": {
+        "name": "Factory Theatre",
+        "address": "125 Bathurst Street, Toronto"
+      },
+      "presenter": null,
+      "producer": null,
+      "featured": false,
+      "url": "https://www.factorytheatre.ca/event/i-would-prefer-not-to/2027-03-18/",
+      "ticket_url": null,
+      "image": "images/0d3581334cd8b00c.png",
+      "image_url": "https://www.factorytheatre.ca/wp-content/uploads/2026/11/Factory-spring-2027-FINAL-web-banners-02-scaled.png",
+      "sources": [
+        "factory"
+      ],
+      "evidence_url": null
+    },
+    {
+      "date": "2027-03-19",
+      "start_time": "17:00",
+      "end_time": "21:00",
+      "title": "Hope and Joy",
+      "venue": {
+        "name": "Sweet Action Theatre",
+        "address": "Artscape Youngplace, 180 Shaw St, Unit 106, Toronto, ON M6J 2W5, Canada"
+      },
+      "presenter": null,
+      "producer": null,
+      "featured": false,
+      "url": "https://www.sweetaction.ca/events/2027/3/19/hope-and-joy",
+      "ticket_url": null,
+      "image": null,
+      "image_url": null,
+      "sources": [
+        "sweetaction"
+      ],
+      "evidence_url": null
+    },
+    {
+      "date": "2027-03-19",
+      "start_time": "19:30",
+      "end_time": "21:00",
+      "title": "I Would Prefer Not To",
+      "venue": {
+        "name": "Factory Theatre",
+        "address": "125 Bathurst Street, Toronto"
+      },
+      "presenter": null,
+      "producer": null,
+      "featured": false,
+      "url": "https://www.factorytheatre.ca/event/i-would-prefer-not-to/2027-03-19/",
+      "ticket_url": null,
+      "image": "images/0d3581334cd8b00c.png",
+      "image_url": "https://www.factorytheatre.ca/wp-content/uploads/2026/11/Factory-spring-2027-FINAL-web-banners-02-scaled.png",
+      "sources": [
+        "factory"
+      ],
+      "evidence_url": null
+    },
+    {
+      "date": "2027-03-20",
+      "start_time": "12:00",
+      "end_time": "21:00",
+      "title": "Hope and Joy",
+      "venue": {
+        "name": "Sweet Action Theatre",
+        "address": "Artscape Youngplace, 180 Shaw St, Unit 106, Toronto, ON M6J 2W5, Canada"
+      },
+      "presenter": null,
+      "producer": null,
+      "featured": false,
+      "url": "https://www.sweetaction.ca/events/2027/3/20/hope-and-joy",
+      "ticket_url": null,
+      "image": null,
+      "image_url": null,
+      "sources": [
+        "sweetaction"
+      ],
+      "evidence_url": null
+    },
+    {
+      "date": "2027-03-20",
+      "start_time": "19:30",
+      "end_time": "21:00",
+      "title": "I Would Prefer Not To",
+      "venue": {
+        "name": "Factory Theatre",
+        "address": "125 Bathurst Street, Toronto"
+      },
+      "presenter": null,
+      "producer": null,
+      "featured": false,
+      "url": "https://www.factorytheatre.ca/event/i-would-prefer-not-to/2027-03-20/",
+      "ticket_url": null,
+      "image": "images/0d3581334cd8b00c.png",
+      "image_url": "https://www.factorytheatre.ca/wp-content/uploads/2026/11/Factory-spring-2027-FINAL-web-banners-02-scaled.png",
+      "sources": [
+        "factory"
+      ],
+      "evidence_url": null
+    },
+    {
+      "date": "2027-03-21",
+      "start_time": "14:30",
+      "end_time": "18:30",
+      "title": "Hope and Joy",
+      "venue": {
+        "name": "Sweet Action Theatre",
+        "address": "Artscape Youngplace, 180 Shaw St, Unit 106, Toronto, ON M6J 2W5, Canada"
+      },
+      "presenter": null,
+      "producer": null,
+      "featured": false,
+      "url": "https://www.sweetaction.ca/events/2027/3/21/hope-and-joy",
+      "ticket_url": null,
+      "image": null,
+      "image_url": null,
+      "sources": [
+        "sweetaction"
+      ],
+      "evidence_url": null
+    },
+    {
+      "date": "2027-03-22",
+      "start_time": "17:00",
+      "end_time": "20:00",
+      "title": "Paprika Creators Unit",
+      "venue": {
+        "name": "Sweet Action Theatre",
+        "address": "Artscape Youngplace, 180 Shaw St, Unit 106, Toronto, ON M6J 2W5, Canada"
+      },
+      "presenter": null,
+      "producer": null,
+      "featured": false,
+      "url": "https://www.sweetaction.ca/events/2027/3/22/paprika-creators-unit",
+      "ticket_url": null,
+      "image": null,
+      "image_url": null,
+      "sources": [
+        "sweetaction"
+      ],
+      "evidence_url": null
+    },
+    {
+      "date": "2027-03-25",
+      "start_time": "19:30",
+      "end_time": "21:30",
+      "title": "Benevolence",
+      "venue": {
+        "name": "Factory Theatre",
+        "address": "125 Bathurst St, Toronto, ON M5V 2R2, Canada"
+      },
+      "presenter": null,
+      "producer": null,
+      "featured": false,
+      "url": "https://www.factorytheatre.ca/event/benevolence/2027-03-25/",
+      "ticket_url": null,
+      "image": null,
+      "image_url": null,
+      "sources": [
+        "factory"
+      ],
+      "evidence_url": null
+    },
+    {
+      "date": "2027-03-26",
+      "start_time": "19:30",
+      "end_time": "21:30",
+      "title": "Benevolence",
+      "venue": {
+        "name": "Factory Theatre",
+        "address": "125 Bathurst St, Toronto, ON M5V 2R2, Canada"
+      },
+      "presenter": null,
+      "producer": null,
+      "featured": false,
+      "url": "https://www.factorytheatre.ca/event/benevolence/2027-03-26/",
+      "ticket_url": null,
+      "image": null,
+      "image_url": null,
+      "sources": [
+        "factory"
+      ],
+      "evidence_url": null
+    },
+    {
+      "date": "2027-03-27",
+      "start_time": "19:30",
+      "end_time": "21:30",
+      "title": "Benevolence",
+      "venue": {
+        "name": "Factory Theatre",
+        "address": "125 Bathurst St, Toronto, ON M5V 2R2, Canada"
+      },
+      "presenter": null,
+      "producer": null,
+      "featured": false,
+      "url": "https://www.factorytheatre.ca/event/benevolence/2027-03-27/",
+      "ticket_url": null,
+      "image": null,
+      "image_url": null,
+      "sources": [
+        "factory"
+      ],
+      "evidence_url": null
+    },
+    {
+      "date": "2027-03-29",
+      "start_time": "17:00",
+      "end_time": "20:00",
+      "title": "Paprika Creators Unit",
+      "venue": {
+        "name": "Sweet Action Theatre",
+        "address": "Artscape Youngplace, 180 Shaw St, Unit 106, Toronto, ON M6J 2W5, Canada"
+      },
+      "presenter": null,
+      "producer": null,
+      "featured": false,
+      "url": "https://www.sweetaction.ca/events/2027/3/29/paprika-creators-unit",
+      "ticket_url": null,
+      "image": null,
+      "image_url": null,
+      "sources": [
+        "sweetaction"
+      ],
+      "evidence_url": null
+    },
+    {
+      "date": "2027-04-02",
+      "start_time": "19:00",
+      "end_time": "23:00",
+      "title": "Variety Night",
+      "venue": {
+        "name": "Sweet Action Theatre",
+        "address": "Artscape Youngplace, 180 Shaw St, Unit 106, Toronto, ON M6J 2W5, Canada"
+      },
+      "presenter": null,
+      "producer": null,
+      "featured": false,
+      "url": "https://www.sweetaction.ca/events/2027/4/2/variety-night",
+      "ticket_url": null,
+      "image": null,
+      "image_url": null,
+      "sources": [
+        "sweetaction"
+      ],
+      "evidence_url": null
+    },
+    {
+      "date": "2027-04-05",
+      "start_time": "17:00",
+      "end_time": "20:00",
+      "title": "Paprika Creators Unit",
+      "venue": {
+        "name": "Sweet Action Theatre",
+        "address": "Artscape Youngplace, 180 Shaw St, Unit 106, Toronto, ON M6J 2W5, Canada"
+      },
+      "presenter": null,
+      "producer": null,
+      "featured": false,
+      "url": "https://www.sweetaction.ca/events/2027/4/5/paprika-creators-unit",
+      "ticket_url": null,
+      "image": null,
+      "image_url": null,
+      "sources": [
+        "sweetaction"
+      ],
+      "evidence_url": null
+    },
+    {
+      "date": "2027-04-11",
+      "start_time": "19:30",
+      "end_time": null,
+      "title": "The Minutes",
+      "venue": {
+        "name": "The Coal Mine Theatre",
+        "address": "2076 Danforth Ave, Toronto, ON, Canada"
+      },
+      "presenter": null,
+      "producer": null,
+      "featured": false,
+      "url": "https://tickets.coalminetheatre.com/event/330:25",
+      "ticket_url": "https://tickets.coalminetheatre.com/event/330:25",
+      "image": "images/a3f352de21eed721.jpg",
+      "image_url": "https://tickets.coalminetheatre.com/wp-content/uploads/sites/16/2026/06/TM-1080x1080-copy-2.jpg",
+      "sources": [
+        "coalmine"
+      ],
+      "evidence_url": null
+    },
+    {
+      "date": "2027-04-12",
+      "start_time": "17:00",
+      "end_time": "20:00",
+      "title": "Paprika Creators Unit",
+      "venue": {
+        "name": "Sweet Action Theatre",
+        "address": "Artscape Youngplace, 180 Shaw St, Unit 106, Toronto, ON M6J 2W5, Canada"
+      },
+      "presenter": null,
+      "producer": null,
+      "featured": false,
+      "url": "https://www.sweetaction.ca/events/2027/4/12/paprika-creators-unit",
+      "ticket_url": null,
+      "image": null,
+      "image_url": null,
+      "sources": [
+        "sweetaction"
+      ],
+      "evidence_url": null
+    },
+    {
+      "date": "2027-04-13",
+      "start_time": "19:30",
+      "end_time": null,
+      "title": "The Minutes",
+      "venue": {
+        "name": "The Coal Mine Theatre",
+        "address": "2076 Danforth Ave, Toronto, ON, Canada"
+      },
+      "presenter": null,
+      "producer": null,
+      "featured": false,
+      "url": "https://tickets.coalminetheatre.com/event/330:25",
+      "ticket_url": "https://tickets.coalminetheatre.com/event/330:25",
+      "image": "images/a3f352de21eed721.jpg",
+      "image_url": "https://tickets.coalminetheatre.com/wp-content/uploads/sites/16/2026/06/TM-1080x1080-copy-2.jpg",
+      "sources": [
+        "coalmine"
+      ],
+      "evidence_url": null
+    },
+    {
+      "date": "2027-04-14",
+      "start_time": "19:30",
+      "end_time": null,
+      "title": "The Minutes",
+      "venue": {
+        "name": "The Coal Mine Theatre",
+        "address": "2076 Danforth Ave, Toronto, ON, Canada"
+      },
+      "presenter": null,
+      "producer": null,
+      "featured": false,
+      "url": "https://tickets.coalminetheatre.com/event/330:25",
+      "ticket_url": "https://tickets.coalminetheatre.com/event/330:25",
+      "image": "images/a3f352de21eed721.jpg",
+      "image_url": "https://tickets.coalminetheatre.com/wp-content/uploads/sites/16/2026/06/TM-1080x1080-copy-2.jpg",
+      "sources": [
+        "coalmine"
+      ],
+      "evidence_url": null
+    },
+    {
+      "date": "2027-04-15",
+      "start_time": "19:30",
+      "end_time": null,
+      "title": "The Minutes",
+      "venue": {
+        "name": "The Coal Mine Theatre",
+        "address": "2076 Danforth Ave, Toronto, ON, Canada"
+      },
+      "presenter": null,
+      "producer": null,
+      "featured": false,
+      "url": "https://tickets.coalminetheatre.com/event/330:25",
+      "ticket_url": "https://tickets.coalminetheatre.com/event/330:25",
+      "image": "images/a3f352de21eed721.jpg",
+      "image_url": "https://tickets.coalminetheatre.com/wp-content/uploads/sites/16/2026/06/TM-1080x1080-copy-2.jpg",
+      "sources": [
+        "coalmine"
+      ],
+      "evidence_url": null
+    },
+    {
+      "date": "2027-04-16",
+      "start_time": "19:30",
+      "end_time": null,
+      "title": "The Minutes",
+      "venue": {
+        "name": "The Coal Mine Theatre",
+        "address": "2076 Danforth Ave, Toronto, ON, Canada"
+      },
+      "presenter": null,
+      "producer": null,
+      "featured": false,
+      "url": "https://tickets.coalminetheatre.com/event/330:25",
+      "ticket_url": "https://tickets.coalminetheatre.com/event/330:25",
+      "image": "images/a3f352de21eed721.jpg",
+      "image_url": "https://tickets.coalminetheatre.com/wp-content/uploads/sites/16/2026/06/TM-1080x1080-copy-2.jpg",
+      "sources": [
+        "coalmine"
+      ],
+      "evidence_url": null
+    },
+    {
+      "date": "2027-04-17",
+      "start_time": "19:30",
+      "end_time": null,
+      "title": "The Minutes",
+      "venue": {
+        "name": "The Coal Mine Theatre",
+        "address": "2076 Danforth Ave, Toronto, ON, Canada"
+      },
+      "presenter": null,
+      "producer": null,
+      "featured": false,
+      "url": "https://tickets.coalminetheatre.com/event/330:25",
+      "ticket_url": "https://tickets.coalminetheatre.com/event/330:25",
+      "image": "images/a3f352de21eed721.jpg",
+      "image_url": "https://tickets.coalminetheatre.com/wp-content/uploads/sites/16/2026/06/TM-1080x1080-copy-2.jpg",
+      "sources": [
+        "coalmine"
+      ],
+      "evidence_url": null
+    },
+    {
+      "date": "2027-04-18",
+      "start_time": "14:00",
+      "end_time": null,
+      "title": "The Minutes",
+      "venue": {
+        "name": "The Coal Mine Theatre",
+        "address": "2076 Danforth Ave, Toronto, ON, Canada"
+      },
+      "presenter": null,
+      "producer": null,
+      "featured": false,
+      "url": "https://tickets.coalminetheatre.com/event/330:25",
+      "ticket_url": "https://tickets.coalminetheatre.com/event/330:25",
+      "image": "images/a3f352de21eed721.jpg",
+      "image_url": "https://tickets.coalminetheatre.com/wp-content/uploads/sites/16/2026/06/TM-1080x1080-copy-2.jpg",
+      "sources": [
+        "coalmine"
+      ],
+      "evidence_url": null
+    },
+    {
+      "date": "2027-04-19",
+      "start_time": "17:00",
+      "end_time": "20:00",
+      "title": "Paprika Creators Unit",
+      "venue": {
+        "name": "Sweet Action Theatre",
+        "address": "Artscape Youngplace, 180 Shaw St, Unit 106, Toronto, ON M6J 2W5, Canada"
+      },
+      "presenter": null,
+      "producer": null,
+      "featured": false,
+      "url": "https://www.sweetaction.ca/events/2027/4/19/paprika-creators-unit",
+      "ticket_url": null,
+      "image": null,
+      "image_url": null,
+      "sources": [
+        "sweetaction"
+      ],
+      "evidence_url": null
+    },
+    {
+      "date": "2027-04-20",
+      "start_time": "19:30",
+      "end_time": null,
+      "title": "The Minutes",
+      "venue": {
+        "name": "The Coal Mine Theatre",
+        "address": "2076 Danforth Ave, Toronto, ON, Canada"
+      },
+      "presenter": null,
+      "producer": null,
+      "featured": false,
+      "url": "https://tickets.coalminetheatre.com/event/330:25",
+      "ticket_url": "https://tickets.coalminetheatre.com/event/330:25",
+      "image": "images/a3f352de21eed721.jpg",
+      "image_url": "https://tickets.coalminetheatre.com/wp-content/uploads/sites/16/2026/06/TM-1080x1080-copy-2.jpg",
+      "sources": [
+        "coalmine"
+      ],
+      "evidence_url": null
+    },
+    {
+      "date": "2027-04-21",
+      "start_time": "19:30",
+      "end_time": null,
+      "title": "The Minutes",
+      "venue": {
+        "name": "The Coal Mine Theatre",
+        "address": "2076 Danforth Ave, Toronto, ON, Canada"
+      },
+      "presenter": null,
+      "producer": null,
+      "featured": false,
+      "url": "https://tickets.coalminetheatre.com/event/330:25",
+      "ticket_url": "https://tickets.coalminetheatre.com/event/330:25",
+      "image": "images/a3f352de21eed721.jpg",
+      "image_url": "https://tickets.coalminetheatre.com/wp-content/uploads/sites/16/2026/06/TM-1080x1080-copy-2.jpg",
+      "sources": [
+        "coalmine"
+      ],
+      "evidence_url": null
+    },
+    {
+      "date": "2027-04-22",
+      "start_time": "19:30",
+      "end_time": null,
+      "title": "The Minutes",
+      "venue": {
+        "name": "The Coal Mine Theatre",
+        "address": "2076 Danforth Ave, Toronto, ON, Canada"
+      },
+      "presenter": null,
+      "producer": null,
+      "featured": false,
+      "url": "https://tickets.coalminetheatre.com/event/330:25",
+      "ticket_url": "https://tickets.coalminetheatre.com/event/330:25",
+      "image": "images/a3f352de21eed721.jpg",
+      "image_url": "https://tickets.coalminetheatre.com/wp-content/uploads/sites/16/2026/06/TM-1080x1080-copy-2.jpg",
+      "sources": [
+        "coalmine"
+      ],
+      "evidence_url": null
+    },
+    {
+      "date": "2027-04-23",
+      "start_time": "19:30",
+      "end_time": null,
+      "title": "The Minutes",
+      "venue": {
+        "name": "The Coal Mine Theatre",
+        "address": "2076 Danforth Ave, Toronto, ON, Canada"
+      },
+      "presenter": null,
+      "producer": null,
+      "featured": false,
+      "url": "https://tickets.coalminetheatre.com/event/330:25",
+      "ticket_url": "https://tickets.coalminetheatre.com/event/330:25",
+      "image": "images/a3f352de21eed721.jpg",
+      "image_url": "https://tickets.coalminetheatre.com/wp-content/uploads/sites/16/2026/06/TM-1080x1080-copy-2.jpg",
+      "sources": [
+        "coalmine"
+      ],
+      "evidence_url": null
+    },
+    {
+      "date": "2027-04-24",
+      "start_time": "14:00",
+      "end_time": null,
+      "title": "The Minutes",
+      "venue": {
+        "name": "The Coal Mine Theatre",
+        "address": "2076 Danforth Ave, Toronto, ON, Canada"
+      },
+      "presenter": null,
+      "producer": null,
+      "featured": false,
+      "url": "https://tickets.coalminetheatre.com/event/330:25",
+      "ticket_url": "https://tickets.coalminetheatre.com/event/330:25",
+      "image": "images/a3f352de21eed721.jpg",
+      "image_url": "https://tickets.coalminetheatre.com/wp-content/uploads/sites/16/2026/06/TM-1080x1080-copy-2.jpg",
+      "sources": [
+        "coalmine"
+      ],
+      "evidence_url": null
+    },
+    {
+      "date": "2027-04-24",
+      "start_time": "19:30",
+      "end_time": null,
+      "title": "The Minutes",
+      "venue": {
+        "name": "The Coal Mine Theatre",
+        "address": "2076 Danforth Ave, Toronto, ON, Canada"
+      },
+      "presenter": null,
+      "producer": null,
+      "featured": false,
+      "url": "https://tickets.coalminetheatre.com/event/330:25",
+      "ticket_url": "https://tickets.coalminetheatre.com/event/330:25",
+      "image": "images/a3f352de21eed721.jpg",
+      "image_url": "https://tickets.coalminetheatre.com/wp-content/uploads/sites/16/2026/06/TM-1080x1080-copy-2.jpg",
+      "sources": [
+        "coalmine"
+      ],
+      "evidence_url": null
+    },
+    {
+      "date": "2027-04-25",
+      "start_time": "14:00",
+      "end_time": null,
+      "title": "The Minutes",
+      "venue": {
+        "name": "The Coal Mine Theatre",
+        "address": "2076 Danforth Ave, Toronto, ON, Canada"
+      },
+      "presenter": null,
+      "producer": null,
+      "featured": false,
+      "url": "https://tickets.coalminetheatre.com/event/330:25",
+      "ticket_url": "https://tickets.coalminetheatre.com/event/330:25",
+      "image": "images/a3f352de21eed721.jpg",
+      "image_url": "https://tickets.coalminetheatre.com/wp-content/uploads/sites/16/2026/06/TM-1080x1080-copy-2.jpg",
+      "sources": [
+        "coalmine"
+      ],
+      "evidence_url": null
+    },
+    {
+      "date": "2027-04-26",
+      "start_time": "17:00",
+      "end_time": "20:00",
+      "title": "Paprika Creators Unit",
+      "venue": {
+        "name": "Sweet Action Theatre",
+        "address": "Artscape Youngplace, 180 Shaw St, Unit 106, Toronto, ON M6J 2W5, Canada"
+      },
+      "presenter": null,
+      "producer": null,
+      "featured": false,
+      "url": "https://www.sweetaction.ca/events/2027/4/26/paprika-creators-unit",
+      "ticket_url": null,
+      "image": null,
+      "image_url": null,
+      "sources": [
+        "sweetaction"
+      ],
+      "evidence_url": null
+    },
+    {
+      "date": "2027-04-27",
+      "start_time": "19:30",
+      "end_time": null,
+      "title": "The Minutes",
+      "venue": {
+        "name": "The Coal Mine Theatre",
+        "address": "2076 Danforth Ave, Toronto, ON, Canada"
+      },
+      "presenter": null,
+      "producer": null,
+      "featured": false,
+      "url": "https://tickets.coalminetheatre.com/event/330:25",
+      "ticket_url": "https://tickets.coalminetheatre.com/event/330:25",
+      "image": "images/a3f352de21eed721.jpg",
+      "image_url": "https://tickets.coalminetheatre.com/wp-content/uploads/sites/16/2026/06/TM-1080x1080-copy-2.jpg",
+      "sources": [
+        "coalmine"
+      ],
+      "evidence_url": null
+    },
+    {
+      "date": "2027-04-28",
+      "start_time": "19:30",
+      "end_time": null,
+      "title": "The Minutes",
+      "venue": {
+        "name": "The Coal Mine Theatre",
+        "address": "2076 Danforth Ave, Toronto, ON, Canada"
+      },
+      "presenter": null,
+      "producer": null,
+      "featured": false,
+      "url": "https://tickets.coalminetheatre.com/event/330:25",
+      "ticket_url": "https://tickets.coalminetheatre.com/event/330:25",
+      "image": "images/a3f352de21eed721.jpg",
+      "image_url": "https://tickets.coalminetheatre.com/wp-content/uploads/sites/16/2026/06/TM-1080x1080-copy-2.jpg",
+      "sources": [
+        "coalmine"
+      ],
+      "evidence_url": null
+    },
+    {
+      "date": "2027-04-29",
+      "start_time": "19:30",
+      "end_time": null,
+      "title": "The Minutes",
+      "venue": {
+        "name": "The Coal Mine Theatre",
+        "address": "2076 Danforth Ave, Toronto, ON, Canada"
+      },
+      "presenter": null,
+      "producer": null,
+      "featured": false,
+      "url": "https://tickets.coalminetheatre.com/event/330:25",
+      "ticket_url": "https://tickets.coalminetheatre.com/event/330:25",
+      "image": "images/a3f352de21eed721.jpg",
+      "image_url": "https://tickets.coalminetheatre.com/wp-content/uploads/sites/16/2026/06/TM-1080x1080-copy-2.jpg",
+      "sources": [
+        "coalmine"
+      ],
+      "evidence_url": null
+    },
+    {
+      "date": "2027-04-30",
+      "start_time": "19:30",
+      "end_time": null,
+      "title": "The Minutes",
+      "venue": {
+        "name": "The Coal Mine Theatre",
+        "address": "2076 Danforth Ave, Toronto, ON, Canada"
+      },
+      "presenter": null,
+      "producer": null,
+      "featured": false,
+      "url": "https://tickets.coalminetheatre.com/event/330:25",
+      "ticket_url": "https://tickets.coalminetheatre.com/event/330:25",
+      "image": "images/a3f352de21eed721.jpg",
+      "image_url": "https://tickets.coalminetheatre.com/wp-content/uploads/sites/16/2026/06/TM-1080x1080-copy-2.jpg",
+      "sources": [
+        "coalmine"
+      ],
+      "evidence_url": null
+    },
+    {
+      "date": "2027-05-01",
+      "start_time": "14:00",
+      "end_time": null,
+      "title": "The Minutes",
+      "venue": {
+        "name": "The Coal Mine Theatre",
+        "address": "2076 Danforth Ave, Toronto, ON, Canada"
+      },
+      "presenter": null,
+      "producer": null,
+      "featured": false,
+      "url": "https://tickets.coalminetheatre.com/event/330:25",
+      "ticket_url": "https://tickets.coalminetheatre.com/event/330:25",
+      "image": "images/a3f352de21eed721.jpg",
+      "image_url": "https://tickets.coalminetheatre.com/wp-content/uploads/sites/16/2026/06/TM-1080x1080-copy-2.jpg",
+      "sources": [
+        "coalmine"
+      ],
+      "evidence_url": null
+    },
+    {
+      "date": "2027-05-01",
+      "start_time": "19:30",
+      "end_time": null,
+      "title": "The Minutes",
+      "venue": {
+        "name": "The Coal Mine Theatre",
+        "address": "2076 Danforth Ave, Toronto, ON, Canada"
+      },
+      "presenter": null,
+      "producer": null,
+      "featured": false,
+      "url": "https://tickets.coalminetheatre.com/event/330:25",
+      "ticket_url": "https://tickets.coalminetheatre.com/event/330:25",
+      "image": "images/a3f352de21eed721.jpg",
+      "image_url": "https://tickets.coalminetheatre.com/wp-content/uploads/sites/16/2026/06/TM-1080x1080-copy-2.jpg",
+      "sources": [
+        "coalmine"
+      ],
+      "evidence_url": null
+    },
+    {
+      "date": "2027-05-02",
+      "start_time": "14:00",
+      "end_time": null,
+      "title": "The Minutes",
+      "venue": {
+        "name": "The Coal Mine Theatre",
+        "address": "2076 Danforth Ave, Toronto, ON, Canada"
+      },
+      "presenter": null,
+      "producer": null,
+      "featured": false,
+      "url": "https://tickets.coalminetheatre.com/event/330:25",
+      "ticket_url": "https://tickets.coalminetheatre.com/event/330:25",
+      "image": "images/a3f352de21eed721.jpg",
+      "image_url": "https://tickets.coalminetheatre.com/wp-content/uploads/sites/16/2026/06/TM-1080x1080-copy-2.jpg",
+      "sources": [
+        "coalmine"
+      ],
+      "evidence_url": null
+    },
+    {
+      "date": "2027-05-06",
+      "start_time": "20:00",
+      "end_time": null,
+      "title": "Nuit",
+      "venue": {
+        "name": "Ada Slaight Hall @ Daniels Spectrum",
+        "address": "585 Dundas Street East"
+      },
+      "presenter": "Citadel + Compagnie",
+      "producer": null,
+      "featured": false,
+      "url": "https://www.citadelcie.com/event/nuit-4/",
+      "ticket_url": "https://citadelcie.tickit.ca/events/35329",
+      "image": "images/bc2d213801e74f4a.jpg",
+      "image_url": "https://www.citadelcie.com/wp-content/uploads/2026/05/NUIT.June72023.Kendraepik.57-copy-scaled.jpg",
+      "sources": [
+        "citadel"
+      ],
+      "evidence_url": null
+    },
+    {
+      "date": "2027-05-07",
+      "start_time": "19:00",
+      "end_time": "23:00",
+      "title": "Variety Night",
+      "venue": {
+        "name": "Sweet Action Theatre",
+        "address": "Artscape Youngplace, 180 Shaw St, Unit 106, Toronto, ON M6J 2W5, Canada"
+      },
+      "presenter": null,
+      "producer": null,
+      "featured": false,
+      "url": "https://www.sweetaction.ca/events/2027/5/7/variety-night",
+      "ticket_url": null,
+      "image": null,
+      "image_url": null,
+      "sources": [
+        "sweetaction"
+      ],
+      "evidence_url": null
+    },
+    {
+      "date": "2027-05-07",
+      "start_time": "20:00",
+      "end_time": null,
+      "title": "Nuit",
+      "venue": {
+        "name": "Ada Slaight Hall @ Daniels Spectrum",
+        "address": "585 Dundas Street East"
+      },
+      "presenter": "Citadel + Compagnie",
+      "producer": null,
+      "featured": false,
+      "url": "https://www.citadelcie.com/event/nuit-4/",
+      "ticket_url": "https://citadelcie.tickit.ca/events/35329",
+      "image": "images/bc2d213801e74f4a.jpg",
+      "image_url": "https://www.citadelcie.com/wp-content/uploads/2026/05/NUIT.June72023.Kendraepik.57-copy-scaled.jpg",
+      "sources": [
+        "citadel"
+      ],
+      "evidence_url": null
+    },
+    {
+      "date": "2027-05-08",
+      "start_time": "20:00",
+      "end_time": null,
+      "title": "Nuit",
+      "venue": {
+        "name": "Ada Slaight Hall @ Daniels Spectrum",
+        "address": "585 Dundas Street East"
+      },
+      "presenter": "Citadel + Compagnie",
+      "producer": null,
+      "featured": false,
+      "url": "https://www.citadelcie.com/event/nuit-4/",
+      "ticket_url": "https://citadelcie.tickit.ca/events/35329",
+      "image": "images/bc2d213801e74f4a.jpg",
+      "image_url": "https://www.citadelcie.com/wp-content/uploads/2026/05/NUIT.June72023.Kendraepik.57-copy-scaled.jpg",
+      "sources": [
+        "citadel"
+      ],
+      "evidence_url": null
+    },
+    {
+      "date": "2027-05-23",
+      "start_time": "19:30",
+      "end_time": null,
+      "title": "Apples in Winter",
+      "venue": {
+        "name": "The Coal Mine Theatre",
+        "address": "2076 Danforth Ave, Toronto, ON, Canada"
+      },
+      "presenter": null,
+      "producer": null,
+      "featured": false,
+      "url": "https://tickets.coalminetheatre.com/event/330:26",
+      "ticket_url": "https://tickets.coalminetheatre.com/event/330:26",
+      "image": "images/66b22668b3f29fa9.jpg",
+      "image_url": "https://tickets.coalminetheatre.com/wp-content/uploads/sites/16/2026/06/AIW-1080x1080-copy-3.jpg",
+      "sources": [
+        "coalmine"
+      ],
+      "evidence_url": null
+    },
+    {
+      "date": "2027-05-25",
+      "start_time": "19:30",
+      "end_time": null,
+      "title": "Apples in Winter",
+      "venue": {
+        "name": "The Coal Mine Theatre",
+        "address": "2076 Danforth Ave, Toronto, ON, Canada"
+      },
+      "presenter": null,
+      "producer": null,
+      "featured": false,
+      "url": "https://tickets.coalminetheatre.com/event/330:26",
+      "ticket_url": "https://tickets.coalminetheatre.com/event/330:26",
+      "image": "images/66b22668b3f29fa9.jpg",
+      "image_url": "https://tickets.coalminetheatre.com/wp-content/uploads/sites/16/2026/06/AIW-1080x1080-copy-3.jpg",
+      "sources": [
+        "coalmine"
+      ],
+      "evidence_url": null
+    },
+    {
+      "date": "2027-05-26",
+      "start_time": "19:30",
+      "end_time": null,
+      "title": "Apples in Winter",
+      "venue": {
+        "name": "The Coal Mine Theatre",
+        "address": "2076 Danforth Ave, Toronto, ON, Canada"
+      },
+      "presenter": null,
+      "producer": null,
+      "featured": false,
+      "url": "https://tickets.coalminetheatre.com/event/330:26",
+      "ticket_url": "https://tickets.coalminetheatre.com/event/330:26",
+      "image": "images/66b22668b3f29fa9.jpg",
+      "image_url": "https://tickets.coalminetheatre.com/wp-content/uploads/sites/16/2026/06/AIW-1080x1080-copy-3.jpg",
+      "sources": [
+        "coalmine"
+      ],
+      "evidence_url": null
+    },
+    {
+      "date": "2027-05-27",
+      "start_time": "19:30",
+      "end_time": null,
+      "title": "Apples in Winter",
+      "venue": {
+        "name": "The Coal Mine Theatre",
+        "address": "2076 Danforth Ave, Toronto, ON, Canada"
+      },
+      "presenter": null,
+      "producer": null,
+      "featured": false,
+      "url": "https://tickets.coalminetheatre.com/event/330:26",
+      "ticket_url": "https://tickets.coalminetheatre.com/event/330:26",
+      "image": "images/66b22668b3f29fa9.jpg",
+      "image_url": "https://tickets.coalminetheatre.com/wp-content/uploads/sites/16/2026/06/AIW-1080x1080-copy-3.jpg",
+      "sources": [
+        "coalmine"
+      ],
+      "evidence_url": null
+    },
+    {
+      "date": "2027-05-28",
+      "start_time": "19:30",
+      "end_time": null,
+      "title": "Apples in Winter",
+      "venue": {
+        "name": "The Coal Mine Theatre",
+        "address": "2076 Danforth Ave, Toronto, ON, Canada"
+      },
+      "presenter": null,
+      "producer": null,
+      "featured": false,
+      "url": "https://tickets.coalminetheatre.com/event/330:26",
+      "ticket_url": "https://tickets.coalminetheatre.com/event/330:26",
+      "image": "images/66b22668b3f29fa9.jpg",
+      "image_url": "https://tickets.coalminetheatre.com/wp-content/uploads/sites/16/2026/06/AIW-1080x1080-copy-3.jpg",
+      "sources": [
+        "coalmine"
+      ],
+      "evidence_url": null
+    },
+    {
+      "date": "2027-05-28",
+      "start_time": "20:00",
+      "end_time": null,
+      "title": "allies and friends (may)",
+      "venue": {
+        "name": "The Citadel: Ross Centre for Dance",
+        "address": "304 Parliament Street"
+      },
+      "presenter": "wind in the leaves collective (Presenter-in-Residence at Citadel + Compagnie)",
+      "producer": null,
+      "featured": false,
+      "url": "https://www.citadelcie.com/event/allies-and-friends-may-4/",
+      "ticket_url": "https://citadelcie.tickit.ca/events/35477",
+      "image": "images/93d2e24c5fd74161.jpg",
+      "image_url": "https://www.citadelcie.com/wp-content/uploads/2026/06/IMG_9892-by-Matt-Hertendy-1.jpeg",
+      "sources": [
+        "citadel"
+      ],
+      "evidence_url": null
+    },
+    {
+      "date": "2027-05-29",
+      "start_time": "19:30",
+      "end_time": null,
+      "title": "Apples in Winter",
+      "venue": {
+        "name": "The Coal Mine Theatre",
+        "address": "2076 Danforth Ave, Toronto, ON, Canada"
+      },
+      "presenter": null,
+      "producer": null,
+      "featured": false,
+      "url": "https://tickets.coalminetheatre.com/event/330:26",
+      "ticket_url": "https://tickets.coalminetheatre.com/event/330:26",
+      "image": "images/66b22668b3f29fa9.jpg",
+      "image_url": "https://tickets.coalminetheatre.com/wp-content/uploads/sites/16/2026/06/AIW-1080x1080-copy-3.jpg",
+      "sources": [
+        "coalmine"
+      ],
+      "evidence_url": null
+    },
+    {
+      "date": "2027-05-29",
+      "start_time": "20:00",
+      "end_time": null,
+      "title": "allies and friends (may)",
+      "venue": {
+        "name": "The Citadel: Ross Centre for Dance",
+        "address": "304 Parliament Street"
+      },
+      "presenter": "wind in the leaves collective (Presenter-in-Residence at Citadel + Compagnie)",
+      "producer": null,
+      "featured": false,
+      "url": "https://www.citadelcie.com/event/allies-and-friends-may-4/",
+      "ticket_url": "https://citadelcie.tickit.ca/events/35477",
+      "image": "images/93d2e24c5fd74161.jpg",
+      "image_url": "https://www.citadelcie.com/wp-content/uploads/2026/06/IMG_9892-by-Matt-Hertendy-1.jpeg",
+      "sources": [
+        "citadel"
+      ],
+      "evidence_url": null
+    },
+    {
+      "date": "2027-05-30",
+      "start_time": "14:00",
+      "end_time": null,
+      "title": "Apples in Winter",
+      "venue": {
+        "name": "The Coal Mine Theatre",
+        "address": "2076 Danforth Ave, Toronto, ON, Canada"
+      },
+      "presenter": null,
+      "producer": null,
+      "featured": false,
+      "url": "https://tickets.coalminetheatre.com/event/330:26",
+      "ticket_url": "https://tickets.coalminetheatre.com/event/330:26",
+      "image": "images/66b22668b3f29fa9.jpg",
+      "image_url": "https://tickets.coalminetheatre.com/wp-content/uploads/sites/16/2026/06/AIW-1080x1080-copy-3.jpg",
+      "sources": [
+        "coalmine"
+      ],
+      "evidence_url": null
+    },
+    {
+      "date": "2027-06-01",
+      "start_time": "19:30",
+      "end_time": null,
+      "title": "Apples in Winter",
+      "venue": {
+        "name": "The Coal Mine Theatre",
+        "address": "2076 Danforth Ave, Toronto, ON, Canada"
+      },
+      "presenter": null,
+      "producer": null,
+      "featured": false,
+      "url": "https://tickets.coalminetheatre.com/event/330:26",
+      "ticket_url": "https://tickets.coalminetheatre.com/event/330:26",
+      "image": "images/66b22668b3f29fa9.jpg",
+      "image_url": "https://tickets.coalminetheatre.com/wp-content/uploads/sites/16/2026/06/AIW-1080x1080-copy-3.jpg",
+      "sources": [
+        "coalmine"
+      ],
+      "evidence_url": null
+    },
+    {
+      "date": "2027-06-02",
+      "start_time": "19:30",
+      "end_time": null,
+      "title": "Apples in Winter",
+      "venue": {
+        "name": "The Coal Mine Theatre",
+        "address": "2076 Danforth Ave, Toronto, ON, Canada"
+      },
+      "presenter": null,
+      "producer": null,
+      "featured": false,
+      "url": "https://tickets.coalminetheatre.com/event/330:26",
+      "ticket_url": "https://tickets.coalminetheatre.com/event/330:26",
+      "image": "images/66b22668b3f29fa9.jpg",
+      "image_url": "https://tickets.coalminetheatre.com/wp-content/uploads/sites/16/2026/06/AIW-1080x1080-copy-3.jpg",
+      "sources": [
+        "coalmine"
+      ],
+      "evidence_url": null
+    },
+    {
+      "date": "2027-06-02",
+      "start_time": "20:00",
+      "end_time": null,
+      "title": "Dangerous Vacancies",
+      "venue": {
+        "name": "The Citadel: Ross Centre for Dance",
+        "address": "304 Parliament Street"
+      },
+      "presenter": "Citadel + Compagnie, co-presented with EILERS Dance Theatre",
+      "producer": null,
+      "featured": false,
+      "url": "https://www.citadelcie.com/event/dangerous-vacancies/",
+      "ticket_url": "https://citadelcie.tickit.ca/events/35330",
+      "image": "images/4458a41f9d880d70.jpg",
+      "image_url": "https://www.citadelcie.com/wp-content/uploads/2026/05/Marlowe-Porter-2-scaled.jpg",
+      "sources": [
+        "citadel"
+      ],
+      "evidence_url": null
+    },
+    {
+      "date": "2027-06-03",
+      "start_time": "19:30",
+      "end_time": null,
+      "title": "Apples in Winter",
+      "venue": {
+        "name": "The Coal Mine Theatre",
+        "address": "2076 Danforth Ave, Toronto, ON, Canada"
+      },
+      "presenter": null,
+      "producer": null,
+      "featured": false,
+      "url": "https://tickets.coalminetheatre.com/event/330:26",
+      "ticket_url": "https://tickets.coalminetheatre.com/event/330:26",
+      "image": "images/66b22668b3f29fa9.jpg",
+      "image_url": "https://tickets.coalminetheatre.com/wp-content/uploads/sites/16/2026/06/AIW-1080x1080-copy-3.jpg",
+      "sources": [
+        "coalmine"
+      ],
+      "evidence_url": null
+    },
+    {
+      "date": "2027-06-03",
+      "start_time": "20:00",
+      "end_time": null,
+      "title": "Dangerous Vacancies",
+      "venue": {
+        "name": "The Citadel: Ross Centre for Dance",
+        "address": "304 Parliament Street"
+      },
+      "presenter": "Citadel + Compagnie, co-presented with EILERS Dance Theatre",
+      "producer": null,
+      "featured": false,
+      "url": "https://www.citadelcie.com/event/dangerous-vacancies/",
+      "ticket_url": "https://citadelcie.tickit.ca/events/35330",
+      "image": "images/4458a41f9d880d70.jpg",
+      "image_url": "https://www.citadelcie.com/wp-content/uploads/2026/05/Marlowe-Porter-2-scaled.jpg",
+      "sources": [
+        "citadel"
+      ],
+      "evidence_url": null
+    },
+    {
+      "date": "2027-06-04",
+      "start_time": "19:00",
+      "end_time": "23:00",
+      "title": "Variety Night",
+      "venue": {
+        "name": "Sweet Action Theatre",
+        "address": "Artscape Youngplace, 180 Shaw St, Unit 106, Toronto, ON M6J 2W5, Canada"
+      },
+      "presenter": null,
+      "producer": null,
+      "featured": false,
+      "url": "https://www.sweetaction.ca/events/2027/6/4/variety-night",
+      "ticket_url": null,
+      "image": null,
+      "image_url": null,
+      "sources": [
+        "sweetaction"
+      ],
+      "evidence_url": null
+    },
+    {
+      "date": "2027-06-04",
+      "start_time": "19:30",
+      "end_time": null,
+      "title": "Apples in Winter",
+      "venue": {
+        "name": "The Coal Mine Theatre",
+        "address": "2076 Danforth Ave, Toronto, ON, Canada"
+      },
+      "presenter": null,
+      "producer": null,
+      "featured": false,
+      "url": "https://tickets.coalminetheatre.com/event/330:26",
+      "ticket_url": "https://tickets.coalminetheatre.com/event/330:26",
+      "image": "images/66b22668b3f29fa9.jpg",
+      "image_url": "https://tickets.coalminetheatre.com/wp-content/uploads/sites/16/2026/06/AIW-1080x1080-copy-3.jpg",
+      "sources": [
+        "coalmine"
+      ],
+      "evidence_url": null
+    },
+    {
+      "date": "2027-06-04",
+      "start_time": "20:00",
+      "end_time": null,
+      "title": "Dangerous Vacancies",
+      "venue": {
+        "name": "The Citadel: Ross Centre for Dance",
+        "address": "304 Parliament Street"
+      },
+      "presenter": "Citadel + Compagnie, co-presented with EILERS Dance Theatre",
+      "producer": null,
+      "featured": false,
+      "url": "https://www.citadelcie.com/event/dangerous-vacancies/",
+      "ticket_url": "https://citadelcie.tickit.ca/events/35330",
+      "image": "images/4458a41f9d880d70.jpg",
+      "image_url": "https://www.citadelcie.com/wp-content/uploads/2026/05/Marlowe-Porter-2-scaled.jpg",
+      "sources": [
+        "citadel"
+      ],
+      "evidence_url": null
+    },
+    {
+      "date": "2027-06-05",
+      "start_time": "14:00",
+      "end_time": null,
+      "title": "Apples in Winter",
+      "venue": {
+        "name": "The Coal Mine Theatre",
+        "address": "2076 Danforth Ave, Toronto, ON, Canada"
+      },
+      "presenter": null,
+      "producer": null,
+      "featured": false,
+      "url": "https://tickets.coalminetheatre.com/event/330:26",
+      "ticket_url": "https://tickets.coalminetheatre.com/event/330:26",
+      "image": "images/66b22668b3f29fa9.jpg",
+      "image_url": "https://tickets.coalminetheatre.com/wp-content/uploads/sites/16/2026/06/AIW-1080x1080-copy-3.jpg",
+      "sources": [
+        "coalmine"
+      ],
+      "evidence_url": null
+    },
+    {
+      "date": "2027-06-05",
+      "start_time": "19:30",
+      "end_time": null,
+      "title": "Apples in Winter",
+      "venue": {
+        "name": "The Coal Mine Theatre",
+        "address": "2076 Danforth Ave, Toronto, ON, Canada"
+      },
+      "presenter": null,
+      "producer": null,
+      "featured": false,
+      "url": "https://tickets.coalminetheatre.com/event/330:26",
+      "ticket_url": "https://tickets.coalminetheatre.com/event/330:26",
+      "image": "images/66b22668b3f29fa9.jpg",
+      "image_url": "https://tickets.coalminetheatre.com/wp-content/uploads/sites/16/2026/06/AIW-1080x1080-copy-3.jpg",
+      "sources": [
+        "coalmine"
+      ],
+      "evidence_url": null
+    },
+    {
+      "date": "2027-06-05",
+      "start_time": "20:00",
+      "end_time": null,
+      "title": "Dangerous Vacancies",
+      "venue": {
+        "name": "The Citadel: Ross Centre for Dance",
+        "address": "304 Parliament Street"
+      },
+      "presenter": "Citadel + Compagnie, co-presented with EILERS Dance Theatre",
+      "producer": null,
+      "featured": false,
+      "url": "https://www.citadelcie.com/event/dangerous-vacancies/",
+      "ticket_url": "https://citadelcie.tickit.ca/events/35330",
+      "image": "images/4458a41f9d880d70.jpg",
+      "image_url": "https://www.citadelcie.com/wp-content/uploads/2026/05/Marlowe-Porter-2-scaled.jpg",
+      "sources": [
+        "citadel"
+      ],
+      "evidence_url": null
+    },
+    {
+      "date": "2027-06-06",
+      "start_time": "14:00",
+      "end_time": null,
+      "title": "Apples in Winter",
+      "venue": {
+        "name": "The Coal Mine Theatre",
+        "address": "2076 Danforth Ave, Toronto, ON, Canada"
+      },
+      "presenter": null,
+      "producer": null,
+      "featured": false,
+      "url": "https://tickets.coalminetheatre.com/event/330:26",
+      "ticket_url": "https://tickets.coalminetheatre.com/event/330:26",
+      "image": "images/66b22668b3f29fa9.jpg",
+      "image_url": "https://tickets.coalminetheatre.com/wp-content/uploads/sites/16/2026/06/AIW-1080x1080-copy-3.jpg",
+      "sources": [
+        "coalmine"
+      ],
+      "evidence_url": null
+    },
+    {
+      "date": "2027-06-08",
+      "start_time": "19:30",
+      "end_time": null,
+      "title": "Apples in Winter",
+      "venue": {
+        "name": "The Coal Mine Theatre",
+        "address": "2076 Danforth Ave, Toronto, ON, Canada"
+      },
+      "presenter": null,
+      "producer": null,
+      "featured": false,
+      "url": "https://tickets.coalminetheatre.com/event/330:26",
+      "ticket_url": "https://tickets.coalminetheatre.com/event/330:26",
+      "image": "images/66b22668b3f29fa9.jpg",
+      "image_url": "https://tickets.coalminetheatre.com/wp-content/uploads/sites/16/2026/06/AIW-1080x1080-copy-3.jpg",
+      "sources": [
+        "coalmine"
+      ],
+      "evidence_url": null
+    },
+    {
+      "date": "2027-06-09",
+      "start_time": "19:30",
+      "end_time": null,
+      "title": "Apples in Winter",
+      "venue": {
+        "name": "The Coal Mine Theatre",
+        "address": "2076 Danforth Ave, Toronto, ON, Canada"
+      },
+      "presenter": null,
+      "producer": null,
+      "featured": false,
+      "url": "https://tickets.coalminetheatre.com/event/330:26",
+      "ticket_url": "https://tickets.coalminetheatre.com/event/330:26",
+      "image": "images/66b22668b3f29fa9.jpg",
+      "image_url": "https://tickets.coalminetheatre.com/wp-content/uploads/sites/16/2026/06/AIW-1080x1080-copy-3.jpg",
+      "sources": [
+        "coalmine"
+      ],
+      "evidence_url": null
+    },
+    {
+      "date": "2027-06-10",
+      "start_time": "19:30",
+      "end_time": null,
+      "title": "Apples in Winter",
+      "venue": {
+        "name": "The Coal Mine Theatre",
+        "address": "2076 Danforth Ave, Toronto, ON, Canada"
+      },
+      "presenter": null,
+      "producer": null,
+      "featured": false,
+      "url": "https://tickets.coalminetheatre.com/event/330:26",
+      "ticket_url": "https://tickets.coalminetheatre.com/event/330:26",
+      "image": "images/66b22668b3f29fa9.jpg",
+      "image_url": "https://tickets.coalminetheatre.com/wp-content/uploads/sites/16/2026/06/AIW-1080x1080-copy-3.jpg",
+      "sources": [
+        "coalmine"
+      ],
+      "evidence_url": null
+    },
+    {
+      "date": "2027-06-11",
+      "start_time": "19:30",
+      "end_time": null,
+      "title": "Apples in Winter",
+      "venue": {
+        "name": "The Coal Mine Theatre",
+        "address": "2076 Danforth Ave, Toronto, ON, Canada"
+      },
+      "presenter": null,
+      "producer": null,
+      "featured": false,
+      "url": "https://tickets.coalminetheatre.com/event/330:26",
+      "ticket_url": "https://tickets.coalminetheatre.com/event/330:26",
+      "image": "images/66b22668b3f29fa9.jpg",
+      "image_url": "https://tickets.coalminetheatre.com/wp-content/uploads/sites/16/2026/06/AIW-1080x1080-copy-3.jpg",
+      "sources": [
+        "coalmine"
+      ],
+      "evidence_url": null
+    },
+    {
+      "date": "2027-06-12",
+      "start_time": "14:00",
+      "end_time": null,
+      "title": "Apples in Winter",
+      "venue": {
+        "name": "The Coal Mine Theatre",
+        "address": "2076 Danforth Ave, Toronto, ON, Canada"
+      },
+      "presenter": null,
+      "producer": null,
+      "featured": false,
+      "url": "https://tickets.coalminetheatre.com/event/330:26",
+      "ticket_url": "https://tickets.coalminetheatre.com/event/330:26",
+      "image": "images/66b22668b3f29fa9.jpg",
+      "image_url": "https://tickets.coalminetheatre.com/wp-content/uploads/sites/16/2026/06/AIW-1080x1080-copy-3.jpg",
+      "sources": [
+        "coalmine"
+      ],
+      "evidence_url": null
+    },
+    {
+      "date": "2027-06-12",
+      "start_time": "19:30",
+      "end_time": null,
+      "title": "Apples in Winter",
+      "venue": {
+        "name": "The Coal Mine Theatre",
+        "address": "2076 Danforth Ave, Toronto, ON, Canada"
+      },
+      "presenter": null,
+      "producer": null,
+      "featured": false,
+      "url": "https://tickets.coalminetheatre.com/event/330:26",
+      "ticket_url": "https://tickets.coalminetheatre.com/event/330:26",
+      "image": "images/66b22668b3f29fa9.jpg",
+      "image_url": "https://tickets.coalminetheatre.com/wp-content/uploads/sites/16/2026/06/AIW-1080x1080-copy-3.jpg",
+      "sources": [
+        "coalmine"
+      ],
+      "evidence_url": null
+    },
+    {
+      "date": "2027-06-13",
+      "start_time": "14:00",
+      "end_time": null,
+      "title": "Apples in Winter",
+      "venue": {
+        "name": "The Coal Mine Theatre",
+        "address": "2076 Danforth Ave, Toronto, ON, Canada"
+      },
+      "presenter": null,
+      "producer": null,
+      "featured": false,
+      "url": "https://tickets.coalminetheatre.com/event/330:26",
+      "ticket_url": "https://tickets.coalminetheatre.com/event/330:26",
+      "image": "images/66b22668b3f29fa9.jpg",
+      "image_url": "https://tickets.coalminetheatre.com/wp-content/uploads/sites/16/2026/06/AIW-1080x1080-copy-3.jpg",
+      "sources": [
+        "coalmine"
+      ],
+      "evidence_url": null
+    },
+    {
+      "date": "2027-06-30",
+      "start_time": "11:00",
+      "end_time": "23:59",
+      "title": "Toronto Fringe",
+      "venue": {
+        "name": "Sweet Action Theatre",
+        "address": "Artscape Youngplace, 180 Shaw St, Unit 106, Toronto, ON M6J 2W5, Canada"
+      },
+      "presenter": null,
+      "producer": null,
+      "featured": false,
+      "url": "https://www.sweetaction.ca/events/2027/6/30/toronto-fringe",
+      "ticket_url": null,
+      "image": null,
+      "image_url": null,
+      "sources": [
+        "sweetaction"
+      ],
+      "evidence_url": null
+    },
+    {
+      "date": "2027-08-06",
+      "start_time": "19:00",
+      "end_time": "23:00",
+      "title": "Variety Night",
+      "venue": {
+        "name": "Sweet Action Theatre",
+        "address": "Artscape Youngplace, 180 Shaw St, Unit 106, Toronto, ON M6J 2W5, Canada"
+      },
+      "presenter": null,
+      "producer": null,
+      "featured": false,
+      "url": "https://www.sweetaction.ca/events/2027/8/6/variety-night",
+      "ticket_url": null,
+      "image": null,
+      "image_url": null,
+      "sources": [
+        "sweetaction"
+      ],
+      "evidence_url": null
+    },
+    {
+      "date": "2027-09-03",
+      "start_time": "19:00",
+      "end_time": "23:00",
+      "title": "Variety Night",
+      "venue": {
+        "name": "Sweet Action Theatre",
+        "address": "Artscape Youngplace, 180 Shaw St, Unit 106, Toronto, ON M6J 2W5, Canada"
+      },
+      "presenter": null,
+      "producer": null,
+      "featured": false,
+      "url": "https://www.sweetaction.ca/events/2027/9/3/variety-night",
+      "ticket_url": null,
+      "image": null,
+      "image_url": null,
+      "sources": [
+        "sweetaction"
+      ],
+      "evidence_url": null
+    },
+    {
+      "date": "2027-10-01",
+      "start_time": "19:00",
+      "end_time": "23:00",
+      "title": "Variety Night",
+      "venue": {
+        "name": "Sweet Action Theatre",
+        "address": "Artscape Youngplace, 180 Shaw St, Unit 106, Toronto, ON M6J 2W5, Canada"
+      },
+      "presenter": null,
+      "producer": null,
+      "featured": false,
+      "url": "https://www.sweetaction.ca/events/2027/10/1/variety-night",
+      "ticket_url": null,
+      "image": null,
+      "image_url": null,
+      "sources": [
+        "sweetaction"
+      ],
+      "evidence_url": null
+    },
+    {
+      "date": "2027-11-05",
+      "start_time": "19:00",
+      "end_time": "23:00",
+      "title": "Variety Night",
+      "venue": {
+        "name": "Sweet Action Theatre",
+        "address": "Artscape Youngplace, 180 Shaw St, Unit 106, Toronto, ON M6J 2W5, Canada"
+      },
+      "presenter": null,
+      "producer": null,
+      "featured": false,
+      "url": "https://www.sweetaction.ca/events/2027/11/5/variety-night",
+      "ticket_url": null,
+      "image": null,
+      "image_url": null,
+      "sources": [
+        "sweetaction"
+      ],
+      "evidence_url": null
+    },
+    {
+      "date": "2027-12-03",
+      "start_time": "19:00",
+      "end_time": "23:00",
+      "title": "Variety Night",
+      "venue": {
+        "name": "Sweet Action Theatre",
+        "address": "Artscape Youngplace, 180 Shaw St, Unit 106, Toronto, ON M6J 2W5, Canada"
+      },
+      "presenter": null,
+      "producer": null,
+      "featured": false,
+      "url": "https://www.sweetaction.ca/events/2027/12/3/variety-night",
+      "ticket_url": null,
+      "image": null,
+      "image_url": null,
+      "sources": [
+        "sweetaction"
+      ],
+      "evidence_url": null
+    }
+  ]
+}

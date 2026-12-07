@@ -18,7 +18,8 @@ class Context:
 
 
 Adapter = Callable[[Source, Context], tuple[list[Show], dict]]
-"""Returns (rows, meta). meta is saved in the snapshot for debugging (counts, token usage, notes)."""
+"""Returns (rows, meta). meta is for debugging (counts, token usage, notes): `-v` prints it, and
+its `warnings` list is always printed."""
 
 
 def get(name: str) -> Adapter:
