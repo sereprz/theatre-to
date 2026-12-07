@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-07T01:27:23Z",
+  "generated_at": "2026-12-07T01:42:54Z",
   "count": 172,
   "shows": [
     {
       "date": "2026-12-08",
       "start_time": "17:00",
-      "end_time": null,
+      "end_time": "18:15",
       "title": "A Raccoon Solstice",
       "venue": {
         "name": "West Toronto Railpath",
@@ -26,7 +26,7 @@
     {
       "date": "2026-12-09",
       "start_time": "17:00",
-      "end_time": null,
+      "end_time": "18:15",
       "title": "A Raccoon Solstice",
       "venue": {
         "name": "West Toronto Railpath",
@@ -68,7 +68,7 @@
     {
       "date": "2026-12-10",
       "start_time": "17:00",
-      "end_time": null,
+      "end_time": "18:15",
       "title": "A Raccoon Solstice",
       "venue": {
         "name": "West Toronto Railpath",
@@ -110,7 +110,7 @@
     {
       "date": "2026-12-11",
       "start_time": "17:00",
-      "end_time": null,
+      "end_time": "18:15",
       "title": "A Raccoon Solstice",
       "venue": {
         "name": "West Toronto Railpath",
@@ -194,7 +194,7 @@
     {
       "date": "2026-12-12",
       "start_time": "17:00",
-      "end_time": null,
+      "end_time": "18:15",
       "title": "A Raccoon Solstice",
       "venue": {
         "name": "West Toronto Railpath",
@@ -299,7 +299,7 @@
     {
       "date": "2026-12-13",
       "start_time": "17:00",
-      "end_time": null,
+      "end_time": "18:15",
       "title": "A Raccoon Solstice",
       "venue": {
         "name": "West Toronto Railpath",
@@ -341,7 +341,7 @@
     {
       "date": "2026-12-15",
       "start_time": "17:00",
-      "end_time": null,
+      "end_time": "18:15",
       "title": "A Raccoon Solstice",
       "venue": {
         "name": "West Toronto Railpath",
@@ -383,7 +383,7 @@
     {
       "date": "2026-12-16",
       "start_time": "17:00",
-      "end_time": null,
+      "end_time": "18:15",
       "title": "A Raccoon Solstice",
       "venue": {
         "name": "West Toronto Railpath",
@@ -447,7 +447,7 @@
     {
       "date": "2026-12-17",
       "start_time": "17:00",
-      "end_time": null,
+      "end_time": "18:15",
       "title": "A Raccoon Solstice",
       "venue": {
         "name": "West Toronto Railpath",
@@ -532,7 +532,7 @@
     {
       "date": "2026-12-18",
       "start_time": "17:00",
-      "end_time": null,
+      "end_time": "18:15",
       "title": "A Raccoon Solstice",
       "venue": {
         "name": "West Toronto Railpath",
@@ -617,7 +617,7 @@
     {
       "date": "2026-12-19",
       "start_time": "17:00",
-      "end_time": null,
+      "end_time": "18:15",
       "title": "A Raccoon Solstice",
       "venue": {
         "name": "West Toronto Railpath",
@@ -766,7 +766,7 @@
     {
       "date": "2026-12-20",
       "start_time": "17:00",
-      "end_time": null,
+      "end_time": "18:15",
       "title": "A Raccoon Solstice",
       "venue": {
         "name": "West Toronto Railpath",

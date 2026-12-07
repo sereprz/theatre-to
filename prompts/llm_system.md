@@ -14,7 +14,10 @@ Rules:
   a postal code no page states, a presenter that is not credited.
 - Times are local, 24-hour HH:MM. Dates are YYYY-MM-DD.
 - presenter is the organization programming the run (often the box office owner); producer is the
-  company that makes the work. Fill each only when a page credits it.
+  company or companies that make the work. Fill each only when a page credits it.
+- When a page credits more than one producer (a co-production, "in association with", "with"),
+  name every one, in the page's order, joined with " and ": "Theatre Direct and Common Boots
+  Theatre", never just the first or the source's own company.
 - featured is true when the source's homepage promotes the run.
 - If nothing is upcoming, return an empty shows list and say so in notes. Do not pad the list.
 - In notes, say which pages were stale or contradictory and where each run was verified.

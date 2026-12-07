@@ -6,10 +6,10 @@
 timezone: America/Toronto
 
 llm:
-  model: claude-opus-5-5
-  effort: high
+  model: claude-sonnet-5-5
+  effort: medium                       # Sonnet 5.5's recommended start for multistep tool use
   max_searches: 5
-  max_fetches: 15
+  max_fetches: 8                       # each fetched page becomes input tokens
 
 sources:
   - id: sweetaction

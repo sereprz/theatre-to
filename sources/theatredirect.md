@@ -22,5 +22,8 @@ What to leave out:
 Venue: use where the audience goes. "A Raccoon Solstice" is outdoors along the West Toronto
 Railpath: venue "West Toronto Railpath", address "Starts at Dupont St and Osler St, Toronto".
 
-Set producer to "Theatre Direct" for its own productions. Set presenter to "Theatre Direct" unless
-a page credits another presenter.
+Producer: copy the show page's "Produced by" line, which names every co-producer. For example "A
+Raccoon Solstice" says "Produced by Theatre Direct and Common Boots Theatre", so producer is
+"Theatre Direct and Common Boots Theatre", not "Theatre Direct" alone. Use "Theatre Direct" only
+when the page credits no other company. Set presenter to "Theatre Direct" unless a page credits
+another presenter.

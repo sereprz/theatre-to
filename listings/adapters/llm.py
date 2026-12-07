@@ -87,11 +87,13 @@ def fetch(source: Source, ctx: Context) -> tuple[list[Show], dict]:
     llm = ctx.config.llm
     client = anthropic.Anthropic()
     messages = [{"role": "user", "content": _user_message(source, ctx)}]
-    usage = {"input_tokens": 0, "output_tokens": 0, "cache_read_input_tokens": 0, "cache_creation_input_tokens": 0}
+    usage = {"input_tokens": 0, "output_tokens": 0, "cache_read_input_tokens": 0, "cache_creation_input_tokens": 0,
+             "web_search_requests": 0, "web_fetch_requests": 0}
+    token_keys = [k for k in usage if k.endswith("_tokens")]
 
     for _ in range(MAX_CONTINUATIONS + 1):
         response = client.beta.messages.parse(
-            model=llm.get("model", "claude-opus-5-5"),
+            model=llm.get("model", "claude-sonnet-5-5"),
             max_tokens=16000,
             betas=["server-side-fallback-2026-07-01"],
             fallbacks="default",  # on a safety decline, the API re-runs the request on a fallback model
@@ -102,8 +104,11 @@ def fetch(source: Source, ctx: Context) -> tuple[list[Show], dict]:
             messages=messages,
             timeout=900,
         )
-        for k in usage:
+        for k in token_keys:
             usage[k] += getattr(response.usage, k, None) or 0
+        server = getattr(response.usage, "server_tool_use", None)
+        for k in ("web_search_requests", "web_fetch_requests"):
+            usage[k] += getattr(server, k, None) or 0
         if response.stop_reason != "pause_turn":
             break
         # The server-side tool loop hit its iteration limit; send the turn back and it resumes.
