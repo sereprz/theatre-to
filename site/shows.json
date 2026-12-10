@@ -1,74 +1,11 @@
 {
-  "generated_at": "2026-12-07T01:42:54Z",
-  "count": 172,
+  "generated_at": "2026-12-10T15:24:42Z",
+  "count": 171,
   "shows": [
-    {
-      "date": "2026-12-08",
-      "start_time": "17:00",
-      "end_time": "18:15",
-      "title": "A Raccoon Solstice",
-      "venue": {
-        "name": "West Toronto Railpath",
-        "address": "Starts at Dupont St and Osler St, Toronto"
-      },
-      "presenter": "Theatre Direct",
-      "producer": "Theatre Direct and Common Boots Theatre",
-      "featured": true,
-      "url": "https://theatredirect.ca/season/raccoon-solstice/",
-      "ticket_url": "https://theatredirect.ca/season/raccoon-solstice/#tickets",
-      "image": "images/132d73a167445e94.jpg",
-      "image_url": "https://theatredirect.ca/wp-content/uploads/A-Raccoon-Solstice-Landscape-1920-x-1080_Key-Art-with-Title.jpg",
-      "sources": [
-        "theatredirect"
-      ],
-      "evidence_url": "https://theatredirect.ca/season/raccoon-solstice/#tickets"
-    },
-    {
-      "date": "2026-12-09",
-      "start_time": "17:00",
-      "end_time": "18:15",
-      "title": "A Raccoon Solstice",
-      "venue": {
-        "name": "West Toronto Railpath",
-        "address": "Starts at Dupont St and Osler St, Toronto"
-      },
-      "presenter": "Theatre Direct",
-      "producer": "Theatre Direct and Common Boots Theatre",
-      "featured": true,
-      "url": "https://theatredirect.ca/season/raccoon-solstice/",
-      "ticket_url": "https://theatredirect.ca/season/raccoon-solstice/#tickets",
-      "image": "images/132d73a167445e94.jpg",
-      "image_url": "https://theatredirect.ca/wp-content/uploads/A-Raccoon-Solstice-Landscape-1920-x-1080_Key-Art-with-Title.jpg",
-      "sources": [
-        "theatredirect"
-      ],
-      "evidence_url": "https://theatredirect.ca/season/raccoon-solstice/#tickets"
-    },
-    {
-      "date": "2026-12-09",
-      "start_time": "19:00",
-      "end_time": "20:15",
-      "title": "Bad Dog Academy Showcase",
-      "venue": {
-        "name": "Sweet Action Theatre",
-        "address": "Artscape Youngplace, 180 Shaw St, Unit 106, Toronto, ON M6J 2W5, Canada"
-      },
-      "presenter": null,
-      "producer": null,
-      "featured": false,
-      "url": "https://www.sweetaction.ca/events/2026/12/9/bad-dog-academy-showcase",
-      "ticket_url": null,
-      "image": null,
-      "image_url": null,
-      "sources": [
-        "sweetaction"
-      ],
-      "evidence_url": null
-    },
     {
       "date": "2026-12-10",
       "start_time": "17:00",
-      "end_time": "18:15",
+      "end_time": null,
       "title": "A Raccoon Solstice",
       "venue": {
         "name": "West Toronto Railpath",
@@ -109,8 +46,29 @@
     },
     {
       "date": "2026-12-11",
+      "start_time": "11:00",
+      "end_time": "14:00",
+      "title": "Chris M",
+      "venue": {
+        "name": "Sweet Action Theatre",
+        "address": "Artscape Youngplace, 180 Shaw St, Unit 106, Toronto, ON M6J 2W5, Canada"
+      },
+      "presenter": null,
+      "producer": null,
+      "featured": false,
+      "url": "https://www.sweetaction.ca/events/2026/12/11/chris-m",
+      "ticket_url": null,
+      "image": null,
+      "image_url": null,
+      "sources": [
+        "sweetaction"
+      ],
+      "evidence_url": null
+    },
+    {
+      "date": "2026-12-11",
       "start_time": "17:00",
-      "end_time": "18:15",
+      "end_time": null,
       "title": "A Raccoon Solstice",
       "venue": {
         "name": "West Toronto Railpath",
@@ -172,29 +130,8 @@
     },
     {
       "date": "2026-12-12",
-      "start_time": "15:00",
-      "end_time": "17:00",
-      "title": "BDB Comedy",
-      "venue": {
-        "name": "Sweet Action Theatre",
-        "address": "Artscape Youngplace, 180 Shaw St, Unit 106, Toronto, ON M6J 2W5, Canada"
-      },
-      "presenter": null,
-      "producer": null,
-      "featured": false,
-      "url": "https://www.sweetaction.ca/events/2026/12/12/bdb-comedy",
-      "ticket_url": null,
-      "image": null,
-      "image_url": null,
-      "sources": [
-        "sweetaction"
-      ],
-      "evidence_url": null
-    },
-    {
-      "date": "2026-12-12",
       "start_time": "17:00",
-      "end_time": "18:15",
+      "end_time": null,
       "title": "A Raccoon Solstice",
       "venue": {
         "name": "West Toronto Railpath",
@@ -299,7 +236,7 @@
     {
       "date": "2026-12-13",
       "start_time": "17:00",
-      "end_time": "18:15",
+      "end_time": null,
       "title": "A Raccoon Solstice",
       "venue": {
         "name": "West Toronto Railpath",
@@ -339,9 +276,30 @@
       "evidence_url": null
     },
     {
+      "date": "2026-12-14",
+      "start_time": "15:00",
+      "end_time": "17:00",
+      "title": "Chris M",
+      "venue": {
+        "name": "Sweet Action Theatre",
+        "address": "Artscape Youngplace, 180 Shaw St, Unit 106, Toronto, ON M6J 2W5, Canada"
+      },
+      "presenter": null,
+      "producer": null,
+      "featured": false,
+      "url": "https://www.sweetaction.ca/events/2026/12/14/chris-m",
+      "ticket_url": null,
+      "image": null,
+      "image_url": null,
+      "sources": [
+        "sweetaction"
+      ],
+      "evidence_url": null
+    },
+    {
       "date": "2026-12-15",
       "start_time": "17:00",
-      "end_time": "18:15",
+      "end_time": null,
       "title": "A Raccoon Solstice",
       "venue": {
         "name": "West Toronto Railpath",
@@ -383,7 +341,7 @@
     {
       "date": "2026-12-16",
       "start_time": "17:00",
-      "end_time": "18:15",
+      "end_time": null,
       "title": "A Raccoon Solstice",
       "venue": {
         "name": "West Toronto Railpath",
@@ -425,7 +383,7 @@
     {
       "date": "2026-12-16",
       "start_time": "20:00",
-      "end_time": "21:20",
+      "end_time": null,
       "title": "Sex Dalmatian’s Hot Holiday Spectacular",
       "venue": {
         "name": "Winchester Street Theatre",
@@ -442,12 +400,12 @@
         "citadel",
         "rockbottom"
       ],
-      "evidence_url": "https://citadelcie.tickit.ca/events/35323"
+      "evidence_url": "https://www.citadelcie.com/event/sex-dalmatians-hot-holiday-spectacular-2/"
     },
     {
       "date": "2026-12-17",
       "start_time": "17:00",
-      "end_time": "18:15",
+      "end_time": null,
       "title": "A Raccoon Solstice",
       "venue": {
         "name": "West Toronto Railpath",
@@ -510,7 +468,7 @@
     {
       "date": "2026-12-17",
       "start_time": "20:00",
-      "end_time": "21:20",
+      "end_time": null,
       "title": "Sex Dalmatian’s Hot Holiday Spectacular",
       "venue": {
         "name": "Winchester Street Theatre",
@@ -527,12 +485,12 @@
         "citadel",
         "rockbottom"
       ],
-      "evidence_url": "https://citadelcie.tickit.ca/events/35323"
+      "evidence_url": "https://www.citadelcie.com/event/sex-dalmatians-hot-holiday-spectacular-2/"
     },
     {
       "date": "2026-12-18",
       "start_time": "17:00",
-      "end_time": "18:15",
+      "end_time": null,
       "title": "A Raccoon Solstice",
       "venue": {
         "name": "West Toronto Railpath",
@@ -595,7 +553,7 @@
     {
       "date": "2026-12-18",
       "start_time": "20:00",
-      "end_time": "21:20",
+      "end_time": null,
       "title": "Sex Dalmatian’s Hot Holiday Spectacular",
       "venue": {
         "name": "Winchester Street Theatre",
@@ -612,12 +570,12 @@
         "citadel",
         "rockbottom"
       ],
-      "evidence_url": "https://citadelcie.tickit.ca/events/35323"
+      "evidence_url": "https://www.citadelcie.com/event/sex-dalmatians-hot-holiday-spectacular-2/"
     },
     {
       "date": "2026-12-19",
       "start_time": "17:00",
-      "end_time": "18:15",
+      "end_time": null,
       "title": "A Raccoon Solstice",
       "venue": {
         "name": "West Toronto Railpath",
@@ -680,7 +638,7 @@
     {
       "date": "2026-12-19",
       "start_time": "20:00",
-      "end_time": "21:20",
+      "end_time": null,
       "title": "Sex Dalmatian’s Hot Holiday Spectacular",
       "venue": {
         "name": "Winchester Street Theatre",
@@ -697,7 +655,7 @@
         "citadel",
         "rockbottom"
       ],
-      "evidence_url": "https://citadelcie.tickit.ca/events/35323"
+      "evidence_url": "https://www.citadelcie.com/event/sex-dalmatians-hot-holiday-spectacular-2/"
     },
     {
       "date": "2026-12-19",
@@ -744,7 +702,7 @@
     {
       "date": "2026-12-20",
       "start_time": "15:00",
-      "end_time": "16:20",
+      "end_time": null,
       "title": "Sex Dalmatian’s Hot Holiday Spectacular",
       "venue": {
         "name": "Winchester Street Theatre",
@@ -761,12 +719,12 @@
         "citadel",
         "rockbottom"
       ],
-      "evidence_url": "https://citadelcie.tickit.ca/events/35323"
+      "evidence_url": "https://www.citadelcie.com/event/sex-dalmatians-hot-holiday-spectacular-2/"
     },
     {
       "date": "2026-12-20",
       "start_time": "17:00",
-      "end_time": "18:15",
+      "end_time": null,
       "title": "A Raccoon Solstice",
       "venue": {
         "name": "West Toronto Railpath",
@@ -818,6 +776,27 @@
       "producer": null,
       "featured": false,
       "url": "https://www.sweetaction.ca/events/2027/1/1/open-stage",
+      "ticket_url": null,
+      "image": null,
+      "image_url": null,
+      "sources": [
+        "sweetaction"
+      ],
+      "evidence_url": null
+    },
+    {
+      "date": "2027-01-08",
+      "start_time": "19:00",
+      "end_time": "21:00",
+      "title": "All By Myself",
+      "venue": {
+        "name": "Sweet Action Theatre",
+        "address": "Artscape Youngplace, 180 Shaw St, Unit 106, Toronto, ON M6J 2W5, Canada"
+      },
+      "presenter": null,
+      "producer": null,
+      "featured": false,
+      "url": "https://www.sweetaction.ca/events/2027/1/8/all-by-myself",
       "ticket_url": null,
       "image": null,
       "image_url": null,
