@@ -1,71 +1,8 @@
 {
-  "generated_at": "2026-12-11T03:03:59Z",
-  "count": 171,
+  "generated_at": "2026-12-12T03:04:20Z",
+  "count": 169,
   "shows": [
     {
-      "date": "2026-12-10",
-      "start_time": "17:00",
-      "end_time": null,
-      "title": "A Raccoon Solstice",
-      "venue": {
-        "name": "West Toronto Railpath",
-        "address": "Starts at Dupont St and Osler St, Toronto"
-      },
-      "presenter": "Theatre Direct",
-      "producer": "Theatre Direct and Common Boots Theatre",
-      "featured": true,
-      "url": "https://theatredirect.ca/season/raccoon-solstice/",
-      "ticket_url": "https://theatredirect.ca/season/raccoon-solstice/#tickets",
-      "image": "images/132d73a167445e94.jpg",
-      "image_url": "https://theatredirect.ca/wp-content/uploads/A-Raccoon-Solstice-Landscape-1920-x-1080_Key-Art-with-Title.jpg",
-      "sources": [
-        "theatredirect"
-      ],
-      "evidence_url": "https://theatredirect.ca/season/raccoon-solstice/#tickets"
-    },
-    {
-      "date": "2026-12-10",
-      "start_time": "19:30",
-      "end_time": "21:00",
-      "title": "Holiday: An Improvised Musical",
-      "venue": {
-        "name": "Factory Theatre",
-        "address": "125 Bathurst St, Toronto, ON M5V 2R2, Canada"
-      },
-      "presenter": null,
-      "producer": null,
-      "featured": false,
-      "url": "https://www.factorytheatre.ca/event/holiday-an-improvised-musical/2026-12-10/",
-      "ticket_url": null,
-      "image": "images/f0f970986f4085a6.png",
-      "image_url": "https://www.factorytheatre.ca/wp-content/uploads/2026/11/holiday-banner-final-2048x768-1-1200x450.png",
-      "sources": [
-        "factory"
-      ],
-      "evidence_url": null
-    },
-    {
-      "date": "2026-12-11",
-      "start_time": "11:00",
-      "end_time": "14:00",
-      "title": "Chris M",
-      "venue": {
-        "name": "Sweet Action Theatre",
-        "address": "Artscape Youngplace, 180 Shaw St, Unit 106, Toronto, ON M6J 2W5, Canada"
-      },
-      "presenter": null,
-      "producer": null,
-      "featured": false,
-      "url": "https://www.sweetaction.ca/events/2026/12/11/chris-m",
-      "ticket_url": null,
-      "image": null,
-      "image_url": null,
-      "sources": [
-        "sweetaction"
-      ],
-      "evidence_url": null
-    },
-    {
       "date": "2026-12-11",
       "start_time": "17:00",
       "end_time": null,
@@ -79,33 +16,12 @@
       "featured": true,
       "url": "https://theatredirect.ca/season/raccoon-solstice/",
       "ticket_url": "https://theatredirect.ca/season/raccoon-solstice/#tickets",
-      "image": "images/132d73a167445e94.jpg",
-      "image_url": "https://theatredirect.ca/wp-content/uploads/A-Raccoon-Solstice-Landscape-1920-x-1080_Key-Art-with-Title.jpg",
-      "sources": [
-        "theatredirect"
-      ],
-      "evidence_url": "https://theatredirect.ca/season/raccoon-solstice/#tickets"
-    },
-    {
-      "date": "2026-12-11",
-      "start_time": "18:45",
-      "end_time": "22:00",
-      "title": "Meisner Class Showcase",
-      "venue": {
-        "name": "Sweet Action Theatre",
-        "address": "Artscape Youngplace, 180 Shaw St, Unit 106, Toronto, ON M6J 2W5, Canada"
-      },
-      "presenter": null,
-      "producer": null,
-      "featured": false,
-      "url": "https://www.sweetaction.ca/events/2026/12/11/meisner-class-showcase",
-      "ticket_url": null,
       "image": null,
       "image_url": null,
       "sources": [
-        "sweetaction"
+        "theatredirect"
       ],
-      "evidence_url": null
+      "evidence_url": "https://theatredirect.ca/"
     },
     {
       "date": "2026-12-11",
@@ -142,12 +58,12 @@
       "featured": true,
       "url": "https://theatredirect.ca/season/raccoon-solstice/",
       "ticket_url": "https://theatredirect.ca/season/raccoon-solstice/#tickets",
-      "image": "images/132d73a167445e94.jpg",
-      "image_url": "https://theatredirect.ca/wp-content/uploads/A-Raccoon-Solstice-Landscape-1920-x-1080_Key-Art-with-Title.jpg",
+      "image": null,
+      "image_url": null,
       "sources": [
         "theatredirect"
       ],
-      "evidence_url": "https://theatredirect.ca/season/raccoon-solstice/#tickets"
+      "evidence_url": "https://theatredirect.ca/"
     },
     {
       "date": "2026-12-12",
@@ -247,12 +163,12 @@
       "featured": true,
       "url": "https://theatredirect.ca/season/raccoon-solstice/",
       "ticket_url": "https://theatredirect.ca/season/raccoon-solstice/#tickets",
-      "image": "images/132d73a167445e94.jpg",
-      "image_url": "https://theatredirect.ca/wp-content/uploads/A-Raccoon-Solstice-Landscape-1920-x-1080_Key-Art-with-Title.jpg",
+      "image": null,
+      "image_url": null,
       "sources": [
         "theatredirect"
       ],
-      "evidence_url": "https://theatredirect.ca/season/raccoon-solstice/#tickets"
+      "evidence_url": "https://theatredirect.ca/"
     },
     {
       "date": "2026-12-13",
@@ -310,12 +226,12 @@
       "featured": true,
       "url": "https://theatredirect.ca/season/raccoon-solstice/",
       "ticket_url": "https://theatredirect.ca/season/raccoon-solstice/#tickets",
-      "image": "images/132d73a167445e94.jpg",
-      "image_url": "https://theatredirect.ca/wp-content/uploads/A-Raccoon-Solstice-Landscape-1920-x-1080_Key-Art-with-Title.jpg",
+      "image": null,
+      "image_url": null,
       "sources": [
         "theatredirect"
       ],
-      "evidence_url": "https://theatredirect.ca/season/raccoon-solstice/#tickets"
+      "evidence_url": "https://theatredirect.ca/"
     },
     {
       "date": "2026-12-15",
@@ -352,12 +268,12 @@
       "featured": true,
       "url": "https://theatredirect.ca/season/raccoon-solstice/",
       "ticket_url": "https://theatredirect.ca/season/raccoon-solstice/#tickets",
-      "image": "images/132d73a167445e94.jpg",
-      "image_url": "https://theatredirect.ca/wp-content/uploads/A-Raccoon-Solstice-Landscape-1920-x-1080_Key-Art-with-Title.jpg",
+      "image": null,
+      "image_url": null,
       "sources": [
         "theatredirect"
       ],
-      "evidence_url": "https://theatredirect.ca/season/raccoon-solstice/#tickets"
+      "evidence_url": "https://theatredirect.ca/"
     },
     {
       "date": "2026-12-16",
@@ -416,12 +332,12 @@
       "featured": true,
       "url": "https://theatredirect.ca/season/raccoon-solstice/",
       "ticket_url": "https://theatredirect.ca/season/raccoon-solstice/#tickets",
-      "image": "images/132d73a167445e94.jpg",
-      "image_url": "https://theatredirect.ca/wp-content/uploads/A-Raccoon-Solstice-Landscape-1920-x-1080_Key-Art-with-Title.jpg",
+      "image": null,
+      "image_url": null,
       "sources": [
         "theatredirect"
       ],
-      "evidence_url": "https://theatredirect.ca/season/raccoon-solstice/#tickets"
+      "evidence_url": "https://theatredirect.ca/"
     },
     {
       "date": "2026-12-17",
@@ -501,12 +417,12 @@
       "featured": true,
       "url": "https://theatredirect.ca/season/raccoon-solstice/",
       "ticket_url": "https://theatredirect.ca/season/raccoon-solstice/#tickets",
-      "image": "images/132d73a167445e94.jpg",
-      "image_url": "https://theatredirect.ca/wp-content/uploads/A-Raccoon-Solstice-Landscape-1920-x-1080_Key-Art-with-Title.jpg",
+      "image": null,
+      "image_url": null,
       "sources": [
         "theatredirect"
       ],
-      "evidence_url": "https://theatredirect.ca/season/raccoon-solstice/#tickets"
+      "evidence_url": "https://theatredirect.ca/"
     },
     {
       "date": "2026-12-18",
@@ -586,12 +502,12 @@
       "featured": true,
       "url": "https://theatredirect.ca/season/raccoon-solstice/",
       "ticket_url": "https://theatredirect.ca/season/raccoon-solstice/#tickets",
-      "image": "images/132d73a167445e94.jpg",
-      "image_url": "https://theatredirect.ca/wp-content/uploads/A-Raccoon-Solstice-Landscape-1920-x-1080_Key-Art-with-Title.jpg",
+      "image": null,
+      "image_url": null,
       "sources": [
         "theatredirect"
       ],
-      "evidence_url": "https://theatredirect.ca/season/raccoon-solstice/#tickets"
+      "evidence_url": "https://theatredirect.ca/"
     },
     {
       "date": "2026-12-19",
@@ -735,12 +651,12 @@
       "featured": true,
       "url": "https://theatredirect.ca/season/raccoon-solstice/",
       "ticket_url": "https://theatredirect.ca/season/raccoon-solstice/#tickets",
-      "image": "images/132d73a167445e94.jpg",
-      "image_url": "https://theatredirect.ca/wp-content/uploads/A-Raccoon-Solstice-Landscape-1920-x-1080_Key-Art-with-Title.jpg",
+      "image": null,
+      "image_url": null,
       "sources": [
         "theatredirect"
       ],
-      "evidence_url": "https://theatredirect.ca/season/raccoon-solstice/#tickets"
+      "evidence_url": "https://theatredirect.ca/"
     },
     {
       "date": "2026-12-27",
@@ -797,6 +713,27 @@
       "producer": null,
       "featured": false,
       "url": "https://www.sweetaction.ca/events/2027/1/8/all-by-myself",
+      "ticket_url": null,
+      "image": null,
+      "image_url": null,
+      "sources": [
+        "sweetaction"
+      ],
+      "evidence_url": null
+    },
+    {
+      "date": "2027-01-23",
+      "start_time": "19:30",
+      "end_time": "20:30",
+      "title": "Prophecy",
+      "venue": {
+        "name": "Sweet Action Theatre",
+        "address": "Artscape Youngplace, 180 Shaw St, Unit 106, Toronto, ON M6J 2W5, Canada"
+      },
+      "presenter": null,
+      "producer": null,
+      "featured": false,
+      "url": "https://www.sweetaction.ca/events/2027/1/23/prophecy",
       "ticket_url": null,
       "image": null,
       "image_url": null,
@@ -886,6 +823,27 @@
       "image_url": "https://www.citadelcie.com/wp-content/uploads/2026/05/DSC_7558-1-scaled.jpg",
       "sources": [
         "citadel"
+      ],
+      "evidence_url": null
+    },
+    {
+      "date": "2027-01-31",
+      "start_time": "20:00",
+      "end_time": "21:00",
+      "title": "Chase Class Showcase",
+      "venue": {
+        "name": "Sweet Action Theatre",
+        "address": "Artscape Youngplace, 180 Shaw St, Unit 106, Toronto, ON M6J 2W5, Canada"
+      },
+      "presenter": null,
+      "producer": null,
+      "featured": false,
+      "url": "https://www.sweetaction.ca/events/2027/1/31/chase-class-showcase",
+      "ticket_url": null,
+      "image": null,
+      "image_url": null,
+      "sources": [
+        "sweetaction"
       ],
       "evidence_url": null
     },
