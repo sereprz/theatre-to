@@ -1,70 +1,7 @@
 {
-  "generated_at": "2026-12-13T01:50:54Z",
-  "count": 167,
+  "generated_at": "2026-12-14T01:36:22Z",
+  "count": 164,
   "shows": [
-    {
-      "date": "2026-12-12",
-      "start_time": "18:00",
-      "end_time": "23:00",
-      "title": "Bad Dog Academy Grad",
-      "venue": {
-        "name": "Sweet Action Theatre",
-        "address": "Artscape Youngplace, 180 Shaw St, Unit 106, Toronto, ON M6J 2W5, Canada"
-      },
-      "presenter": null,
-      "producer": null,
-      "featured": false,
-      "url": "https://www.sweetaction.ca/events/2026/12/12/bad-dog-academy-grad",
-      "ticket_url": null,
-      "image": null,
-      "image_url": null,
-      "sources": [
-        "sweetaction"
-      ],
-      "evidence_url": null
-    },
-    {
-      "date": "2026-12-12",
-      "start_time": "19:30",
-      "end_time": "21:00",
-      "title": "Holiday: An Improvised Musical",
-      "venue": {
-        "name": "Factory Theatre",
-        "address": "125 Bathurst St, Toronto, ON M5V 2R2, Canada"
-      },
-      "presenter": null,
-      "producer": null,
-      "featured": false,
-      "url": "https://www.factorytheatre.ca/event/holiday-an-improvised-musical/2026-12-12/",
-      "ticket_url": null,
-      "image": "images/f0f970986f4085a6.png",
-      "image_url": "https://www.factorytheatre.ca/wp-content/uploads/2026/11/holiday-banner-final-2048x768-1-1200x450.png",
-      "sources": [
-        "factory"
-      ],
-      "evidence_url": null
-    },
-    {
-      "date": "2026-12-12",
-      "start_time": "21:00",
-      "end_time": null,
-      "title": "Larry’s Christmas Cabaret 2026",
-      "venue": {
-        "name": "The Citadel: Ross Centre for Dance",
-        "address": "304 Parliament Street"
-      },
-      "presenter": "Citadel + Compagnie",
-      "producer": null,
-      "featured": false,
-      "url": "https://www.citadelcie.com/event/larrys-christmas-cabaret-2026/",
-      "ticket_url": "https://citadelcie.tickit.ca/events/35322",
-      "image": "images/b04ac33e92ba4640.jpg",
-      "image_url": "https://www.citadelcie.com/wp-content/uploads/2026/05/Larryschristmas.2023.KendraEpik.5-scaled.jpg",
-      "sources": [
-        "citadel"
-      ],
-      "evidence_url": null
-    },
     {
       "date": "2026-12-13",
       "start_time": "14:00",
@@ -100,12 +37,12 @@
       "featured": true,
       "url": "https://theatredirect.ca/season/raccoon-solstice/",
       "ticket_url": "https://theatredirect.ca/season/raccoon-solstice/#tickets",
-      "image": "images/132d73a167445e94.jpg",
-      "image_url": "https://theatredirect.ca/wp-content/uploads/A-Raccoon-Solstice-Landscape-1920-x-1080_Key-Art-with-Title.jpg",
+      "image": null,
+      "image_url": null,
       "sources": [
         "theatredirect"
       ],
-      "evidence_url": "https://theatredirect.ca/season/raccoon-solstice/#tickets"
+      "evidence_url": "https://theatredirect.ca/season/raccoon-solstice/"
     },
     {
       "date": "2026-12-13",
@@ -163,12 +100,12 @@
       "featured": true,
       "url": "https://theatredirect.ca/season/raccoon-solstice/",
       "ticket_url": "https://theatredirect.ca/season/raccoon-solstice/#tickets",
-      "image": "images/132d73a167445e94.jpg",
-      "image_url": "https://theatredirect.ca/wp-content/uploads/A-Raccoon-Solstice-Landscape-1920-x-1080_Key-Art-with-Title.jpg",
+      "image": null,
+      "image_url": null,
       "sources": [
         "theatredirect"
       ],
-      "evidence_url": "https://theatredirect.ca/season/raccoon-solstice/#tickets"
+      "evidence_url": "https://theatredirect.ca/season/raccoon-solstice/"
     },
     {
       "date": "2026-12-15",
@@ -205,12 +142,12 @@
       "featured": true,
       "url": "https://theatredirect.ca/season/raccoon-solstice/",
       "ticket_url": "https://theatredirect.ca/season/raccoon-solstice/#tickets",
-      "image": "images/132d73a167445e94.jpg",
-      "image_url": "https://theatredirect.ca/wp-content/uploads/A-Raccoon-Solstice-Landscape-1920-x-1080_Key-Art-with-Title.jpg",
+      "image": null,
+      "image_url": null,
       "sources": [
         "theatredirect"
       ],
-      "evidence_url": "https://theatredirect.ca/season/raccoon-solstice/#tickets"
+      "evidence_url": "https://theatredirect.ca/season/raccoon-solstice/"
     },
     {
       "date": "2026-12-16",
@@ -269,12 +206,12 @@
       "featured": true,
       "url": "https://theatredirect.ca/season/raccoon-solstice/",
       "ticket_url": "https://theatredirect.ca/season/raccoon-solstice/#tickets",
-      "image": "images/132d73a167445e94.jpg",
-      "image_url": "https://theatredirect.ca/wp-content/uploads/A-Raccoon-Solstice-Landscape-1920-x-1080_Key-Art-with-Title.jpg",
+      "image": null,
+      "image_url": null,
       "sources": [
         "theatredirect"
       ],
-      "evidence_url": "https://theatredirect.ca/season/raccoon-solstice/#tickets"
+      "evidence_url": "https://theatredirect.ca/season/raccoon-solstice/"
     },
     {
       "date": "2026-12-17",
@@ -354,12 +291,12 @@
       "featured": true,
       "url": "https://theatredirect.ca/season/raccoon-solstice/",
       "ticket_url": "https://theatredirect.ca/season/raccoon-solstice/#tickets",
-      "image": "images/132d73a167445e94.jpg",
-      "image_url": "https://theatredirect.ca/wp-content/uploads/A-Raccoon-Solstice-Landscape-1920-x-1080_Key-Art-with-Title.jpg",
+      "image": null,
+      "image_url": null,
       "sources": [
         "theatredirect"
       ],
-      "evidence_url": "https://theatredirect.ca/season/raccoon-solstice/#tickets"
+      "evidence_url": "https://theatredirect.ca/season/raccoon-solstice/"
     },
     {
       "date": "2026-12-18",
@@ -439,12 +376,12 @@
       "featured": true,
       "url": "https://theatredirect.ca/season/raccoon-solstice/",
       "ticket_url": "https://theatredirect.ca/season/raccoon-solstice/#tickets",
-      "image": "images/132d73a167445e94.jpg",
-      "image_url": "https://theatredirect.ca/wp-content/uploads/A-Raccoon-Solstice-Landscape-1920-x-1080_Key-Art-with-Title.jpg",
+      "image": null,
+      "image_url": null,
       "sources": [
         "theatredirect"
       ],
-      "evidence_url": "https://theatredirect.ca/season/raccoon-solstice/#tickets"
+      "evidence_url": "https://theatredirect.ca/season/raccoon-solstice/"
     },
     {
       "date": "2026-12-19",
@@ -588,12 +525,12 @@
       "featured": true,
       "url": "https://theatredirect.ca/season/raccoon-solstice/",
       "ticket_url": "https://theatredirect.ca/season/raccoon-solstice/#tickets",
-      "image": "images/132d73a167445e94.jpg",
-      "image_url": "https://theatredirect.ca/wp-content/uploads/A-Raccoon-Solstice-Landscape-1920-x-1080_Key-Art-with-Title.jpg",
+      "image": null,
+      "image_url": null,
       "sources": [
         "theatredirect"
       ],
-      "evidence_url": "https://theatredirect.ca/season/raccoon-solstice/#tickets"
+      "evidence_url": "https://theatredirect.ca/season/raccoon-solstice/"
     },
     {
       "date": "2026-12-27",
