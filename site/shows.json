@@ -1,53 +1,11 @@
 {
-  "generated_at": "2026-12-16T04:41:31Z",
-  "count": 211,
+  "generated_at": "2026-12-16T19:49:02Z",
+  "count": 243,
   "shows": [
-    {
-      "date": "2026-12-15",
-      "start_time": "17:00",
-      "end_time": null,
-      "title": "A Raccoon Solstice",
-      "venue": {
-        "name": "West Toronto Railpath",
-        "address": "Starts at Dupont St and Osler St, Toronto"
-      },
-      "presenter": "Theatre Direct",
-      "producer": "Theatre Direct and Common Boots Theatre",
-      "featured": true,
-      "url": "https://theatredirect.ca/season/raccoon-solstice/",
-      "ticket_url": "https://theatredirect.ca/season/raccoon-solstice/#tickets",
-      "image": "images/132d73a167445e94.jpg",
-      "image_url": "https://theatredirect.ca/wp-content/uploads/A-Raccoon-Solstice-Landscape-1920-x-1080_Key-Art-with-Title.jpg",
-      "sources": [
-        "theatredirect"
-      ],
-      "evidence_url": "https://theatredirect.ca/season/raccoon-solstice/#tickets"
-    },
-    {
-      "date": "2026-12-15",
-      "start_time": "19:30",
-      "end_time": "21:00",
-      "title": "Holiday: An Improvised Musical",
-      "venue": {
-        "name": "Factory Theatre",
-        "address": "125 Bathurst St, Toronto, ON M5V 2R2, Canada"
-      },
-      "presenter": null,
-      "producer": null,
-      "featured": false,
-      "url": "https://www.factorytheatre.ca/event/holiday-an-improvised-musical/2026-12-15/",
-      "ticket_url": null,
-      "image": "images/f0f970986f4085a6.png",
-      "image_url": "https://www.factorytheatre.ca/wp-content/uploads/2026/11/holiday-banner-final-2048x768-1-1200x450.png",
-      "sources": [
-        "factory"
-      ],
-      "evidence_url": null
-    },
     {
       "date": "2026-12-16",
       "start_time": "17:00",
-      "end_time": null,
+      "end_time": "18:15",
       "title": "A Raccoon Solstice",
       "venue": {
         "name": "West Toronto Railpath",
@@ -58,12 +16,12 @@
       "featured": true,
       "url": "https://theatredirect.ca/season/raccoon-solstice/",
       "ticket_url": "https://theatredirect.ca/season/raccoon-solstice/#tickets",
-      "image": "images/132d73a167445e94.jpg",
-      "image_url": "https://theatredirect.ca/wp-content/uploads/A-Raccoon-Solstice-Landscape-1920-x-1080_Key-Art-with-Title.jpg",
+      "image": "images/cad50ebb3354095e.jpg",
+      "image_url": "https://theatredirect.ca/wp-content/uploads/A-Raccoon-Solstice-Square-800x800_Key-Art-with-Title.jpg",
       "sources": [
         "theatredirect"
       ],
-      "evidence_url": "https://theatredirect.ca/season/raccoon-solstice/#tickets"
+      "evidence_url": "https://theatredirect.ca/season/raccoon-solstice/"
     },
     {
       "date": "2026-12-16",
@@ -89,7 +47,7 @@
     {
       "date": "2026-12-16",
       "start_time": "20:00",
-      "end_time": null,
+      "end_time": "21:35",
       "title": "Sex Dalmatian’s Hot Holiday Spectacular",
       "venue": {
         "name": "Winchester Street Theatre",
@@ -111,7 +69,7 @@
     {
       "date": "2026-12-17",
       "start_time": "17:00",
-      "end_time": null,
+      "end_time": "18:15",
       "title": "A Raccoon Solstice",
       "venue": {
         "name": "West Toronto Railpath",
@@ -122,12 +80,12 @@
       "featured": true,
       "url": "https://theatredirect.ca/season/raccoon-solstice/",
       "ticket_url": "https://theatredirect.ca/season/raccoon-solstice/#tickets",
-      "image": "images/132d73a167445e94.jpg",
-      "image_url": "https://theatredirect.ca/wp-content/uploads/A-Raccoon-Solstice-Landscape-1920-x-1080_Key-Art-with-Title.jpg",
+      "image": "images/cad50ebb3354095e.jpg",
+      "image_url": "https://theatredirect.ca/wp-content/uploads/A-Raccoon-Solstice-Square-800x800_Key-Art-with-Title.jpg",
       "sources": [
         "theatredirect"
       ],
-      "evidence_url": "https://theatredirect.ca/season/raccoon-solstice/#tickets"
+      "evidence_url": "https://theatredirect.ca/season/raccoon-solstice/"
     },
     {
       "date": "2026-12-17",
@@ -174,7 +132,7 @@
     {
       "date": "2026-12-17",
       "start_time": "20:00",
-      "end_time": null,
+      "end_time": "21:35",
       "title": "Sex Dalmatian’s Hot Holiday Spectacular",
       "venue": {
         "name": "Winchester Street Theatre",
@@ -196,7 +154,7 @@
     {
       "date": "2026-12-18",
       "start_time": "17:00",
-      "end_time": null,
+      "end_time": "18:15",
       "title": "A Raccoon Solstice",
       "venue": {
         "name": "West Toronto Railpath",
@@ -207,12 +165,12 @@
       "featured": true,
       "url": "https://theatredirect.ca/season/raccoon-solstice/",
       "ticket_url": "https://theatredirect.ca/season/raccoon-solstice/#tickets",
-      "image": "images/132d73a167445e94.jpg",
-      "image_url": "https://theatredirect.ca/wp-content/uploads/A-Raccoon-Solstice-Landscape-1920-x-1080_Key-Art-with-Title.jpg",
+      "image": "images/cad50ebb3354095e.jpg",
+      "image_url": "https://theatredirect.ca/wp-content/uploads/A-Raccoon-Solstice-Square-800x800_Key-Art-with-Title.jpg",
       "sources": [
         "theatredirect"
       ],
-      "evidence_url": "https://theatredirect.ca/season/raccoon-solstice/#tickets"
+      "evidence_url": "https://theatredirect.ca/season/raccoon-solstice/"
     },
     {
       "date": "2026-12-18",
@@ -259,7 +217,7 @@
     {
       "date": "2026-12-18",
       "start_time": "20:00",
-      "end_time": null,
+      "end_time": "21:35",
       "title": "Sex Dalmatian’s Hot Holiday Spectacular",
       "venue": {
         "name": "Winchester Street Theatre",
@@ -281,7 +239,7 @@
     {
       "date": "2026-12-19",
       "start_time": "17:00",
-      "end_time": null,
+      "end_time": "18:15",
       "title": "A Raccoon Solstice",
       "venue": {
         "name": "West Toronto Railpath",
@@ -292,12 +250,12 @@
       "featured": true,
       "url": "https://theatredirect.ca/season/raccoon-solstice/",
       "ticket_url": "https://theatredirect.ca/season/raccoon-solstice/#tickets",
-      "image": "images/132d73a167445e94.jpg",
-      "image_url": "https://theatredirect.ca/wp-content/uploads/A-Raccoon-Solstice-Landscape-1920-x-1080_Key-Art-with-Title.jpg",
+      "image": "images/cad50ebb3354095e.jpg",
+      "image_url": "https://theatredirect.ca/wp-content/uploads/A-Raccoon-Solstice-Square-800x800_Key-Art-with-Title.jpg",
       "sources": [
         "theatredirect"
       ],
-      "evidence_url": "https://theatredirect.ca/season/raccoon-solstice/#tickets"
+      "evidence_url": "https://theatredirect.ca/season/raccoon-solstice/"
     },
     {
       "date": "2026-12-19",
@@ -344,7 +302,7 @@
     {
       "date": "2026-12-19",
       "start_time": "20:00",
-      "end_time": null,
+      "end_time": "21:35",
       "title": "Sex Dalmatian’s Hot Holiday Spectacular",
       "venue": {
         "name": "Winchester Street Theatre",
@@ -408,7 +366,7 @@
     {
       "date": "2026-12-20",
       "start_time": "15:00",
-      "end_time": null,
+      "end_time": "16:35",
       "title": "Sex Dalmatian’s Hot Holiday Spectacular",
       "venue": {
         "name": "Winchester Street Theatre",
@@ -430,7 +388,7 @@
     {
       "date": "2026-12-20",
       "start_time": "17:00",
-      "end_time": null,
+      "end_time": "18:15",
       "title": "A Raccoon Solstice",
       "venue": {
         "name": "West Toronto Railpath",
@@ -441,12 +399,12 @@
       "featured": true,
       "url": "https://theatredirect.ca/season/raccoon-solstice/",
       "ticket_url": "https://theatredirect.ca/season/raccoon-solstice/#tickets",
-      "image": "images/132d73a167445e94.jpg",
-      "image_url": "https://theatredirect.ca/wp-content/uploads/A-Raccoon-Solstice-Landscape-1920-x-1080_Key-Art-with-Title.jpg",
+      "image": null,
+      "image_url": "https://theatredirect.ca/wp-content/uploads/A-Raccoon-Solstice-Section-Key-Art.png",
       "sources": [
         "theatredirect"
       ],
-      "evidence_url": "https://theatredirect.ca/season/raccoon-solstice/#tickets"
+      "evidence_url": "https://theatredirect.ca/season/raccoon-solstice/"
     },
     {
       "date": "2026-12-21",
@@ -596,6 +554,48 @@
       "evidence_url": null
     },
     {
+      "date": "2027-01-16",
+      "start_time": "20:00",
+      "end_time": null,
+      "title": "Madame Minister",
+      "venue": {
+        "name": "The Theatre Centre",
+        "address": "1115 Queen St W, Toronto, ON M6J 1J1, Canada"
+      },
+      "presenter": "Talk Is Free Theatre",
+      "producer": null,
+      "featured": false,
+      "url": "https://theatrecentre.org/event/madame-minister-talk-is-free/",
+      "ticket_url": "https://theatrecentre.vbotickets.com/event/Madame_Minister/216906",
+      "image": "images/7d73eea98a7f0103.jpg",
+      "image_url": "https://theatrecentre.org/wordpress/wp-content/uploads/2026/12/TIFTMadameMinister-photobyDahliaKatz-5340-Michael-Torontow.jpg",
+      "sources": [
+        "theatrecentre"
+      ],
+      "evidence_url": null
+    },
+    {
+      "date": "2027-01-19",
+      "start_time": "20:00",
+      "end_time": null,
+      "title": "Madame Minister",
+      "venue": {
+        "name": "The Theatre Centre",
+        "address": "1115 Queen St W, Toronto, ON M6J 1J1, Canada"
+      },
+      "presenter": "Talk Is Free Theatre",
+      "producer": null,
+      "featured": false,
+      "url": "https://theatrecentre.org/event/madame-minister-talk-is-free/",
+      "ticket_url": "https://theatrecentre.vbotickets.com/event/Madame_Minister/216906",
+      "image": "images/7d73eea98a7f0103.jpg",
+      "image_url": "https://theatrecentre.org/wordpress/wp-content/uploads/2026/12/TIFTMadameMinister-photobyDahliaKatz-5340-Michael-Torontow.jpg",
+      "sources": [
+        "theatrecentre"
+      ],
+      "evidence_url": null
+    },
+    {
       "date": "2027-01-20",
       "start_time": "19:00",
       "end_time": "20:15",
@@ -618,6 +618,27 @@
     },
     {
       "date": "2027-01-20",
+      "start_time": "20:00",
+      "end_time": null,
+      "title": "Madame Minister",
+      "venue": {
+        "name": "The Theatre Centre",
+        "address": "1115 Queen St W, Toronto, ON M6J 1J1, Canada"
+      },
+      "presenter": "Talk Is Free Theatre",
+      "producer": null,
+      "featured": false,
+      "url": "https://theatrecentre.org/event/madame-minister-talk-is-free/",
+      "ticket_url": "https://theatrecentre.vbotickets.com/event/Madame_Minister/216906",
+      "image": "images/7d73eea98a7f0103.jpg",
+      "image_url": "https://theatrecentre.org/wordpress/wp-content/uploads/2026/12/TIFTMadameMinister-photobyDahliaKatz-5340-Michael-Torontow.jpg",
+      "sources": [
+        "theatrecentre"
+      ],
+      "evidence_url": null
+    },
+    {
+      "date": "2027-01-20",
       "start_time": "20:30",
       "end_time": "22:00",
       "title": "Bad Dog Bucket Show",
@@ -634,6 +655,27 @@
       "image_url": null,
       "sources": [
         "sweetaction"
+      ],
+      "evidence_url": null
+    },
+    {
+      "date": "2027-01-21",
+      "start_time": "20:00",
+      "end_time": null,
+      "title": "Madame Minister",
+      "venue": {
+        "name": "The Theatre Centre",
+        "address": "1115 Queen St W, Toronto, ON M6J 1J1, Canada"
+      },
+      "presenter": "Talk Is Free Theatre",
+      "producer": null,
+      "featured": false,
+      "url": "https://theatrecentre.org/event/madame-minister-talk-is-free/",
+      "ticket_url": "https://theatrecentre.vbotickets.com/event/Madame_Minister/216906",
+      "image": "images/7d73eea98a7f0103.jpg",
+      "image_url": "https://theatrecentre.org/wordpress/wp-content/uploads/2026/12/TIFTMadameMinister-photobyDahliaKatz-5340-Michael-Torontow.jpg",
+      "sources": [
+        "theatrecentre"
       ],
       "evidence_url": null
     },
@@ -660,6 +702,27 @@
     },
     {
       "date": "2027-01-23",
+      "start_time": "14:00",
+      "end_time": null,
+      "title": "Madame Minister",
+      "venue": {
+        "name": "The Theatre Centre",
+        "address": "1115 Queen St W, Toronto, ON M6J 1J1, Canada"
+      },
+      "presenter": "Talk Is Free Theatre",
+      "producer": null,
+      "featured": false,
+      "url": "https://theatrecentre.org/event/madame-minister-talk-is-free/",
+      "ticket_url": "https://theatrecentre.vbotickets.com/event/Madame_Minister/216906",
+      "image": "images/7d73eea98a7f0103.jpg",
+      "image_url": "https://theatrecentre.org/wordpress/wp-content/uploads/2026/12/TIFTMadameMinister-photobyDahliaKatz-5340-Michael-Torontow.jpg",
+      "sources": [
+        "theatrecentre"
+      ],
+      "evidence_url": null
+    },
+    {
+      "date": "2027-01-23",
       "start_time": "19:30",
       "end_time": "20:30",
       "title": "Prophecy",
@@ -676,6 +739,48 @@
       "image_url": null,
       "sources": [
         "sweetaction"
+      ],
+      "evidence_url": null
+    },
+    {
+      "date": "2027-01-23",
+      "start_time": "20:00",
+      "end_time": null,
+      "title": "Madame Minister",
+      "venue": {
+        "name": "The Theatre Centre",
+        "address": "1115 Queen St W, Toronto, ON M6J 1J1, Canada"
+      },
+      "presenter": "Talk Is Free Theatre",
+      "producer": null,
+      "featured": false,
+      "url": "https://theatrecentre.org/event/madame-minister-talk-is-free/",
+      "ticket_url": "https://theatrecentre.vbotickets.com/event/Madame_Minister/216906",
+      "image": "images/7d73eea98a7f0103.jpg",
+      "image_url": "https://theatrecentre.org/wordpress/wp-content/uploads/2026/12/TIFTMadameMinister-photobyDahliaKatz-5340-Michael-Torontow.jpg",
+      "sources": [
+        "theatrecentre"
+      ],
+      "evidence_url": null
+    },
+    {
+      "date": "2027-01-24",
+      "start_time": "14:00",
+      "end_time": null,
+      "title": "Madame Minister",
+      "venue": {
+        "name": "The Theatre Centre",
+        "address": "1115 Queen St W, Toronto, ON M6J 1J1, Canada"
+      },
+      "presenter": "Talk Is Free Theatre",
+      "producer": null,
+      "featured": false,
+      "url": "https://theatrecentre.org/event/madame-minister-talk-is-free/",
+      "ticket_url": "https://theatrecentre.vbotickets.com/event/Madame_Minister/216906",
+      "image": "images/7d73eea98a7f0103.jpg",
+      "image_url": "https://theatrecentre.org/wordpress/wp-content/uploads/2026/12/TIFTMadameMinister-photobyDahliaKatz-5340-Michael-Torontow.jpg",
+      "sources": [
+        "theatrecentre"
       ],
       "evidence_url": null
     },
@@ -697,6 +802,27 @@
       "image_url": null,
       "sources": [
         "sweetaction"
+      ],
+      "evidence_url": null
+    },
+    {
+      "date": "2027-01-26",
+      "start_time": "20:00",
+      "end_time": null,
+      "title": "Madame Minister",
+      "venue": {
+        "name": "The Theatre Centre",
+        "address": "1115 Queen St W, Toronto, ON M6J 1J1, Canada"
+      },
+      "presenter": "Talk Is Free Theatre",
+      "producer": null,
+      "featured": false,
+      "url": "https://theatrecentre.org/event/madame-minister-talk-is-free/",
+      "ticket_url": "https://theatrecentre.vbotickets.com/event/Madame_Minister/216906",
+      "image": "images/7d73eea98a7f0103.jpg",
+      "image_url": "https://theatrecentre.org/wordpress/wp-content/uploads/2026/12/TIFTMadameMinister-photobyDahliaKatz-5340-Michael-Torontow.jpg",
+      "sources": [
+        "theatrecentre"
       ],
       "evidence_url": null
     },
@@ -723,6 +849,27 @@
     },
     {
       "date": "2027-01-27",
+      "start_time": "20:00",
+      "end_time": null,
+      "title": "Madame Minister",
+      "venue": {
+        "name": "The Theatre Centre",
+        "address": "1115 Queen St W, Toronto, ON M6J 1J1, Canada"
+      },
+      "presenter": "Talk Is Free Theatre",
+      "producer": null,
+      "featured": false,
+      "url": "https://theatrecentre.org/event/madame-minister-talk-is-free/",
+      "ticket_url": "https://theatrecentre.vbotickets.com/event/Madame_Minister/216906",
+      "image": "images/7d73eea98a7f0103.jpg",
+      "image_url": "https://theatrecentre.org/wordpress/wp-content/uploads/2026/12/TIFTMadameMinister-photobyDahliaKatz-5340-Michael-Torontow.jpg",
+      "sources": [
+        "theatrecentre"
+      ],
+      "evidence_url": null
+    },
+    {
+      "date": "2027-01-27",
       "start_time": "20:30",
       "end_time": "22:00",
       "title": "Bad Dog Atomic Dog",
@@ -739,6 +886,27 @@
       "image_url": null,
       "sources": [
         "sweetaction"
+      ],
+      "evidence_url": null
+    },
+    {
+      "date": "2027-01-28",
+      "start_time": "20:00",
+      "end_time": null,
+      "title": "Madame Minister",
+      "venue": {
+        "name": "The Theatre Centre",
+        "address": "1115 Queen St W, Toronto, ON M6J 1J1, Canada"
+      },
+      "presenter": "Talk Is Free Theatre",
+      "producer": null,
+      "featured": false,
+      "url": "https://theatrecentre.org/event/madame-minister-talk-is-free/",
+      "ticket_url": "https://theatrecentre.vbotickets.com/event/Madame_Minister/216906",
+      "image": "images/7d73eea98a7f0103.jpg",
+      "image_url": "https://theatrecentre.org/wordpress/wp-content/uploads/2026/12/TIFTMadameMinister-photobyDahliaKatz-5340-Michael-Torontow.jpg",
+      "sources": [
+        "theatrecentre"
       ],
       "evidence_url": null
     },
@@ -760,6 +928,27 @@
       "image_url": "https://www.citadelcie.com/wp-content/uploads/2026/05/DSC_7558-1-scaled.jpg",
       "sources": [
         "citadel"
+      ],
+      "evidence_url": null
+    },
+    {
+      "date": "2027-01-29",
+      "start_time": "20:00",
+      "end_time": null,
+      "title": "Madame Minister",
+      "venue": {
+        "name": "The Theatre Centre",
+        "address": "1115 Queen St W, Toronto, ON M6J 1J1, Canada"
+      },
+      "presenter": "Talk Is Free Theatre",
+      "producer": null,
+      "featured": false,
+      "url": "https://theatrecentre.org/event/madame-minister-talk-is-free/",
+      "ticket_url": "https://theatrecentre.vbotickets.com/event/Madame_Minister/216906",
+      "image": "images/7d73eea98a7f0103.jpg",
+      "image_url": "https://theatrecentre.org/wordpress/wp-content/uploads/2026/12/TIFTMadameMinister-photobyDahliaKatz-5340-Michael-Torontow.jpg",
+      "sources": [
+        "theatrecentre"
       ],
       "evidence_url": null
     },
@@ -806,6 +995,27 @@
       "evidence_url": null
     },
     {
+      "date": "2027-01-30",
+      "start_time": "20:00",
+      "end_time": null,
+      "title": "The Frogs",
+      "venue": {
+        "name": "The Theatre Centre",
+        "address": "1115 Queen St W, Toronto, ON M6J 1J1, Canada"
+      },
+      "presenter": "Talk Is Free Theatre",
+      "producer": null,
+      "featured": false,
+      "url": "https://theatrecentre.org/event/the-frogs-talk-is-free/",
+      "ticket_url": "https://theatrecentre.vbotickets.com/event/The_Frogs/217029",
+      "image": "images/98dab7fab80cc90f.jpg",
+      "image_url": "https://theatrecentre.org/wordpress/wp-content/uploads/2026/12/TiFTFrogs-photobyDahliaKatz-5622-Michael-Torontow.jpg",
+      "sources": [
+        "theatrecentre"
+      ],
+      "evidence_url": null
+    },
+    {
       "date": "2027-01-31",
       "start_time": "14:00",
       "end_time": null,
@@ -823,6 +1033,27 @@
       "image_url": "https://www.citadelcie.com/wp-content/uploads/2026/05/DSC_7558-1-scaled.jpg",
       "sources": [
         "citadel"
+      ],
+      "evidence_url": null
+    },
+    {
+      "date": "2027-01-31",
+      "start_time": "14:00",
+      "end_time": null,
+      "title": "The Frogs",
+      "venue": {
+        "name": "The Theatre Centre",
+        "address": "1115 Queen St W, Toronto, ON M6J 1J1, Canada"
+      },
+      "presenter": "Talk Is Free Theatre",
+      "producer": null,
+      "featured": false,
+      "url": "https://theatrecentre.org/event/the-frogs-talk-is-free/",
+      "ticket_url": "https://theatrecentre.vbotickets.com/event/The_Frogs/217029",
+      "image": "images/98dab7fab80cc90f.jpg",
+      "image_url": "https://theatrecentre.org/wordpress/wp-content/uploads/2026/12/TiFTFrogs-photobyDahliaKatz-5622-Michael-Torontow.jpg",
+      "sources": [
+        "theatrecentre"
       ],
       "evidence_url": null
     },
@@ -848,6 +1079,27 @@
       "evidence_url": null
     },
     {
+      "date": "2027-02-02",
+      "start_time": "20:00",
+      "end_time": null,
+      "title": "The Frogs",
+      "venue": {
+        "name": "The Theatre Centre",
+        "address": "1115 Queen St W, Toronto, ON M6J 1J1, Canada"
+      },
+      "presenter": "Talk Is Free Theatre",
+      "producer": null,
+      "featured": false,
+      "url": "https://theatrecentre.org/event/the-frogs-talk-is-free/",
+      "ticket_url": "https://theatrecentre.vbotickets.com/event/The_Frogs/217029",
+      "image": "images/98dab7fab80cc90f.jpg",
+      "image_url": "https://theatrecentre.org/wordpress/wp-content/uploads/2026/12/TiFTFrogs-photobyDahliaKatz-5622-Michael-Torontow.jpg",
+      "sources": [
+        "theatrecentre"
+      ],
+      "evidence_url": null
+    },
+    {
       "date": "2027-02-03",
       "start_time": "19:00",
       "end_time": "20:15",
@@ -865,6 +1117,27 @@
       "image_url": null,
       "sources": [
         "sweetaction"
+      ],
+      "evidence_url": null
+    },
+    {
+      "date": "2027-02-03",
+      "start_time": "20:00",
+      "end_time": null,
+      "title": "The Frogs",
+      "venue": {
+        "name": "The Theatre Centre",
+        "address": "1115 Queen St W, Toronto, ON M6J 1J1, Canada"
+      },
+      "presenter": "Talk Is Free Theatre",
+      "producer": null,
+      "featured": false,
+      "url": "https://theatrecentre.org/event/the-frogs-talk-is-free/",
+      "ticket_url": "https://theatrecentre.vbotickets.com/event/The_Frogs/217029",
+      "image": "images/98dab7fab80cc90f.jpg",
+      "image_url": "https://theatrecentre.org/wordpress/wp-content/uploads/2026/12/TiFTFrogs-photobyDahliaKatz-5622-Michael-Torontow.jpg",
+      "sources": [
+        "theatrecentre"
       ],
       "evidence_url": null
     },
@@ -911,6 +1184,27 @@
       "evidence_url": null
     },
     {
+      "date": "2027-02-04",
+      "start_time": "20:00",
+      "end_time": null,
+      "title": "The Frogs",
+      "venue": {
+        "name": "The Theatre Centre",
+        "address": "1115 Queen St W, Toronto, ON M6J 1J1, Canada"
+      },
+      "presenter": "Talk Is Free Theatre",
+      "producer": null,
+      "featured": false,
+      "url": "https://theatrecentre.org/event/the-frogs-talk-is-free/",
+      "ticket_url": "https://theatrecentre.vbotickets.com/event/The_Frogs/217029",
+      "image": "images/98dab7fab80cc90f.jpg",
+      "image_url": "https://theatrecentre.org/wordpress/wp-content/uploads/2026/12/TiFTFrogs-photobyDahliaKatz-5622-Michael-Torontow.jpg",
+      "sources": [
+        "theatrecentre"
+      ],
+      "evidence_url": null
+    },
+    {
       "date": "2027-02-05",
       "start_time": "19:00",
       "end_time": "23:00",
@@ -947,6 +1241,27 @@
       "ticket_url": "https://theatrecentre.vbotickets.com/event/henry_iv/215414",
       "image": "images/e28720060a95dfab.png",
       "image_url": "https://theatrecentre.org/wordpress/wp-content/uploads/2026/11/Henry-IV-2000-x-1000-px-Julia-Nish-Lapidus.png",
+      "sources": [
+        "theatrecentre"
+      ],
+      "evidence_url": null
+    },
+    {
+      "date": "2027-02-05",
+      "start_time": "20:00",
+      "end_time": null,
+      "title": "The Frogs",
+      "venue": {
+        "name": "The Theatre Centre",
+        "address": "1115 Queen St W, Toronto, ON M6J 1J1, Canada"
+      },
+      "presenter": "Talk Is Free Theatre",
+      "producer": null,
+      "featured": false,
+      "url": "https://theatrecentre.org/event/the-frogs-talk-is-free/",
+      "ticket_url": "https://theatrecentre.vbotickets.com/event/The_Frogs/217029",
+      "image": "images/98dab7fab80cc90f.jpg",
+      "image_url": "https://theatrecentre.org/wordpress/wp-content/uploads/2026/12/TiFTFrogs-photobyDahliaKatz-5622-Michael-Torontow.jpg",
       "sources": [
         "theatrecentre"
       ],
@@ -996,6 +1311,27 @@
     },
     {
       "date": "2027-02-06",
+      "start_time": "14:00",
+      "end_time": null,
+      "title": "The Frogs",
+      "venue": {
+        "name": "The Theatre Centre",
+        "address": "1115 Queen St W, Toronto, ON M6J 1J1, Canada"
+      },
+      "presenter": "Talk Is Free Theatre",
+      "producer": null,
+      "featured": false,
+      "url": "https://theatrecentre.org/event/the-frogs-talk-is-free/",
+      "ticket_url": "https://theatrecentre.vbotickets.com/event/The_Frogs/217029",
+      "image": "images/98dab7fab80cc90f.jpg",
+      "image_url": "https://theatrecentre.org/wordpress/wp-content/uploads/2026/12/TiFTFrogs-photobyDahliaKatz-5622-Michael-Torontow.jpg",
+      "sources": [
+        "theatrecentre"
+      ],
+      "evidence_url": null
+    },
+    {
+      "date": "2027-02-06",
       "start_time": "17:00",
       "end_time": "19:30",
       "title": "Charlie and the Chocolate Factory",
@@ -1037,6 +1373,27 @@
       "evidence_url": null
     },
     {
+      "date": "2027-02-06",
+      "start_time": "20:00",
+      "end_time": null,
+      "title": "The Frogs",
+      "venue": {
+        "name": "The Theatre Centre",
+        "address": "1115 Queen St W, Toronto, ON M6J 1J1, Canada"
+      },
+      "presenter": "Talk Is Free Theatre",
+      "producer": null,
+      "featured": false,
+      "url": "https://theatrecentre.org/event/the-frogs-talk-is-free/",
+      "ticket_url": "https://theatrecentre.vbotickets.com/event/The_Frogs/217029",
+      "image": "images/98dab7fab80cc90f.jpg",
+      "image_url": "https://theatrecentre.org/wordpress/wp-content/uploads/2026/12/TiFTFrogs-photobyDahliaKatz-5622-Michael-Torontow.jpg",
+      "sources": [
+        "theatrecentre"
+      ],
+      "evidence_url": null
+    },
+    {
       "date": "2027-02-07",
       "start_time": "13:00",
       "end_time": null,
@@ -1052,6 +1409,27 @@
       "ticket_url": "https://theatrecentre.vbotickets.com/event/henry_iv/215414",
       "image": "images/e28720060a95dfab.png",
       "image_url": "https://theatrecentre.org/wordpress/wp-content/uploads/2026/11/Henry-IV-2000-x-1000-px-Julia-Nish-Lapidus.png",
+      "sources": [
+        "theatrecentre"
+      ],
+      "evidence_url": null
+    },
+    {
+      "date": "2027-02-07",
+      "start_time": "14:00",
+      "end_time": null,
+      "title": "The Frogs",
+      "venue": {
+        "name": "The Theatre Centre",
+        "address": "1115 Queen St W, Toronto, ON M6J 1J1, Canada"
+      },
+      "presenter": "Talk Is Free Theatre",
+      "producer": null,
+      "featured": false,
+      "url": "https://theatrecentre.org/event/the-frogs-talk-is-free/",
+      "ticket_url": "https://theatrecentre.vbotickets.com/event/The_Frogs/217029",
+      "image": "images/98dab7fab80cc90f.jpg",
+      "image_url": "https://theatrecentre.org/wordpress/wp-content/uploads/2026/12/TiFTFrogs-photobyDahliaKatz-5622-Michael-Torontow.jpg",
       "sources": [
         "theatrecentre"
       ],
@@ -1117,6 +1495,27 @@
       "image_url": "https://tickets.coalminetheatre.com/wp-content/uploads/sites/16/2026/06/TDIAWS-1080x1080-copy.jpg",
       "sources": [
         "coalmine"
+      ],
+      "evidence_url": null
+    },
+    {
+      "date": "2027-02-09",
+      "start_time": "20:00",
+      "end_time": null,
+      "title": "The Frogs",
+      "venue": {
+        "name": "The Theatre Centre",
+        "address": "1115 Queen St W, Toronto, ON M6J 1J1, Canada"
+      },
+      "presenter": "Talk Is Free Theatre",
+      "producer": null,
+      "featured": false,
+      "url": "https://theatrecentre.org/event/the-frogs-talk-is-free/",
+      "ticket_url": "https://theatrecentre.vbotickets.com/event/The_Frogs/217029",
+      "image": "images/98dab7fab80cc90f.jpg",
+      "image_url": "https://theatrecentre.org/wordpress/wp-content/uploads/2026/12/TiFTFrogs-photobyDahliaKatz-5622-Michael-Torontow.jpg",
+      "sources": [
+        "theatrecentre"
       ],
       "evidence_url": null
     },
@@ -1184,6 +1583,27 @@
       "evidence_url": null
     },
     {
+      "date": "2027-02-10",
+      "start_time": "20:00",
+      "end_time": null,
+      "title": "The Frogs",
+      "venue": {
+        "name": "The Theatre Centre",
+        "address": "1115 Queen St W, Toronto, ON M6J 1J1, Canada"
+      },
+      "presenter": "Talk Is Free Theatre",
+      "producer": null,
+      "featured": false,
+      "url": "https://theatrecentre.org/event/the-frogs-talk-is-free/",
+      "ticket_url": "https://theatrecentre.vbotickets.com/event/The_Frogs/217029",
+      "image": "images/98dab7fab80cc90f.jpg",
+      "image_url": "https://theatrecentre.org/wordpress/wp-content/uploads/2026/12/TiFTFrogs-photobyDahliaKatz-5622-Michael-Torontow.jpg",
+      "sources": [
+        "theatrecentre"
+      ],
+      "evidence_url": null
+    },
+    {
       "date": "2027-02-11",
       "start_time": "19:00",
       "end_time": "21:00",
@@ -1247,6 +1667,27 @@
       "evidence_url": null
     },
     {
+      "date": "2027-02-11",
+      "start_time": "20:00",
+      "end_time": null,
+      "title": "The Frogs",
+      "venue": {
+        "name": "The Theatre Centre",
+        "address": "1115 Queen St W, Toronto, ON M6J 1J1, Canada"
+      },
+      "presenter": "Talk Is Free Theatre",
+      "producer": null,
+      "featured": false,
+      "url": "https://theatrecentre.org/event/the-frogs-talk-is-free/",
+      "ticket_url": "https://theatrecentre.vbotickets.com/event/The_Frogs/217029",
+      "image": "images/98dab7fab80cc90f.jpg",
+      "image_url": "https://theatrecentre.org/wordpress/wp-content/uploads/2026/12/TiFTFrogs-photobyDahliaKatz-5622-Michael-Torontow.jpg",
+      "sources": [
+        "theatrecentre"
+      ],
+      "evidence_url": null
+    },
+    {
       "date": "2027-02-12",
       "start_time": "19:00",
       "end_time": null,
@@ -1289,6 +1730,48 @@
       "evidence_url": null
     },
     {
+      "date": "2027-02-12",
+      "start_time": "20:00",
+      "end_time": null,
+      "title": "The Frogs",
+      "venue": {
+        "name": "The Theatre Centre",
+        "address": "1115 Queen St W, Toronto, ON M6J 1J1, Canada"
+      },
+      "presenter": "Talk Is Free Theatre",
+      "producer": null,
+      "featured": false,
+      "url": "https://theatrecentre.org/event/the-frogs-talk-is-free/",
+      "ticket_url": "https://theatrecentre.vbotickets.com/event/The_Frogs/217029",
+      "image": "images/98dab7fab80cc90f.jpg",
+      "image_url": "https://theatrecentre.org/wordpress/wp-content/uploads/2026/12/TiFTFrogs-photobyDahliaKatz-5622-Michael-Torontow.jpg",
+      "sources": [
+        "theatrecentre"
+      ],
+      "evidence_url": null
+    },
+    {
+      "date": "2027-02-13",
+      "start_time": "14:00",
+      "end_time": null,
+      "title": "The Frogs",
+      "venue": {
+        "name": "The Theatre Centre",
+        "address": "1115 Queen St W, Toronto, ON M6J 1J1, Canada"
+      },
+      "presenter": "Talk Is Free Theatre",
+      "producer": null,
+      "featured": false,
+      "url": "https://theatrecentre.org/event/the-frogs-talk-is-free/",
+      "ticket_url": "https://theatrecentre.vbotickets.com/event/The_Frogs/217029",
+      "image": "images/98dab7fab80cc90f.jpg",
+      "image_url": "https://theatrecentre.org/wordpress/wp-content/uploads/2026/12/TiFTFrogs-photobyDahliaKatz-5622-Michael-Torontow.jpg",
+      "sources": [
+        "theatrecentre"
+      ],
+      "evidence_url": null
+    },
+    {
       "date": "2027-02-13",
       "start_time": "19:00",
       "end_time": null,
@@ -1327,6 +1810,27 @@
       "image_url": "https://tickets.coalminetheatre.com/wp-content/uploads/sites/16/2026/06/TDIAWS-1080x1080-copy.jpg",
       "sources": [
         "coalmine"
+      ],
+      "evidence_url": null
+    },
+    {
+      "date": "2027-02-13",
+      "start_time": "20:00",
+      "end_time": null,
+      "title": "The Frogs",
+      "venue": {
+        "name": "The Theatre Centre",
+        "address": "1115 Queen St W, Toronto, ON M6J 1J1, Canada"
+      },
+      "presenter": "Talk Is Free Theatre",
+      "producer": null,
+      "featured": false,
+      "url": "https://theatrecentre.org/event/the-frogs-talk-is-free/",
+      "ticket_url": "https://theatrecentre.vbotickets.com/event/The_Frogs/217029",
+      "image": "images/98dab7fab80cc90f.jpg",
+      "image_url": "https://theatrecentre.org/wordpress/wp-content/uploads/2026/12/TiFTFrogs-photobyDahliaKatz-5622-Michael-Torontow.jpg",
+      "sources": [
+        "theatrecentre"
       ],
       "evidence_url": null
     },
@@ -1373,6 +1877,27 @@
       "evidence_url": null
     },
     {
+      "date": "2027-02-14",
+      "start_time": "14:00",
+      "end_time": null,
+      "title": "The Frogs",
+      "venue": {
+        "name": "The Theatre Centre",
+        "address": "1115 Queen St W, Toronto, ON M6J 1J1, Canada"
+      },
+      "presenter": "Talk Is Free Theatre",
+      "producer": null,
+      "featured": false,
+      "url": "https://theatrecentre.org/event/the-frogs-talk-is-free/",
+      "ticket_url": "https://theatrecentre.vbotickets.com/event/The_Frogs/217029",
+      "image": "images/98dab7fab80cc90f.jpg",
+      "image_url": "https://theatrecentre.org/wordpress/wp-content/uploads/2026/12/TiFTFrogs-photobyDahliaKatz-5622-Michael-Torontow.jpg",
+      "sources": [
+        "theatrecentre"
+      ],
+      "evidence_url": null
+    },
+    {
       "date": "2027-02-16",
       "start_time": "19:30",
       "end_time": null,
@@ -1390,6 +1915,27 @@
       "image_url": "https://tickets.coalminetheatre.com/wp-content/uploads/sites/16/2026/06/TDIAWS-1080x1080-copy.jpg",
       "sources": [
         "coalmine"
+      ],
+      "evidence_url": null
+    },
+    {
+      "date": "2027-02-16",
+      "start_time": "20:00",
+      "end_time": null,
+      "title": "The Frogs",
+      "venue": {
+        "name": "The Theatre Centre",
+        "address": "1115 Queen St W, Toronto, ON M6J 1J1, Canada"
+      },
+      "presenter": "Talk Is Free Theatre",
+      "producer": null,
+      "featured": false,
+      "url": "https://theatrecentre.org/event/the-frogs-talk-is-free/",
+      "ticket_url": "https://theatrecentre.vbotickets.com/event/The_Frogs/217029",
+      "image": "images/98dab7fab80cc90f.jpg",
+      "image_url": "https://theatrecentre.org/wordpress/wp-content/uploads/2026/12/TiFTFrogs-photobyDahliaKatz-5622-Michael-Torontow.jpg",
+      "sources": [
+        "theatrecentre"
       ],
       "evidence_url": null
     },
@@ -1437,6 +1983,27 @@
     },
     {
       "date": "2027-02-17",
+      "start_time": "20:00",
+      "end_time": null,
+      "title": "The Frogs",
+      "venue": {
+        "name": "The Theatre Centre",
+        "address": "1115 Queen St W, Toronto, ON M6J 1J1, Canada"
+      },
+      "presenter": "Talk Is Free Theatre",
+      "producer": null,
+      "featured": false,
+      "url": "https://theatrecentre.org/event/the-frogs-talk-is-free/",
+      "ticket_url": "https://theatrecentre.vbotickets.com/event/The_Frogs/217029",
+      "image": "images/98dab7fab80cc90f.jpg",
+      "image_url": "https://theatrecentre.org/wordpress/wp-content/uploads/2026/12/TiFTFrogs-photobyDahliaKatz-5622-Michael-Torontow.jpg",
+      "sources": [
+        "theatrecentre"
+      ],
+      "evidence_url": null
+    },
+    {
+      "date": "2027-02-17",
       "start_time": "20:30",
       "end_time": "22:00",
       "title": "Bad Dog Bucket Show",
@@ -1478,6 +2045,27 @@
       "evidence_url": null
     },
     {
+      "date": "2027-02-18",
+      "start_time": "20:00",
+      "end_time": null,
+      "title": "The Frogs",
+      "venue": {
+        "name": "The Theatre Centre",
+        "address": "1115 Queen St W, Toronto, ON M6J 1J1, Canada"
+      },
+      "presenter": "Talk Is Free Theatre",
+      "producer": null,
+      "featured": false,
+      "url": "https://theatrecentre.org/event/the-frogs-talk-is-free/",
+      "ticket_url": "https://theatrecentre.vbotickets.com/event/The_Frogs/217029",
+      "image": "images/98dab7fab80cc90f.jpg",
+      "image_url": "https://theatrecentre.org/wordpress/wp-content/uploads/2026/12/TiFTFrogs-photobyDahliaKatz-5622-Michael-Torontow.jpg",
+      "sources": [
+        "theatrecentre"
+      ],
+      "evidence_url": null
+    },
+    {
       "date": "2027-02-19",
       "start_time": "19:30",
       "end_time": null,
@@ -1495,6 +2083,27 @@
       "image_url": "https://tickets.coalminetheatre.com/wp-content/uploads/sites/16/2026/06/TDIAWS-1080x1080-copy.jpg",
       "sources": [
         "coalmine"
+      ],
+      "evidence_url": null
+    },
+    {
+      "date": "2027-02-19",
+      "start_time": "20:00",
+      "end_time": null,
+      "title": "The Frogs",
+      "venue": {
+        "name": "The Theatre Centre",
+        "address": "1115 Queen St W, Toronto, ON M6J 1J1, Canada"
+      },
+      "presenter": "Talk Is Free Theatre",
+      "producer": null,
+      "featured": false,
+      "url": "https://theatrecentre.org/event/the-frogs-talk-is-free/",
+      "ticket_url": "https://theatrecentre.vbotickets.com/event/The_Frogs/217029",
+      "image": "images/98dab7fab80cc90f.jpg",
+      "image_url": "https://theatrecentre.org/wordpress/wp-content/uploads/2026/12/TiFTFrogs-photobyDahliaKatz-5622-Michael-Torontow.jpg",
+      "sources": [
+        "theatrecentre"
       ],
       "evidence_url": null
     },
@@ -1542,7 +2151,70 @@
     },
     {
       "date": "2027-02-20",
+      "start_time": "14:00",
+      "end_time": null,
+      "title": "The Frogs",
+      "venue": {
+        "name": "The Theatre Centre",
+        "address": "1115 Queen St W, Toronto, ON M6J 1J1, Canada"
+      },
+      "presenter": "Talk Is Free Theatre",
+      "producer": null,
+      "featured": false,
+      "url": "https://theatrecentre.org/event/the-frogs-talk-is-free/",
+      "ticket_url": "https://theatrecentre.vbotickets.com/event/The_Frogs/217029",
+      "image": "images/98dab7fab80cc90f.jpg",
+      "image_url": "https://theatrecentre.org/wordpress/wp-content/uploads/2026/12/TiFTFrogs-photobyDahliaKatz-5622-Michael-Torontow.jpg",
+      "sources": [
+        "theatrecentre"
+      ],
+      "evidence_url": null
+    },
+    {
+      "date": "2027-02-20",
       "start_time": "19:30",
+      "end_time": null,
+      "title": "The Day It All Went South",
+      "venue": {
+        "name": "The Coal Mine Theatre",
+        "address": "2076 Danforth Ave, Toronto, ON, Canada"
+      },
+      "presenter": null,
+      "producer": null,
+      "featured": false,
+      "url": "https://tickets.coalminetheatre.com/event/330:24",
+      "ticket_url": "https://tickets.coalminetheatre.com/event/330:24",
+      "image": "images/7255771ef4c9123d.jpg",
+      "image_url": "https://tickets.coalminetheatre.com/wp-content/uploads/sites/16/2026/06/TDIAWS-1080x1080-copy.jpg",
+      "sources": [
+        "coalmine"
+      ],
+      "evidence_url": null
+    },
+    {
+      "date": "2027-02-20",
+      "start_time": "20:00",
+      "end_time": null,
+      "title": "The Frogs",
+      "venue": {
+        "name": "The Theatre Centre",
+        "address": "1115 Queen St W, Toronto, ON M6J 1J1, Canada"
+      },
+      "presenter": "Talk Is Free Theatre",
+      "producer": null,
+      "featured": false,
+      "url": "https://theatrecentre.org/event/the-frogs-talk-is-free/",
+      "ticket_url": "https://theatrecentre.vbotickets.com/event/The_Frogs/217029",
+      "image": "images/98dab7fab80cc90f.jpg",
+      "image_url": "https://theatrecentre.org/wordpress/wp-content/uploads/2026/12/TiFTFrogs-photobyDahliaKatz-5622-Michael-Torontow.jpg",
+      "sources": [
+        "theatrecentre"
+      ],
+      "evidence_url": null
+    },
+    {
+      "date": "2027-02-21",
+      "start_time": "14:00",
       "end_time": null,
       "title": "The Day It All Went South",
       "venue": {
@@ -1565,20 +2237,20 @@
       "date": "2027-02-21",
       "start_time": "14:00",
       "end_time": null,
-      "title": "The Day It All Went South",
+      "title": "The Frogs",
       "venue": {
-        "name": "The Coal Mine Theatre",
-        "address": "2076 Danforth Ave, Toronto, ON, Canada"
+        "name": "The Theatre Centre",
+        "address": "1115 Queen St W, Toronto, ON M6J 1J1, Canada"
       },
-      "presenter": null,
+      "presenter": "Talk Is Free Theatre",
       "producer": null,
       "featured": false,
-      "url": "https://tickets.coalminetheatre.com/event/330:24",
-      "ticket_url": "https://tickets.coalminetheatre.com/event/330:24",
-      "image": "images/7255771ef4c9123d.jpg",
-      "image_url": "https://tickets.coalminetheatre.com/wp-content/uploads/sites/16/2026/06/TDIAWS-1080x1080-copy.jpg",
+      "url": "https://theatrecentre.org/event/the-frogs-talk-is-free/",
+      "ticket_url": "https://theatrecentre.vbotickets.com/event/The_Frogs/217029",
+      "image": "images/98dab7fab80cc90f.jpg",
+      "image_url": "https://theatrecentre.org/wordpress/wp-content/uploads/2026/12/TiFTFrogs-photobyDahliaKatz-5622-Michael-Torontow.jpg",
       "sources": [
-        "coalmine"
+        "theatrecentre"
       ],
       "evidence_url": null
     },
