@@ -1,75 +1,11 @@
 {
-  "generated_at": "2026-12-16T19:49:02Z",
-  "count": 243,
+  "generated_at": "2026-12-17T16:19:05Z",
+  "count": 240,
   "shows": [
-    {
-      "date": "2026-12-16",
-      "start_time": "17:00",
-      "end_time": "18:15",
-      "title": "A Raccoon Solstice",
-      "venue": {
-        "name": "West Toronto Railpath",
-        "address": "Starts at Dupont St and Osler St, Toronto"
-      },
-      "presenter": "Theatre Direct",
-      "producer": "Theatre Direct and Common Boots Theatre",
-      "featured": true,
-      "url": "https://theatredirect.ca/season/raccoon-solstice/",
-      "ticket_url": "https://theatredirect.ca/season/raccoon-solstice/#tickets",
-      "image": "images/cad50ebb3354095e.jpg",
-      "image_url": "https://theatredirect.ca/wp-content/uploads/A-Raccoon-Solstice-Square-800x800_Key-Art-with-Title.jpg",
-      "sources": [
-        "theatredirect"
-      ],
-      "evidence_url": "https://theatredirect.ca/season/raccoon-solstice/"
-    },
-    {
-      "date": "2026-12-16",
-      "start_time": "19:30",
-      "end_time": "21:00",
-      "title": "Holiday: An Improvised Musical",
-      "venue": {
-        "name": "Factory Theatre",
-        "address": "125 Bathurst St, Toronto, ON M5V 2R2, Canada"
-      },
-      "presenter": null,
-      "producer": null,
-      "featured": false,
-      "url": "https://www.factorytheatre.ca/event/holiday-an-improvised-musical/2026-12-16/",
-      "ticket_url": null,
-      "image": "images/f0f970986f4085a6.png",
-      "image_url": "https://www.factorytheatre.ca/wp-content/uploads/2026/11/holiday-banner-final-2048x768-1-1200x450.png",
-      "sources": [
-        "factory"
-      ],
-      "evidence_url": null
-    },
-    {
-      "date": "2026-12-16",
-      "start_time": "20:00",
-      "end_time": "21:35",
-      "title": "Sex Dalmatian’s Hot Holiday Spectacular",
-      "venue": {
-        "name": "Winchester Street Theatre",
-        "address": "80 Winchester Street"
-      },
-      "presenter": "Citadel + Compagnie",
-      "producer": "Rock Bottom Movement",
-      "featured": true,
-      "url": "https://www.citadelcie.com/event/sex-dalmatians-hot-holiday-spectacular-2/",
-      "ticket_url": "https://citadelcie.tickit.ca/events/35323",
-      "image": "images/2ed9245e02615ab1.jpg",
-      "image_url": "https://www.citadelcie.com/wp-content/uploads/2025/06/HotHoliday_PhotosByDrewBerry-4-scaled.jpg",
-      "sources": [
-        "citadel",
-        "rockbottom"
-      ],
-      "evidence_url": "https://www.citadelcie.com/event/sex-dalmatians-hot-holiday-spectacular-2/"
-    },
     {
       "date": "2026-12-17",
       "start_time": "17:00",
-      "end_time": "18:15",
+      "end_time": null,
       "title": "A Raccoon Solstice",
       "venue": {
         "name": "West Toronto Railpath",
@@ -132,7 +68,7 @@
     {
       "date": "2026-12-17",
       "start_time": "20:00",
-      "end_time": "21:35",
+      "end_time": null,
       "title": "Sex Dalmatian’s Hot Holiday Spectacular",
       "venue": {
         "name": "Winchester Street Theatre",
@@ -154,7 +90,7 @@
     {
       "date": "2026-12-18",
       "start_time": "17:00",
-      "end_time": "18:15",
+      "end_time": null,
       "title": "A Raccoon Solstice",
       "venue": {
         "name": "West Toronto Railpath",
@@ -217,7 +153,7 @@
     {
       "date": "2026-12-18",
       "start_time": "20:00",
-      "end_time": "21:35",
+      "end_time": null,
       "title": "Sex Dalmatian’s Hot Holiday Spectacular",
       "venue": {
         "name": "Winchester Street Theatre",
@@ -239,7 +175,7 @@
     {
       "date": "2026-12-19",
       "start_time": "17:00",
-      "end_time": "18:15",
+      "end_time": null,
       "title": "A Raccoon Solstice",
       "venue": {
         "name": "West Toronto Railpath",
@@ -302,7 +238,7 @@
     {
       "date": "2026-12-19",
       "start_time": "20:00",
-      "end_time": "21:35",
+      "end_time": null,
       "title": "Sex Dalmatian’s Hot Holiday Spectacular",
       "venue": {
         "name": "Winchester Street Theatre",
@@ -366,7 +302,7 @@
     {
       "date": "2026-12-20",
       "start_time": "15:00",
-      "end_time": "16:35",
+      "end_time": null,
       "title": "Sex Dalmatian’s Hot Holiday Spectacular",
       "venue": {
         "name": "Winchester Street Theatre",
@@ -388,7 +324,7 @@
     {
       "date": "2026-12-20",
       "start_time": "17:00",
-      "end_time": "18:15",
+      "end_time": null,
       "title": "A Raccoon Solstice",
       "venue": {
         "name": "West Toronto Railpath",
@@ -399,8 +335,8 @@
       "featured": true,
       "url": "https://theatredirect.ca/season/raccoon-solstice/",
       "ticket_url": "https://theatredirect.ca/season/raccoon-solstice/#tickets",
-      "image": null,
-      "image_url": "https://theatredirect.ca/wp-content/uploads/A-Raccoon-Solstice-Section-Key-Art.png",
+      "image": "images/cad50ebb3354095e.jpg",
+      "image_url": "https://theatredirect.ca/wp-content/uploads/A-Raccoon-Solstice-Square-800x800_Key-Art-with-Title.jpg",
       "sources": [
         "theatredirect"
       ],
