@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-22T17:25:21Z",
-  "count": 225,
+  "generated_at": "2026-12-23T17:02:59Z",
+  "count": 226,
   "shows": [
     {
       "date": "2026-12-27",
@@ -15,6 +15,27 @@
       "producer": null,
       "featured": false,
       "url": "https://www.sweetaction.ca/events/2026/12/27/icu-open-mic",
+      "ticket_url": null,
+      "image": null,
+      "image_url": null,
+      "sources": [
+        "sweetaction"
+      ],
+      "evidence_url": null
+    },
+    {
+      "date": "2026-12-31",
+      "start_time": "19:00",
+      "end_time": "01:00",
+      "title": "Sweet Action New Years Eve",
+      "venue": {
+        "name": "Sweet Action Theatre",
+        "address": "Artscape Youngplace, 180 Shaw St, Unit 106, Toronto, ON M6J 2W5, Canada"
+      },
+      "presenter": null,
+      "producer": null,
+      "featured": false,
+      "url": "https://www.sweetaction.ca/events/2026/12/31/sweet-action-new-years-eve",
       "ticket_url": null,
       "image": null,
       "image_url": null,
