@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T17:02:59Z",
+  "generated_at": "2026-12-24T17:03:49Z",
   "count": 226,
   "shows": [
     {
@@ -34,11 +34,11 @@
       },
       "presenter": null,
       "producer": null,
-      "featured": false,
+      "featured": true,
       "url": "https://www.sweetaction.ca/events/2026/12/31/sweet-action-new-years-eve",
       "ticket_url": null,
-      "image": null,
-      "image_url": null,
+      "image": "images/515ade4696a8cc4d.png",
+      "image_url": "https://images.squarespace-cdn.com/content/v1/5afba9fd12b13fc4cf38605f/1798057485756-RK4SLJCXRYXP4IPG71D5/new+years.png",
       "sources": [
         "sweetaction"
       ],
