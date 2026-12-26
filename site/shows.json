@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-25T17:05:47Z",
-  "count": 226,
+  "generated_at": "2026-12-26T16:02:46Z",
+  "count": 229,
   "shows": [
     {
       "date": "2026-12-27",
@@ -256,6 +256,27 @@
     },
     {
       "date": "2027-01-21",
+      "start_time": "18:00",
+      "end_time": "21:00",
+      "title": "The Playing Body with Chase Jeffels",
+      "venue": {
+        "name": "Sweet Action Theatre",
+        "address": "Youngplace, 180 Shaw St, Unit 106, Toronto, ON M6J 2W5, Canada"
+      },
+      "presenter": null,
+      "producer": null,
+      "featured": true,
+      "url": "https://www.sweetaction.ca/events/2027/1/21/the-playing-body-with-chase-jeffels",
+      "ticket_url": null,
+      "image": "images/bdde16a21629bc78.jpg",
+      "image_url": "https://images.squarespace-cdn.com/content/v1/5afba9fd12b13fc4cf38605f/b102866f-4f74-475d-abcb-aa3763a3189f/movement+with+chase+jeffels.jpg",
+      "sources": [
+        "sweetaction"
+      ],
+      "evidence_url": null
+    },
+    {
+      "date": "2027-01-21",
       "start_time": "20:00",
       "end_time": null,
       "title": "Madame Minister",
@@ -480,6 +501,27 @@
       "ticket_url": null,
       "image": null,
       "image_url": null,
+      "sources": [
+        "sweetaction"
+      ],
+      "evidence_url": null
+    },
+    {
+      "date": "2027-01-28",
+      "start_time": "18:00",
+      "end_time": "21:00",
+      "title": "The Playing Body with Chase Jeffels",
+      "venue": {
+        "name": "Sweet Action Theatre",
+        "address": "Youngplace, 180 Shaw St, Unit 106, Toronto, ON M6J 2W5, Canada"
+      },
+      "presenter": null,
+      "producer": null,
+      "featured": false,
+      "url": "https://www.sweetaction.ca/events/2027/1/28/the-playing-body-with-chase-jeffels",
+      "ticket_url": null,
+      "image": "images/bdde16a21629bc78.jpg",
+      "image_url": "https://images.squarespace-cdn.com/content/v1/5afba9fd12b13fc4cf38605f/b102866f-4f74-475d-abcb-aa3763a3189f/movement+with+chase+jeffels.jpg",
       "sources": [
         "sweetaction"
       ],
@@ -753,6 +795,27 @@
       "ticket_url": null,
       "image": null,
       "image_url": null,
+      "sources": [
+        "sweetaction"
+      ],
+      "evidence_url": null
+    },
+    {
+      "date": "2027-02-04",
+      "start_time": "18:00",
+      "end_time": "21:00",
+      "title": "The Playing Body with Chase Jeffels",
+      "venue": {
+        "name": "Sweet Action Theatre",
+        "address": "Youngplace, 180 Shaw St, Unit 106, Toronto, ON M6J 2W5, Canada"
+      },
+      "presenter": null,
+      "producer": null,
+      "featured": false,
+      "url": "https://www.sweetaction.ca/events/2027/2/4/the-playing-body-with-chase-jeffels",
+      "ticket_url": null,
+      "image": "images/bdde16a21629bc78.jpg",
+      "image_url": "https://images.squarespace-cdn.com/content/v1/5afba9fd12b13fc4cf38605f/b102866f-4f74-475d-abcb-aa3763a3189f/movement+with+chase+jeffels.jpg",
       "sources": [
         "sweetaction"
       ],
