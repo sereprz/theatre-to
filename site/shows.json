@@ -1,28 +1,7 @@
 {
-  "generated_at": "2026-12-27T16:48:55Z",
-  "count": 229,
+  "generated_at": "2026-12-28T20:39:11Z",
+  "count": 235,
   "shows": [
-    {
-      "date": "2026-12-27",
-      "start_time": "19:00",
-      "end_time": "21:00",
-      "title": "ICU Open Mic",
-      "venue": {
-        "name": "Sweet Action Theatre",
-        "address": "Artscape Youngplace, 180 Shaw St, Unit 106, Toronto, ON M6J 2W5, Canada"
-      },
-      "presenter": null,
-      "producer": null,
-      "featured": false,
-      "url": "https://www.sweetaction.ca/events/2026/12/27/icu-open-mic",
-      "ticket_url": null,
-      "image": null,
-      "image_url": null,
-      "sources": [
-        "sweetaction"
-      ],
-      "evidence_url": null
-    },
     {
       "date": "2026-12-31",
       "start_time": "19:00",
@@ -120,6 +99,27 @@
       "producer": null,
       "featured": false,
       "url": "https://www.sweetaction.ca/events/2027/1/8/all-by-myself",
+      "ticket_url": null,
+      "image": null,
+      "image_url": null,
+      "sources": [
+        "sweetaction"
+      ],
+      "evidence_url": null
+    },
+    {
+      "date": "2027-01-15",
+      "start_time": "19:00",
+      "end_time": "21:00",
+      "title": "All of Us Are Naughty",
+      "venue": {
+        "name": "Sweet Action Theatre",
+        "address": "Artscape Youngplace, 180 Shaw St, Unit 106, Toronto, ON M6J 2W5, Canada"
+      },
+      "presenter": null,
+      "producer": null,
+      "featured": false,
+      "url": "https://www.sweetaction.ca/events/2027/1/15/all-of-us-are-naughty",
       "ticket_url": null,
       "image": null,
       "image_url": null,
@@ -258,7 +258,7 @@
       "date": "2027-01-21",
       "start_time": "18:00",
       "end_time": "21:00",
-      "title": "The Playing Body with Chase Jeffels",
+      "title": "Movement: The Playing Body with Chase Jeffels",
       "venue": {
         "name": "Sweet Action Theatre",
         "address": "Youngplace, 180 Shaw St, Unit 106, Toronto, ON M6J 2W5, Canada"
@@ -510,7 +510,7 @@
       "date": "2027-01-28",
       "start_time": "18:00",
       "end_time": "21:00",
-      "title": "The Playing Body with Chase Jeffels",
+      "title": "Movement: The Playing Body with Chase Jeffels",
       "venue": {
         "name": "Sweet Action Theatre",
         "address": "Youngplace, 180 Shaw St, Unit 106, Toronto, ON M6J 2W5, Canada"
@@ -804,7 +804,7 @@
       "date": "2027-02-04",
       "start_time": "18:00",
       "end_time": "21:00",
-      "title": "The Playing Body with Chase Jeffels",
+      "title": "Movement: The Playing Body with Chase Jeffels",
       "venue": {
         "name": "Sweet Action Theatre",
         "address": "Youngplace, 180 Shaw St, Unit 106, Toronto, ON M6J 2W5, Canada"
@@ -1747,6 +1747,27 @@
     },
     {
       "date": "2027-02-19",
+      "start_time": "19:00",
+      "end_time": "21:00",
+      "title": "All of Us Are Naughty",
+      "venue": {
+        "name": "Sweet Action Theatre",
+        "address": "Artscape Youngplace, 180 Shaw St, Unit 106, Toronto, ON M6J 2W5, Canada"
+      },
+      "presenter": null,
+      "producer": null,
+      "featured": false,
+      "url": "https://www.sweetaction.ca/events/2027/2/19/all-of-us-are-naughty",
+      "ticket_url": null,
+      "image": null,
+      "image_url": null,
+      "sources": [
+        "sweetaction"
+      ],
+      "evidence_url": null
+    },
+    {
+      "date": "2027-02-19",
       "start_time": "19:30",
       "end_time": null,
       "title": "The Day It All Went South",
@@ -2356,6 +2377,27 @@
     },
     {
       "date": "2027-03-03",
+      "start_time": "16:00",
+      "end_time": "18:00",
+      "title": "Hold (Sketchfest)",
+      "venue": {
+        "name": "Sweet Action Theatre",
+        "address": "Artscape Youngplace, 180 Shaw St, Unit 106, Toronto, ON M6J 2W5, Canada"
+      },
+      "presenter": null,
+      "producer": null,
+      "featured": false,
+      "url": "https://www.sweetaction.ca/events/2027/3/3/hold-sketchfest",
+      "ticket_url": null,
+      "image": null,
+      "image_url": null,
+      "sources": [
+        "sweetaction"
+      ],
+      "evidence_url": null
+    },
+    {
+      "date": "2027-03-03",
       "start_time": "19:00",
       "end_time": "20:15",
       "title": "Bad Dog Academy Showcase",
@@ -2440,6 +2482,27 @@
     },
     {
       "date": "2027-03-06",
+      "start_time": "11:00",
+      "end_time": "16:30",
+      "title": "Hold (Sketchfest)",
+      "venue": {
+        "name": "Sweet Action Theatre",
+        "address": "Artscape Youngplace, 180 Shaw St, Unit 106, Toronto, ON M6J 2W5, Canada"
+      },
+      "presenter": null,
+      "producer": null,
+      "featured": false,
+      "url": "https://www.sweetaction.ca/events/2027/3/6/hold-sketchfest",
+      "ticket_url": null,
+      "image": null,
+      "image_url": null,
+      "sources": [
+        "sweetaction"
+      ],
+      "evidence_url": null
+    },
+    {
+      "date": "2027-03-06",
       "start_time": "19:30",
       "end_time": "21:00",
       "title": "I Would Prefer Not To",
@@ -2477,6 +2540,27 @@
       "image_url": "https://www.citadelcie.com/wp-content/uploads/2026/06/IMG_9892-by-Matt-Hertendy-1.jpeg",
       "sources": [
         "citadel"
+      ],
+      "evidence_url": null
+    },
+    {
+      "date": "2027-03-07",
+      "start_time": "12:00",
+      "end_time": "16:00",
+      "title": "Hold (Sketchfest)",
+      "venue": {
+        "name": "Sweet Action Theatre",
+        "address": "Artscape Youngplace, 180 Shaw St, Unit 106, Toronto, ON M6J 2W5, Canada"
+      },
+      "presenter": null,
+      "producer": null,
+      "featured": false,
+      "url": "https://www.sweetaction.ca/events/2027/3/7/hold-sketchfest",
+      "ticket_url": null,
+      "image": null,
+      "image_url": null,
+      "sources": [
+        "sweetaction"
       ],
       "evidence_url": null
     },
@@ -2645,6 +2729,27 @@
       "image_url": "https://www.factorytheatre.ca/wp-content/uploads/2026/11/Factory-spring-2027-FINAL-web-banners-02-scaled.png",
       "sources": [
         "factory"
+      ],
+      "evidence_url": null
+    },
+    {
+      "date": "2027-03-14",
+      "start_time": "12:00",
+      "end_time": "16:00",
+      "title": "Hold (Sketchfest)",
+      "venue": {
+        "name": "Sweet Action Theatre",
+        "address": "Artscape Youngplace, 180 Shaw St, Unit 106, Toronto, ON M6J 2W5, Canada"
+      },
+      "presenter": null,
+      "producer": null,
+      "featured": false,
+      "url": "https://www.sweetaction.ca/events/2027/3/14/hold-sketchfest",
+      "ticket_url": null,
+      "image": null,
+      "image_url": null,
+      "sources": [
+        "sweetaction"
       ],
       "evidence_url": null
     },
@@ -2855,6 +2960,27 @@
       "image_url": "https://www.factorytheatre.ca/wp-content/uploads/2026/11/Factory-spring-2027-FINAL-web-banners-02-scaled.png",
       "sources": [
         "factory"
+      ],
+      "evidence_url": null
+    },
+    {
+      "date": "2027-03-19",
+      "start_time": "21:00",
+      "end_time": "23:00",
+      "title": "All of Us Are Naughty",
+      "venue": {
+        "name": "Sweet Action Theatre",
+        "address": "Artscape Youngplace, 180 Shaw St, Unit 106, Toronto, ON M6J 2W5, Canada"
+      },
+      "presenter": null,
+      "producer": null,
+      "featured": false,
+      "url": "https://www.sweetaction.ca/events/2027/3/19/all-of-us-are-naughty",
+      "ticket_url": null,
+      "image": null,
+      "image_url": null,
+      "sources": [
+        "sweetaction"
       ],
       "evidence_url": null
     },
