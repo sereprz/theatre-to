@@ -1,28 +1,7 @@
 {
-  "generated_at": "2027-01-01T17:57:35Z",
-  "count": 234,
+  "generated_at": "2027-01-02T16:47:51Z",
+  "count": 233,
   "shows": [
-    {
-      "date": "2027-01-01",
-      "start_time": "21:00",
-      "end_time": "23:00",
-      "title": "Open Stage Night",
-      "venue": {
-        "name": "Sweet Action Theatre",
-        "address": "Artscape Youngplace, 180 Shaw St, Unit 106, Toronto, ON M6J 2W5, Canada"
-      },
-      "presenter": null,
-      "producer": null,
-      "featured": true,
-      "url": "https://www.sweetaction.ca/events/2026/1/1/open-stage-night",
-      "ticket_url": null,
-      "image": "images/f30652b05813612d.png",
-      "image_url": "https://images.squarespace-cdn.com/content/v1/5afba9fd12b13fc4cf38605f/1775752872172-XWIKUNZ7QS7AG1USR9CJ/openstage.png",
-      "sources": [
-        "sweetaction"
-      ],
-      "evidence_url": null
-    },
     {
       "date": "2027-01-06",
       "start_time": "19:00",
